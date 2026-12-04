@@ -1,0 +1,199 @@
+# Shared helpers for the pack scripts. Dot-source this file: . "$PSScriptRoot\common.ps1"
+# Written for Windows PowerShell 5.1 (built into every Windows) and PowerShell 7+.
+# Keep this file ASCII-only: PowerShell 5.1 misreads UTF-8 files without a BOM.
+
+$ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'   # the progress bar makes downloads 10x slower on PS 5.1
+try {
+    [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+} catch { }
+
+$Root         = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$PackDir      = Join-Path $Root 'pack'
+$ExtraDir     = Join-Path $PackDir 'extra'
+$ManifestPath = Join-Path $PackDir 'manifest.json'
+$PackInfoPath = Join-Path $PackDir 'pack.json'
+$StatePath    = Join-Path $Root '.pack-state.json'
+$UserAgent    = 'modpack-sync-scripts/1.0'
+$EntryKeys    = @('path', 'title', 'slug', 'projectId', 'versionId', 'version', 'source', 'url',
+                  'size', 'sha1', 'sha512', 'client', 'server')
+
+# ---------------------------------------------------------------- output
+
+function Write-Step([string]$Message) { Write-Host "==> $Message" -ForegroundColor Cyan }
+function Write-Ok([string]$Message)   { Write-Host "  + $Message" -ForegroundColor Green }
+function Write-Gone([string]$Message) { Write-Host "  - $Message" -ForegroundColor DarkYellow }
+function Write-Note([string]$Message) { Write-Host "  ! $Message" -ForegroundColor Yellow }
+
+# ---------------------------------------------------------------- json
+
+function Read-JsonFile([string]$Path) {
+    if (-not (Test-Path -LiteralPath $Path)) { return $null }
+    $text = [IO.File]::ReadAllText($Path)
+    if ([string]::IsNullOrWhiteSpace($text)) { return $null }
+    return ($text | ConvertFrom-Json)
+}
+
+function Format-JsonString([string]$s) {
+    $sb = New-Object System.Text.StringBuilder
+    [void]$sb.Append('"')
+    foreach ($ch in $s.ToCharArray()) {
+        $code = [int]$ch
+        if ($code -eq 34) { [void]$sb.Append('\"') }
+        elseif ($code -eq 92) { [void]$sb.Append('\\') }
+        elseif ($code -lt 32) { [void]$sb.Append(('\u{0:x4}' -f $code)) }
+        else { [void]$sb.Append($ch) }
+    }
+    [void]$sb.Append('"')
+    return $sb.ToString()
+}
+
+# Stable, diff-friendly JSON writer (same output on every PowerShell version).
+function Format-JsonValue($Value, [int]$Indent = 0) {
+    $pad = '  ' * $Indent
+    $inner = '  ' * ($Indent + 1)
+    if ($null -eq $Value) { return 'null' }
+    if ($Value -is [bool]) { if ($Value) { return 'true' } else { return 'false' } }
+    if ($Value -is [string]) { return (Format-JsonString $Value) }
+    if ($Value -is [int] -or $Value -is [long] -or $Value -is [double] -or $Value -is [decimal]) {
+        return $Value.ToString([Globalization.CultureInfo]::InvariantCulture)
+    }
+    if ($Value -is [System.Collections.IDictionary]) {
+        $keys = @($Value.Keys)
+        if ($keys.Count -eq 0) { return '{}' }
+        $parts = foreach ($k in $keys) { $inner + (Format-JsonString ([string]$k)) + ': ' + (Format-JsonValue $Value[$k] ($Indent + 1)) }
+        return "{`n" + ($parts -join ",`n") + "`n$pad}"
+    }
+    if ($Value -is [System.Collections.IEnumerable]) {
+        $items = @($Value)
+        if ($items.Count -eq 0) { return '[]' }
+        $parts = foreach ($i in $items) { $inner + (Format-JsonValue $i ($Indent + 1)) }
+        return "[`n" + ($parts -join ",`n") + "`n$pad]"
+    }
+    # PSCustomObject (from ConvertFrom-Json)
+    $props = @($Value.PSObject.Properties | Where-Object { $_.MemberType -eq 'NoteProperty' })
+    if ($props.Count -eq 0) { return '{}' }
+    $parts = foreach ($p in $props) { $inner + (Format-JsonString $p.Name) + ': ' + (Format-JsonValue $p.Value ($Indent + 1)) }
+    return "{`n" + ($parts -join ",`n") + "`n$pad}"
+}
+
+function Write-TextFile([string]$Path, [string]$Text) {
+    $dir = Split-Path -Parent $Path
+    if ($dir -and -not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
+    [IO.File]::WriteAllText($Path, $Text.Replace("`r`n", "`n"), (New-Object System.Text.UTF8Encoding $false))
+}
+
+function Write-JsonFile([string]$Path, $Object) {
+    Write-TextFile $Path ((Format-JsonValue $Object 0) + "`n")
+}
+
+# ---------------------------------------------------------------- pack data
+
+function Get-PackInfo {
+    $info = Read-JsonFile $PackInfoPath
+    if (-not $info) { throw "pack/pack.json is missing. Is this the pack folder?" }
+    return $info
+}
+
+function Get-ManifestEntries {
+    $m = Read-JsonFile $ManifestPath
+    if (-not $m) { return @() }
+    return @($m.files | Where-Object { $_ })
+}
+
+function ConvertTo-Entry($Obj) {
+    $e = [ordered]@{}
+    foreach ($k in $EntryKeys) {
+        $v = $null
+        if ($Obj -is [System.Collections.IDictionary]) { if ($Obj.Contains($k)) { $v = $Obj[$k] } }
+        else { $p = $Obj.PSObject.Properties[$k]; if ($p) { $v = $p.Value } }
+        if ($null -ne $v -and "$v" -ne '') { $e[$k] = $v }
+    }
+    return $e
+}
+
+function Get-FullPath([string]$Rel) {
+    return (Join-Path $Root ($Rel -replace '/', [IO.Path]::DirectorySeparatorChar))
+}
+
+function Get-FileSha([string]$Path, [string]$Algorithm = 'SHA1') {
+    return (Get-FileHash -LiteralPath $Path -Algorithm $Algorithm).Hash.ToLowerInvariant()
+}
+
+# Files in the content folders (mods/, resourcepacks/, shaderpacks/) as "folder/name" paths.
+function Get-ContentFiles($Info) {
+    foreach ($folder in @($Info.contentFolders)) {
+        $dir = Join-Path $Root $folder
+        if (-not (Test-Path -LiteralPath $dir)) { continue }
+        Get-ChildItem -LiteralPath $dir -File |
+            Where-Object { $_.Extension -eq '.jar' -or $_.Extension -eq '.zip' } |
+            ForEach-Object { "$folder/$($_.Name)" }
+    }
+}
+
+# Local, per-computer state. Never committed (see .gitignore).
+function Get-State {
+    $s = [ordered]@{ commit = $null; packVersion = $null; managed = @(); repoFiles = @{} }
+    $j = Read-JsonFile $StatePath
+    if ($j) {
+        if ($j.commit) { $s.commit = [string]$j.commit }
+        if ($j.packVersion) { $s.packVersion = [string]$j.packVersion }
+        if ($j.managed) { $s.managed = @($j.managed | Where-Object { $_ }) }
+        if ($j.repoFiles) { foreach ($p in $j.repoFiles.PSObject.Properties) { $s.repoFiles[$p.Name] = [string]$p.Value } }
+    }
+    return $s
+}
+
+function Save-State($State) {
+    $sorted = [ordered]@{}
+    foreach ($k in ($State.repoFiles.Keys | Sort-Object)) { $sorted[$k] = $State.repoFiles[$k] }
+    $out = [ordered]@{
+        commit      = $State.commit
+        packVersion = $State.packVersion
+        managed     = @($State.managed | Sort-Object)
+        repoFiles   = $sorted
+    }
+    Write-JsonFile $StatePath $out
+}
+
+# ---------------------------------------------------------------- network
+
+function Save-Url([string]$Url, [string]$Destination) {
+    for ($i = 1; $i -le 3; $i++) {
+        try {
+            Invoke-WebRequest -Uri $Url -OutFile $Destination -UseBasicParsing -UserAgent $UserAgent
+            return
+        } catch {
+            if ($i -eq 3) { throw "Download failed: $Url ($($_.Exception.Message))" }
+            Start-Sleep -Seconds (2 * $i)
+        }
+    }
+}
+
+# ---------------------------------------------------------------- git
+
+function Test-GitInstalled { return [bool](Get-Command git -ErrorAction SilentlyContinue) }
+function Test-GitRepo { return (Test-Path -LiteralPath (Join-Path $Root '.git')) -and (Test-GitInstalled) }
+
+function Format-Arg([string]$a) {
+    if ($a -match '[\s"]' -or $a -eq '') { return '"' + ($a -replace '"', '\"') + '"' }
+    return $a
+}
+
+# Runs git with output going straight to the console. Returns the exit code.
+function Invoke-GitLive([string[]]$GitArgs) {
+    $all = @('-C', $Root) + $GitArgs
+    $p = Start-Process -FilePath 'git' -ArgumentList (($all | ForEach-Object { Format-Arg $_ }) -join ' ') -NoNewWindow -Wait -PassThru
+    return $p.ExitCode
+}
+
+# Runs git and returns its stdout lines. Exit code is left in $script:GitExit.
+function Get-GitOutput([string[]]$GitArgs) {
+    $old = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try {
+        $out = & git -C $Root @GitArgs 2>$null
+        $script:GitExit = $LASTEXITCODE
+        return $out
+    } finally { $ErrorActionPreference = $old }
+}

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Same as post-merge, for `git pull --rebase`.
+[ "$1" = "rebase" ] || exit 0
+[ -n "$PACK_SKIP_HOOK" ] && exit 0
+exec powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/sync.ps1

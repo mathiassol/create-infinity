@@ -1,0 +1,54 @@
+# Builds the .mrpack and publishes it as a GitHub release on every push to master.
+# The newest file is always at:
+#   https://github.com/<owner>/<repo>/releases/latest/download/Create-Infinity.mrpack
+name: Build modpack
+
+on:
+  push:
+    branches: [master]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Build .mrpack
+        shell: pwsh
+        run: |
+          $version = "$(Get-Date -Format 'yyyy.MM.dd-HHmm')-$($env:GITHUB_SHA.Substring(0,7))"
+          ./scripts/build-mrpack.ps1 -OutDir dist -Version $version
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(cat dist/version.txt)
+          PREV=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
+          {
+            echo "Install: Modrinth app > + > Import > choose the .mrpack below."
+            echo "Already installed? Run **update.bat** in the instance folder."
+            echo
+            echo "### Changes"
+            if [ -n "$PREV" ]; then
+              git log "$PREV..HEAD" --no-merges --pretty='- %s (%an)'
+            else
+              git log -20 --no-merges --pretty='- %s (%an)'
+            fi
+          } > notes.md
+          gh release create "v$VERSION" dist/*.mrpack \
+            --title "Create Infinity $VERSION" \
+            --notes-file notes.md \
+            --target "$GITHUB_SHA" \
+            --latest

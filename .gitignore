@@ -1,0 +1,33 @@
+# Whitelist: this folder is a live Minecraft instance, so ignore everything
+# and only track what belongs to the pack. Mods are NOT committed - they are
+# listed in pack/manifest.json and downloaded from Modrinth by scripts/sync.ps1.
+#
+# To share another folder (e.g. kubejs), add "!/foldername/" below AND add it to
+# "overrides" in pack/pack.json.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/.githooks/
+!/README.md
+!/MODS.md
+!/MAINTAINING.md
+!/*.bat
+!/pack/
+!/scripts/
+!/config/
+!/defaultconfigs/
+!/kubejs/
+
+# Personal settings that should stay per-person
+/config/sodium-options.json
+/config/iris.properties
+/config/jei/world/
+/config/essential/
+
+# Junk
+*.bak
+*.old
+*.tmp
+*.part
+*.log
