@@ -10,8 +10,9 @@
 #
 #   -Message "text"  commit message (otherwise you are asked)
 #   -Yes             do not ask for confirmation
+#   -Refresh         look up every file on Modrinth again (refreshes names, links, client/server info)
 
-param([string]$Message, [switch]$Yes)
+param([string]$Message, [switch]$Yes, [switch]$Refresh)
 
 . "$PSScriptRoot\common.ps1"
 
@@ -65,6 +66,7 @@ foreach ($rel in @(Get-ContentFiles $info)) { $local[$rel] = Get-FileSha (Get-Fu
 
 $removedPaths = @($base.Keys | Where-Object { -not $local.ContainsKey($_) })
 $changedPaths = @($local.Keys | Where-Object { -not $base.ContainsKey($_) -or $base[$_].sha1 -ne $local[$_] })
+if ($Refresh) { $changedPaths = @($local.Keys) }
 
 # ---------------------------------------------------------------- 2. everyone else's changes
 $remoteHasBranch = [bool](Get-GitOutput @('ls-remote', '--heads', 'origin', $branch))
@@ -93,9 +95,9 @@ if ($changedPaths.Count -gt 0) {
     $projects = @{}
     if ($projectIds.Count -gt 0) {
         $ids = '[' + (($projectIds | ForEach-Object { '"' + $_ + '"' }) -join ',') + ']'
-        foreach ($pr in @(Invoke-RestMethod -Uri ("https://api.modrinth.com/v2/projects?ids=" + [uri]::EscapeDataString($ids)) -UserAgent $UserAgent)) {
-            $projects[$pr.id] = $pr
-        }
+        # Assign first: PowerShell 5.1 does not unroll JSON arrays inside @(...)
+        $projectList = Invoke-RestMethod -Uri ("https://api.modrinth.com/v2/projects?ids=" + [uri]::EscapeDataString($ids)) -UserAgent $UserAgent
+        foreach ($pr in $projectList) { $projects[[string]$pr.id] = $pr }
     }
 
     foreach ($p in ($changedPaths | Sort-Object)) {

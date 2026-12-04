@@ -2,7 +2,8 @@
   "files": [
     {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
-      "title": "appleskin-neoforge-mc1.21-3.0.9",
+      "title": "AppleSkin",
+      "slug": "appleskin",
       "projectId": "EsAfCjCV",
       "versionId": "uAKA6Laj",
       "version": "3.0.9+mc1.21",
@@ -11,12 +12,13 @@
       "size": 75804,
       "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
       "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "title": "3.0.1 (1.20.6-1.21.8)",
+      "title": "BadOptimizations",
+      "slug": "badoptimizations",
       "projectId": "g96Z4WVZ",
       "versionId": "vMfAKInY",
       "version": "3.0.1",
@@ -26,11 +28,12 @@
       "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257",
       "sha512": "f11583b69e1749893d234f48a3ef29791f87f106b484241f8ef512dc2d93e85234950f93d281b427bcfeb1de7edd5d3122eac3e6de8a64682b45283f510de904",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
-      "title": "0.4.3.21 for NeoForge 1.21.1",
+      "title": "Better Advancements",
+      "slug": "better-advancements",
       "projectId": "Q2OqKxDG",
       "versionId": "FjTYILOi",
       "version": "0.4.3.21",
@@ -40,11 +43,12 @@
       "sha1": "870521cfaa1a4cb6c830e2409e8b9e4cf179aff2",
       "sha512": "b3deafd146dc3ea6e879fbc92f00de5797319a1aa620fb3b39be64c19271dab2efa07f824cda7139f8c22f2524ea413949357f5469bb6de584d1386de069c6b7",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/betterstats-3.13.9+neoforge-1.21.1-rev.1.jar",
-      "title": "3.13.9+neoforge-1.21.1-rev.1",
+      "title": "Better Statistics Screen",
+      "slug": "better-stats",
       "projectId": "n6PXGAoM",
       "versionId": "L2K41Cw5",
       "version": "3.13.9+neoforge-1.21.1-rev.1",
@@ -54,11 +58,12 @@
       "sha1": "64e72552383ab58a36f081e22ed9f56672333307",
       "sha512": "1cd361f217dc22d1b27efcb806ff323c32ba15a249dc9e378c7792265299e8761c96734c885727e9fbda0ed14ce5d86dc75a19c1450004795c3ed84045c70f5c",
       "client": "required",
-      "server": "required"
+      "server": "optional"
     },
     {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
-      "title": "0.15.7",
+      "title": "Chat Heads",
+      "slug": "chat-heads",
       "projectId": "Wb5oqrBJ",
       "versionId": "ZPylso9i",
       "version": "0.15.7",
@@ -68,11 +73,12 @@
       "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
       "sha512": "97ec4a08ffe54917591e7e05ba5ed9359e591719e4f3246745de36923a8080e68332aff28be437997c40a215b7aebc3537df892c99db4de6a5348ac7b4995144",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
-      "title": "NeoForge-1.21.1-19.0.0.1",
+      "title": "Clumps",
+      "slug": "clumps",
       "projectId": "Wnxd13zP",
       "versionId": "jo7lDoK4",
       "version": "19.0.0.1",
@@ -81,12 +87,13 @@
       "size": 18382,
       "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
       "sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
-      "title": "NeoForge-1.21.1-19.0.7",
+      "title": "Controlling",
+      "slug": "controlling",
       "projectId": "xv94TkTM",
       "versionId": "oxEkNE0l",
       "version": "19.0.7",
@@ -96,11 +103,12 @@
       "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
       "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-      "title": "3.3.15-neoforge-1.21",
+      "title": "[EMF] Entity Model Features",
+      "slug": "entity-model-features",
       "projectId": "4I1XuqiY",
       "versionId": "x3RJQhU6",
       "version": "3.3.15-neoforge-1.21",
@@ -110,11 +118,12 @@
       "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
       "sha512": "4701c1d5d94a766a649991f4563784567d2879b097c4373c0251af3e4aafaa9712ff7b25870385103216624094035f2de5f4b39455732af11fa0d138f510ceb3",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
-      "title": "7.2.8-neoforge-1.21",
+      "title": "[ETF] Entity Texture Features",
+      "slug": "entitytexturefeatures",
       "projectId": "BVzZfTc1",
       "versionId": "POS2TzMU",
       "version": "7.2.8-neoforge-1.21",
@@ -124,11 +133,12 @@
       "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
       "sha512": "5997b20db4a0ed29d8199bdedf0fa2e9c31c3810b86de2a08edb90af8a8eae022da2cfe15bd7b9e36f7db79ef8cf70c7b4d68e863b1152933ee8ccf24e2572f6",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-      "title": "1.12.2-1.21.1 - NeoForge",
+      "title": "Entity Culling",
+      "slug": "entityculling",
       "projectId": "NNAgCjsB",
       "versionId": "8uamSG2K",
       "version": "1.12.2",
@@ -138,11 +148,12 @@
       "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
       "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/Essential_1-5-2-1_neoforge_1-21-1.jar",
-      "title": "Essential 1.5.2.1",
+      "title": "Essential Mod",
+      "slug": "essential",
       "projectId": "k2ZPuTBm",
       "versionId": "bDzFp9R5",
       "version": "1.5.2.1",
@@ -152,11 +163,12 @@
       "sha1": "a7075afe96ed21d35ed11f6c1a124404c0f06cf0",
       "sha512": "a4292552c839adf29de3afedf3b4295165797e6036fdd30069cfd080d975d8c1e7d28e7cafa4111d2ddf9a40877cfc08ea5c1a7384fd76e8e3d9583eeb435593",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
-      "title": "ferritecore-7.0.3-neoforge",
+      "title": "FerriteCore",
+      "slug": "ferrite-core",
       "projectId": "uXXizFIs",
       "versionId": "x7kQWVju",
       "version": "7.0.3-neoforge",
@@ -165,12 +177,13 @@
       "size": 121559,
       "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
       "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-      "title": "ImmediatelyFast 1.6.15",
+      "title": "ImmediatelyFast",
+      "slug": "immediatelyfast",
       "projectId": "5ZwdcRci",
       "versionId": "EJzmEPZV",
       "version": "1.6.15+1.21.1-neoforge",
@@ -180,11 +193,12 @@
       "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
       "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-      "title": "Iris 1.8.14 Beta 1 for NeoForge 1.21.1",
+      "title": "Iris Shaders",
+      "slug": "iris",
       "projectId": "YL57xq9U",
       "versionId": "KduFYu4t",
       "version": "1.8.14-beta.1+1.21.1-neoforge",
@@ -194,11 +208,12 @@
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
       "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-      "title": "[NeoForge 1.21.1] 15.10.6",
+      "title": "Jade ð",
+      "slug": "jade",
       "projectId": "nvQzSEkH",
       "versionId": "eYz2YBGT",
       "version": "15.10.6+neoforge",
@@ -207,12 +222,13 @@
       "size": 726853,
       "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
       "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
-      "title": "19.64.0.455 for NeoForge 1.21.1",
+      "title": "Just Enough Items (JEI)",
+      "slug": "jei",
       "projectId": "u6dRKJwZ",
       "versionId": "iv3KiVkE",
       "version": "19.64.0.455",
@@ -221,12 +237,13 @@
       "size": 2375741,
       "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
       "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
-      "title": "[NeoForge 1.21.1] Krypton FNP - 0.2.28.1-1.21.1",
+      "title": "Krypton Reno",
+      "slug": "krypton-fnp",
       "projectId": "JkxWVYwU",
       "versionId": "SUeOFygw",
       "version": "0.2.28.1-1.21.1",
@@ -235,12 +252,13 @@
       "size": 1015871,
       "sha1": "3b9253fcfaa11586ce528fbc0a26175991c9408f",
       "sha512": "72892ac3bee596d30ee5e5d64d78c3da237c3e30c913c58cfadc3fad555c0140e4d04db5ce537805d991e111deeb03c23eea0d10e385ad1b7502b674102cac74",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-      "title": "LambDynamicLights 4.8.11 (1.21.1)",
+      "title": "LambDynamicLights - Dynamic Lights",
+      "slug": "lambdynamiclights",
       "projectId": "yBW8D80W",
       "versionId": "ksaGCvSu",
       "version": "4.8.11+1.21.1",
@@ -250,11 +268,12 @@
       "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
       "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
-      "title": "Lithium 0.15.4 for Neoforge",
+      "title": "Lithium",
+      "slug": "lithium",
       "projectId": "gvQqBUqZ",
       "versionId": "DDUrRVCA",
       "version": "mc1.21.1-0.15.4-neoforge",
@@ -263,12 +282,13 @@
       "size": 774220,
       "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
       "sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-      "title": "MezzConfig 0.7.1 for NeoForge 1.21.1",
+      "title": "MezzConfig",
+      "slug": "mezzconfig",
       "projectId": "7tEfOcA7",
       "versionId": "V6oWFnxW",
       "version": "0.7.1",
@@ -277,12 +297,13 @@
       "size": 347249,
       "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
       "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-      "title": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "title": "ModernFix",
+      "slug": "modernfix",
       "projectId": "nmDcB62a",
       "versionId": "bxqTIGhS",
       "version": "5.28.0+mc1.21.1",
@@ -291,12 +312,13 @@
       "size": 643128,
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
       "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
-      "title": "polymorph-neoforge-1.1.0+1.21.1",
+      "title": "Polymorph",
+      "slug": "polymorph",
       "projectId": "tagwiZkJ",
       "versionId": "VEburL70",
       "version": "1.1.0+1.21.1",
@@ -310,7 +332,8 @@
     },
     {
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
-      "title": "NeoForge-1.21.1-1.0.2",
+      "title": "Searchables",
+      "slug": "searchables",
       "projectId": "fuuu3xnx",
       "versionId": "iEE85X0w",
       "version": "1.0.2",
@@ -320,11 +343,12 @@
       "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
       "sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-      "title": "1.11.4-1.21.1 - NeoForge",
+      "title": "3D Skin Layers",
+      "slug": "3dskinlayers",
       "projectId": "zV5r3pPn",
       "versionId": "GJTnQGfe",
       "version": "1.11.4",
@@ -334,11 +358,12 @@
       "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6",
       "sha512": "541d39edf2781676d9777e3c4a18f179f0b0c04f3ea10d279154996b165e02ae5431100f74f95125ba6df2d7f78aacb9353a02e0c2a436b878e7393788cb0a6b",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-      "title": "Sodium 0.8.13 for NeoForge 1.21.1",
+      "title": "Sodium",
+      "slug": "sodium",
       "projectId": "AANobbMI",
       "versionId": "uMOpc5uV",
       "version": "mc1.21.1-0.8.13-neoforge",
@@ -348,11 +373,12 @@
       "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
       "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
       "client": "required",
-      "server": "required"
+      "server": "unsupported"
     },
     {
       "path": "mods/tcdcommons-3.12.8+neoforge-1.21.1-rev.1.jar",
-      "title": "3.12.8+neoforge-1.21.1-rev.1",
+      "title": "TCDCommons API",
+      "slug": "tcdcommons",
       "projectId": "Eldc1g37",
       "versionId": "mro8KOYg",
       "version": "3.12.8+neoforge-1.21.1-rev.1",
@@ -361,8 +387,8 @@
       "size": 916336,
       "sha1": "e7e47f3a4eb036179e1ccc618f3221daa0774e88",
       "sha512": "461d06ec60b62e95c3a6cc47cff8a698658af3a09fe4ffd07f8645a3c31cb4078217d3a138acd8a52872b671513e678f51bb9a46d15b42d842362839bb35b8c7",
-      "client": "required",
-      "server": "required"
+      "client": "optional",
+      "server": "optional"
     }
   ]
 }
