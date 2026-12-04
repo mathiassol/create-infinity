@@ -24,6 +24,15 @@ this repo == a Modrinth instance folder
 - **Maintainers with git**: a git hook runs the sync after every `git pull`, so `git pull` is all you need.
 - Every push to `master` builds a fresh `.mrpack` release. Old releases stay around = free rollback.
 
+## Texture packs and shaders
+
+- **`resourcepacks/` and `shaderpacks/` are private.** Nothing in them is ever published or touched by updates
+  (except the copies described below). Shaders are 100% personal.
+- **`shared-resourcepacks/`** is the pack's public texture-pack folder. On every update, each person gets:
+  - new shared packs copied into their `resourcepacks/` (they still choose to turn them on in-game),
+  - new versions swapped in for the old copy, staying enabled if it was enabled,
+  - nothing back that they deleted from their own `resourcepacks/` (`repair.bat` restores those).
+
 ## Become a maintainer (one time)
 
 1. Get invited as a collaborator (ask the repo owner) and accept the email/GitHub notification.
@@ -37,7 +46,8 @@ That converts your instance into a git clone in place — worlds and settings un
 
 | You want to… | Do this |
 |---|---|
-| Add / update / remove a mod, resourcepack or shader | Do it in the Modrinth app as usual → test the game → `publish.bat` |
+| Add / update / remove a mod | Do it in the Modrinth app as usual → test the game → `publish.bat` |
+| Share a texture pack | Put the `.zip` in **`shared-resourcepacks/`** (remove/replace it there to remove/update it) → `publish.bat` |
 | Change a config | Change it (in game or in `config/`) → `publish.bat` |
 | Get other people's changes | `update.bat` or `git pull` |
 | Bump NeoForge / Minecraft version | Change it in the Modrinth app, edit `minecraft` / `loaderVersion` in `pack/pack.json`, update mods → `publish.bat`. Players get a warning telling them to switch. |

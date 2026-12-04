@@ -35,7 +35,8 @@ function Write-ModList($Info, $Entries) {
         $inFolder = @($Entries | Where-Object { $_.path -like "$folder/*" } | Sort-Object { "$($_.title)".ToLowerInvariant() })
         if ($inFolder.Count -eq 0) { continue }
         $lines.Add('')
-        $lines.Add("## $folder ($($inFolder.Count))")
+        $label = if ($folder -eq 'shared-resourcepacks') { 'Texture packs (shared)' } else { $folder }
+        $lines.Add("## $label ($($inFolder.Count))")
         $lines.Add('')
         $lines.Add('| Name | Version | Side |')
         $lines.Add('|---|---|---|')

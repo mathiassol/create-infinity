@@ -94,7 +94,57 @@ $state = Get-State   # re-read: update.ps1 may have written to it
 $state.managed = @(@($entries | ForEach-Object { $_.path }) + $stillManaged | Select-Object -Unique)
 $state.synced = $newSynced
 
-# 4. Pack icon -> Modrinth app (only when the pack's icon changed, so a custom icon
+# 4. Shared resource packs -> your private resourcepacks/ folder.
+#    shared-resourcepacks/ mirrors the pack. resourcepacks/ is yours: we only ever
+#    - add a shared pack you have never had,
+#    - swap in a new version of a shared pack you still have (and keep it enabled in options.txt).
+#    A shared pack you deleted from resourcepacks/ stays deleted (repair.bat brings it back).
+$rpDir = Join-Path $Root 'resourcepacks'
+$optionsFile = Join-Path $Root 'options.txt'
+foreach ($e in $entries) {
+    if ($e.path -notlike 'shared-resourcepacks/*') { continue }
+    $src = Get-FullPath $e.path
+    if (-not (Test-Path -LiteralPath $src) -or (Get-FileSha $src 'SHA1') -ne $e.sha1) { continue }
+    $key = if ($e.projectId) { [string]$e.projectId } else { [string]$e.title }
+    $name = Split-Path -Leaf $src
+    $dest = Join-Path $rpDir $name
+    $prev = $state.rpCopies[$key]
+    $prevFile = $null; $prevSha = $null
+    if ($prev) { $prevFile, $prevSha = $prev -split '\|', 2 }
+    try {
+        if ($prevSha -eq $e.sha1 -and -not $Force) { continue }   # already have this version (or deleted it on purpose)
+        if (-not (Test-Path -LiteralPath $rpDir)) { New-Item -ItemType Directory -Force -Path $rpDir | Out-Null }
+
+        if ($prev -and -not $Force) {
+            $old = Join-Path $rpDir $prevFile
+            if (-not (Test-Path -LiteralPath $old)) {
+                # You removed the old version, so you don't get the new one either.
+                $state.rpCopies[$key] = "$name|$($e.sha1)"
+                continue
+            }
+            Copy-Item -LiteralPath $src -Destination $dest -Force
+            if ($prevFile -ne $name -and (Get-FileSha $old 'SHA1') -eq $prevSha) { Remove-Item -LiteralPath $old -Force }
+            if ($prevFile -ne $name -and (Test-Path -LiteralPath $optionsFile)) {
+                # Keep it enabled: options.txt lists packs by file name.
+                $opt = [IO.File]::ReadAllText($optionsFile)
+                $new = $opt.Replace("`"file/$prevFile`"", "`"file/$name`"")
+                if ($new -ne $opt) { [IO.File]::WriteAllText($optionsFile, $new) }
+            }
+            Write-Ok "updated texture pack $($e.title)"
+        } else {
+            if (-not (Test-Path -LiteralPath $dest) -or (Get-FileSha $dest 'SHA1') -ne $e.sha1) {
+                Copy-Item -LiteralPath $src -Destination $dest -Force
+                Write-Ok "new texture pack $($e.title) - turn it on in Options > Resource Packs"
+            }
+        }
+        $state.rpCopies[$key] = "$name|$($e.sha1)"
+        $changes++
+    } catch {
+        $failed += "texture pack $($e.title): $($_.Exception.Message)"
+    }
+}
+
+# 5. Pack icon -> Modrinth app (only when the pack's icon changed, so a custom icon
 #    you picked yourself stays until the pack gets a new one).
 $iconFile = Join-Path $Root 'icon.png'
 if (Test-Path -LiteralPath $iconFile) {

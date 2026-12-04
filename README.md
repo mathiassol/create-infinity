@@ -21,7 +21,8 @@ You need the **[Modrinth app](https://modrinth.com/app)**. You do **not** need g
 2. In the Modrinth app: right-click the instance → **Open folder**
 3. Double-click **`update.bat`**
 
-That's it. Your worlds, screenshots, keybinds and video settings are never touched.
+That's it. Your worlds, screenshots, keybinds, video settings and shaders are never touched.
+New shared texture packs show up in Options → Resource Packs; your own texture packs stay yours.
 
 > **Lazy mode — update automatically every time you press Play:**
 > instance → **Settings** → **Launch hooks** → turn on custom hooks → put this in **Pre-launch**:

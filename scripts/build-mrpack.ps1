@@ -27,6 +27,16 @@ foreach ($e in $entries) {
         downloads = @($e.url)
         fileSize  = [long]$e.size
     }
+    # Shared texture packs also go straight into resourcepacks/ so new players have them right away.
+    if ($e.path -like 'shared-resourcepacks/*') {
+        $files += [ordered]@{
+            path      = 'resourcepacks/' + (Split-Path -Leaf $e.path)
+            hashes    = [ordered]@{ sha1 = $e.sha1; sha512 = $e.sha512 }
+            env       = [ordered]@{ client = 'required'; server = 'unsupported' }
+            downloads = @($e.url)
+            fileSize  = [long]$e.size
+        }
+    }
 }
 $deps = [ordered]@{ minecraft = $info.minecraft }
 $deps[$info.loader] = $info.loaderVersion

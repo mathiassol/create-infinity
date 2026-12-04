@@ -6,6 +6,6 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
-  "contentFolders": ["mods", "resourcepacks", "shaderpacks"],
+  "contentFolders": ["mods", "shared-resourcepacks"],
   "overrides": ["icon.png", "config", "defaultconfigs", "kubejs", "pack", "scripts", "update.bat", "repair.bat", "publish.bat", "setup-git.bat"]
 }
