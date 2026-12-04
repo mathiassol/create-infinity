@@ -50,6 +50,20 @@ That converts your instance into a git clone in place — worlds and settings un
 `publish.bat` is instant: no questions, it writes the commit message for you (e.g. "Add Create; update Sodium") and pushes. It prints exactly what it published.
 It merges with whatever other people pushed in the meantime, so two people publishing on the same day is fine.
 
+### Working on the pack at the same time
+
+Split the work however you like (one person on tech mods, one on Create addons) and publish whenever you want:
+
+- **Publishing at the same time is fine.** `publish.bat` only sends *your* changes (what you changed since your last
+  update) and puts them on top of everyone else's. If someone pushes in the same second, it redoes itself automatically.
+- **Updating never undoes your unpublished work.** If you removed or updated a mod and haven't published yet,
+  `update.bat` / `git pull` leaves it the way you have it and says so. (`repair.bat` puts the pack version back.)
+- **Configs:** your unpublished config edits are kept when you update. Only if two people edit the *same* config
+  file at once does git stop and ask you to sort it out (`git status` shows the file). Splitting by mod area
+  avoids this almost completely.
+- **The one thing to avoid:** two people updating the *same* mod to *different* versions at the same time. You'd
+  end up with both jars (the game says "duplicate mod"). Fix: delete the older jar and publish.
+
 ### Rules of thumb
 
 - **Test before you publish.** Launch the game, load a world.

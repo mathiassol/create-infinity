@@ -227,6 +227,8 @@ if ($parts.Count -eq 0) {
     }
 }
 $default = $parts -join '; '
+# Plain text only: emoji in mod names (Jade has one) get mangled on the Windows command line.
+$default = (($default -replace '[^\x20-\x7E]', '') -replace '\s{2,}', ' ' -replace '\s+([,;])', '$1').Trim()
 $default = $default.Substring(0, 1).ToUpper() + $default.Substring(1)
 if ($default.Length -gt 120) { $default = $default.Substring(0, 117) + '...' }
 
