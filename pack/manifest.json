@@ -166,6 +166,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "title": "Cloth Config API",
+      "slug": "cloth-config",
+      "projectId": "9s6osm5g",
+      "versionId": "izKINKFg",
+      "version": "15.0.140+neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+      "size": 1163890,
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+      "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
       "title": "Clumps",
       "slug": "clumps",
@@ -361,6 +376,36 @@
       "server": "required"
     },
     {
+      "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+      "title": "Cristel Lib",
+      "slug": "cristel-lib",
+      "projectId": "cl223EMc",
+      "versionId": "Sduz0AWP",
+      "version": "neoforge-1.21.1-3.1.7",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+      "size": 583525,
+      "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+      "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+      "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "title": "Distant Horizons",
+      "slug": "distanthorizons",
+      "projectId": "uCdwusMi",
+      "versionId": "NDESCE0g",
+      "version": "3.4.0-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "size": 31246038,
+      "sha1": "2975f421a148cc2bee70db15ca97ed2bbde07126",
+      "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
       "title": "[EMF] Entity Model Features",
       "slug": "entity-model-features",
@@ -541,6 +586,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "title": "Lithostitched",
+      "slug": "lithostitched",
+      "projectId": "XaDC71GB",
+      "versionId": "cZu4cHY3",
+      "version": "1.8.1-neoforge-21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+      "size": 1023751,
+      "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+      "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
+      "client": "unsupported",
+      "server": "required"
+    },
+    {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "title": "MezzConfig",
       "slug": "mezzconfig",
@@ -706,6 +766,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
+      "title": "Tectonic",
+      "slug": "tectonic",
+      "projectId": "lWDHr9jE",
+      "versionId": "n4iyW7aB",
+      "version": "3.0.28-neoforge-21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+      "size": 451757,
+      "sha1": "db15156eec4320c2997c4dd4948119472de01224",
+      "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+      "client": "optional",
+      "server": "required"
+    },
+    {
       "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
       "title": "Simple Voice Chat",
       "slug": "simple-voice-chat",
@@ -734,6 +809,36 @@
       "sha512": "da04d48e89500b34505730b1f9f5c672a6b2f0bebcec3fdc96ade98871c361a5db3b699d1f5908caa1777e17581bcb269bdcb4da03ba11ec6bd24dd31a3a35bc",
       "client": "required",
       "server": "required"
+    },
+    {
+      "path": "mods/wwoo-neoforge-2.6.7.jar",
+      "title": "William Wythers' Overhauled Overworld",
+      "slug": "wwoo",
+      "projectId": "II7t6llZ",
+      "versionId": "sU7oaRZv",
+      "version": "2.6.7",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/II7t6llZ/versions/sU7oaRZv/wwoo-neoforge-2.6.7.jar",
+      "size": 5764879,
+      "sha1": "bfc20e94b4a8ad630654993d5799bcca36fe238d",
+      "sha512": "25fbb4ba43b4031bf6b17788b95ad1374b5bd512a450c2391b4adcaba726804c43e6f91b1a2139ff2af9ae473d3ae990c4b386c52280e0a2330034f5f1b08572",
+      "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/yeetusexperimentus-neoforge-87.0.0.jar",
+      "title": "Yeetus Experimentus",
+      "slug": "yeetus-experimentus",
+      "projectId": "HaaH232J",
+      "versionId": "Pp0TjcvD",
+      "version": "87.0.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/HaaH232J/versions/Pp0TjcvD/yeetusexperimentus-neoforge-87.0.0.jar",
+      "size": 570057,
+      "sha1": "7132c346103d75a7c84da64b35b92e3a6f1ce3da",
+      "sha512": "cc2dc46dcaa0424c820cb7931fd2ceb3826669934189c011fd1ebd5692cdf7652c725034abec2828bfea2238c9615d6f9c36e3e01e21fc9eb44551eb51e06fe3",
+      "client": "required",
+      "server": "unsupported"
     }
   ]
 }
