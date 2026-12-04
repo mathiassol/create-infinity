@@ -67,6 +67,17 @@ if ($GitExit -eq 0 -and $baseText) {
 $local = @{}
 foreach ($rel in @(Get-ContentFiles $info)) { $local[$rel] = Get-FileSha (Get-FullPath $rel) 'SHA1' }
 
+# Did I change the instance icon in the Modrinth app since the last sync?
+. "$PSScriptRoot\appdb.ps1"
+$myIcon = $null
+$appIcon = Get-AppIconPath
+if ($appIcon) {
+    $appIconSha = Get-FileSha $appIcon 'SHA1'
+    $packIcon = Join-Path $Root 'icon.png'
+    $packIconSha = if (Test-Path -LiteralPath $packIcon) { Get-FileSha $packIcon 'SHA1' } else { $null }
+    if ($appIconSha -ne $packIconSha -and $appIconSha -ne (Get-State).icon) { $myIcon = $appIcon }
+}
+
 $removedPaths = @($base.Keys | Where-Object { -not $local.ContainsKey($_) })
 $changedPaths = @($local.Keys | Where-Object { -not $base.ContainsKey($_) -or $base[$_].sha1 -ne $local[$_] })
 if ($Refresh) { $changedPaths = @($local.Keys) }
@@ -152,6 +163,12 @@ if (Test-Path -LiteralPath $ExtraDir) {
         $rel = $f.FullName.Substring($ExtraDir.Length + 1) -replace '\\', '/'
         if (-not $keep.ContainsKey($rel)) { Remove-Item -LiteralPath $f.FullName -Force }
     }
+}
+
+if ($myIcon) {
+    Copy-Item -LiteralPath $myIcon -Destination (Join-Path $Root 'icon.png') -Force
+    $s = Get-State; $s.icon = Get-FileSha $myIcon 'SHA1'; Save-State $s
+    Write-Ok 'new pack icon taken from the Modrinth app'
 }
 
 Write-JsonFile $ManifestPath ([ordered]@{ files = $merged })

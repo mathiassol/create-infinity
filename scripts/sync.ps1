@@ -77,6 +77,20 @@ foreach ($rel in $extraFiles) {
 
 $state = Get-State   # re-read: update.ps1 may have written to it
 $state.managed = @(@($entries | ForEach-Object { $_.path }) + $stillManaged | Select-Object -Unique)
+
+# 4. Pack icon -> Modrinth app (only when the pack's icon changed, so a custom icon
+#    you picked yourself stays until the pack gets a new one).
+$iconFile = Join-Path $Root 'icon.png'
+if (Test-Path -LiteralPath $iconFile) {
+    $iconSha = Get-FileSha $iconFile 'SHA1'
+    if ($state.icon -ne $iconSha) {
+        . "$PSScriptRoot\appdb.ps1"
+        if (Set-AppIcon $iconFile) {
+            Write-Ok 'instance icon updated (restart the Modrinth app if it still shows the old one)'
+            $state.icon = $iconSha
+        }
+    }
+}
 Save-State $state
 
 if ($failed.Count -gt 0) {

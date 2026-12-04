@@ -143,11 +143,12 @@ function Get-ContentFiles($Info) {
 
 # Local, per-computer state. Never committed (see .gitignore).
 function Get-State {
-    $s = [ordered]@{ commit = $null; packVersion = $null; managed = @(); repoFiles = @{} }
+    $s = [ordered]@{ commit = $null; packVersion = $null; icon = $null; managed = @(); repoFiles = @{} }
     $j = Read-JsonFile $StatePath
     if ($j) {
         if ($j.commit) { $s.commit = [string]$j.commit }
         if ($j.packVersion) { $s.packVersion = [string]$j.packVersion }
+        if ($j.icon) { $s.icon = [string]$j.icon }
         if ($j.managed) { $s.managed = @($j.managed | Where-Object { $_ }) }
         if ($j.repoFiles) { foreach ($p in $j.repoFiles.PSObject.Properties) { $s.repoFiles[$p.Name] = [string]$p.Value } }
     }
@@ -160,6 +161,7 @@ function Save-State($State) {
     $out = [ordered]@{
         commit      = $State.commit
         packVersion = $State.packVersion
+        icon        = $State.icon
         managed     = @($State.managed | Sort-Object)
         repoFiles   = $sorted
     }
