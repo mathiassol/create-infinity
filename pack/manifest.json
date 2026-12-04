@@ -434,6 +434,21 @@
       "sha512": "461d06ec60b62e95c3a6cc47cff8a698658af3a09fe4ffd07f8645a3c31cb4078217d3a138acd8a52872b671513e678f51bb9a46d15b42d842362839bb35b8c7",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "title": "Simple Voice Chat",
+      "slug": "simple-voice-chat",
+      "projectId": "9eGKb6K1",
+      "versionId": "2s7zUspF",
+      "version": "neoforge-1.21.1-2.6.22",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "size": 4918442,
+      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+      "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+      "client": "optional",
+      "server": "optional"
     }
   ]
 }
