@@ -84,12 +84,12 @@ try {
         $env:PACK_SKIP_HOOK = '1'   # we sync ourselves below
         $code = Invoke-GitLive @('pull', '--rebase', '--autostash')
         if ($code -ne 0) { throw "git pull failed. Run 'git status' to see what is going on, then try again." }
-        if ($Force) { Write-Note "-Force does not reset files in a git folder. Use: git checkout -- config" }
+        if ($Force) { Write-Note "repair restores the mods; configs in a git folder are reset with: git checkout -- config" }
     } else {
         Update-FromZip $info ([bool]$Force)
     }
 
-    & "$PSScriptRoot\sync.ps1"
+    & "$PSScriptRoot\sync.ps1" -Force:([bool]$Force)
     $syncFailed = ($LASTEXITCODE -ne 0)
 
     # Warn when the pack moved to a new Minecraft / mod loader version.

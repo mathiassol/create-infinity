@@ -5,6 +5,8 @@
 #  - respects mods you disabled in the Modrinth app (*.jar.disabled)
 # Runs automatically from update.bat, publish.bat and after every `git pull`.
 
+param([switch]$Force)
+
 . "$PSScriptRoot\common.ps1"
 
 $info    = Get-PackInfo
@@ -39,13 +41,25 @@ foreach ($rel in @($state.managed)) {
 }
 
 # 2. Install / update everything in the manifest.
+#    3-way rule: a pack file that is missing locally but did NOT change in the pack since the
+#    last sync was removed/replaced by you on purpose (e.g. you are testing a mod update you
+#    haven't published yet) - leave it alone. -Force (repair.bat) restores everything.
+$oldSynced = $state.synced
+$newSynced = @{}
+$firstRun = ($oldSynced.Count -eq 0)
 foreach ($e in $entries) {
     $full = Get-FullPath $e.path
     if (Test-Path -LiteralPath "$full.disabled") {
         Write-Note "$($e.path) is disabled on this computer - leaving it off"
+        $newSynced[$e.path] = $e.sha1
         continue
     }
-    if ((Test-Path -LiteralPath $full) -and ((Get-FileSha $full 'SHA1') -eq $e.sha1)) { continue }
+    if ((Test-Path -LiteralPath $full) -and ((Get-FileSha $full 'SHA1') -eq $e.sha1)) { $newSynced[$e.path] = $e.sha1; continue }
+    if (-not $Force -and -not $firstRun -and $oldSynced[$e.path] -eq $e.sha1) {
+        Write-Note "$($e.path) was removed/changed by you - keeping your version (repair.bat restores it)"
+        $newSynced[$e.path] = $e.sha1
+        continue
+    }
 
     $tmp = "$full.part"
     try {
@@ -62,6 +76,7 @@ foreach ($e in $entries) {
         if ((Get-FileSha $tmp 'SHA512') -ne $e.sha512) { throw "downloaded file is corrupt (hash mismatch)" }
         Move-Item -LiteralPath $tmp -Destination $full -Force
         Write-Ok "installed $($e.path)"
+        $newSynced[$e.path] = $e.sha1
         $changes++
     } catch {
         if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
@@ -77,6 +92,7 @@ foreach ($rel in $extraFiles) {
 
 $state = Get-State   # re-read: update.ps1 may have written to it
 $state.managed = @(@($entries | ForEach-Object { $_.path }) + $stillManaged | Select-Object -Unique)
+$state.synced = $newSynced
 
 # 4. Pack icon -> Modrinth app (only when the pack's icon changed, so a custom icon
 #    you picked yourself stays until the pack gets a new one).

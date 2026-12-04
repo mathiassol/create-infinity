@@ -15,7 +15,7 @@
 #   -Refresh         look up every file on Modrinth again (refreshes names, links, client/server info)
 #   -Yes             no-op, kept so old shortcuts keep working
 
-param([string]$Message, [switch]$Yes, [switch]$Refresh)
+param([string]$Message, [switch]$Yes, [switch]$Refresh, [int]$Attempt = 1)
 
 . "$PSScriptRoot\common.ps1"
 
@@ -59,10 +59,16 @@ $branch = $info.branch
 $env:PACK_SKIP_HOOK = '1'
 
 # ---------------------------------------------------------------- 1. my changes
+# Base = what this folder was last synced to. Anything different locally is MY change.
 $base = @{}
-$baseText = Get-GitOutput @('show', 'HEAD:pack/manifest.json')
-if ($GitExit -eq 0 -and $baseText) {
-    foreach ($e in @((($baseText -join "`n") | ConvertFrom-Json).files)) { if ($e) { $base[$e.path] = $e } }
+$synced = (Get-State).synced
+if ($synced.Count -gt 0) {
+    foreach ($k in $synced.Keys) { $base[$k] = @{ sha1 = $synced[$k] } }
+} else {
+    $baseText = Get-GitOutput @('show', 'HEAD:pack/manifest.json')
+    if ($GitExit -eq 0 -and $baseText) {
+        foreach ($e in @((($baseText -join "`n") | ConvertFrom-Json).files)) { if ($e) { $base[$e.path] = $e } }
+    }
 }
 $local = @{}
 foreach ($rel in @(Get-ContentFiles $info)) { $local[$rel] = Get-FileSha (Get-FullPath $rel) 'SHA1' }
@@ -174,10 +180,6 @@ if ($myIcon) {
 Write-JsonFile $ManifestPath ([ordered]@{ files = $merged })
 Write-ModList $info $merged
 
-# Bring this folder in line (downloads what other people added).
-& "$PSScriptRoot\sync.ps1"
-if ($LASTEXITCODE -ne 0) { throw 'sync failed - not publishing.' }
-
 # ---------------------------------------------------------------- 5. commit + push
 $byPathOld = @{}; foreach ($e in $remoteEntries) { $byPathOld[$e.path] = $e }
 $byPathNew = @{}; foreach ($e in $merged) { $byPathNew[$e.path] = $e }
@@ -196,7 +198,8 @@ $status = @(Get-GitOutput @('status', '--porcelain'))
 if ($status.Count -eq 0) {
     Write-Host ''
     Write-Ok 'Nothing to publish - the pack already matches this folder.'
-    exit 0
+    & "$PSScriptRoot\sync.ps1"   # still pick up what other people published
+    exit $LASTEXITCODE
 }
 
 Write-Host ''
@@ -235,13 +238,18 @@ if ((Invoke-GitLive @('add', '-A')) -ne 0) { throw 'git add failed' }
 if ((Invoke-GitLive @('commit', '-q', '-m', $Message)) -ne 0) { throw 'git commit failed' }
 Write-Step 'Pushing to GitHub'
 if ((Invoke-GitLive @('push', '-u', 'origin', $branch)) -ne 0) {
-    Write-Note 'Someone published at the same time - merging their changes and retrying'
-    if ((Invoke-GitLive @('pull', '--rebase', 'origin', $branch)) -ne 0) {
-        throw 'Could not merge automatically. Run git status, fix the conflict, then git push.'
-    }
-    if ((Invoke-GitLive @('push', '-u', 'origin', $branch)) -ne 0) { throw 'git push failed' }
-    & "$PSScriptRoot\sync.ps1"
+    # Someone else pushed in the meantime. Don't let git try to merge the generated files:
+    # undo our commit (keeping every local file) and redo the whole publish on top of theirs.
+    if ($Attempt -ge 4) { throw 'git push keeps failing - check your internet / GitHub login and run publish.bat again.' }
+    Write-Note 'Someone published at the same time - redoing the publish on top of their changes'
+    Invoke-GitLive @('reset', '-q', '--mixed', 'HEAD~1') | Out-Null
+    Invoke-GitLive @('checkout', '-q', 'HEAD', '--', 'pack/manifest.json', 'MODS.md') | Out-Null
+    & $PSCommandPath -Message $Message -Attempt ($Attempt + 1)
+    exit $LASTEXITCODE
 }
+
+# Bring this folder in line (downloads what other people added, records the new base).
+& "$PSScriptRoot\sync.ps1"
 Write-Host ''
 Write-Host '  Published! Everyone gets it with update.bat (or git pull).' -ForegroundColor Green
 Write-Host "  A new .mrpack is being built: https://github.com/$($info.repo)/releases" -ForegroundColor Green

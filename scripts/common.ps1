@@ -142,28 +142,37 @@ function Get-ContentFiles($Info) {
 }
 
 # Local, per-computer state. Never committed (see .gitignore).
+#   managed   = files sync installed (it may delete these when the pack drops them)
+#   synced    = path -> sha1 of every pack file as of the last sync (the "base" for 3-way logic)
+#   repoFiles = path -> sha1 of every repo file as of the last zip update
 function Get-State {
-    $s = [ordered]@{ commit = $null; packVersion = $null; icon = $null; managed = @(); repoFiles = @{} }
+    $s = [ordered]@{ commit = $null; packVersion = $null; icon = $null; managed = @(); synced = @{}; repoFiles = @{} }
     $j = Read-JsonFile $StatePath
     if ($j) {
         if ($j.commit) { $s.commit = [string]$j.commit }
         if ($j.packVersion) { $s.packVersion = [string]$j.packVersion }
         if ($j.icon) { $s.icon = [string]$j.icon }
         if ($j.managed) { $s.managed = @($j.managed | Where-Object { $_ }) }
+        if ($j.synced) { foreach ($p in $j.synced.PSObject.Properties) { $s.synced[$p.Name] = [string]$p.Value } }
         if ($j.repoFiles) { foreach ($p in $j.repoFiles.PSObject.Properties) { $s.repoFiles[$p.Name] = [string]$p.Value } }
     }
     return $s
 }
 
-function Save-State($State) {
+function ConvertTo-SortedMap($Map) {
     $sorted = [ordered]@{}
-    foreach ($k in ($State.repoFiles.Keys | Sort-Object)) { $sorted[$k] = $State.repoFiles[$k] }
+    foreach ($k in ($Map.Keys | Sort-Object)) { $sorted[$k] = $Map[$k] }
+    return $sorted
+}
+
+function Save-State($State) {
     $out = [ordered]@{
         commit      = $State.commit
         packVersion = $State.packVersion
         icon        = $State.icon
         managed     = @($State.managed | Sort-Object)
-        repoFiles   = $sorted
+        synced      = (ConvertTo-SortedMap $State.synced)
+        repoFiles   = (ConvertTo-SortedMap $State.repoFiles)
     }
     Write-JsonFile $StatePath $out
 }
