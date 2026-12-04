@@ -481,6 +481,16 @@
       "server": "optional"
     },
     {
+      "path": "mods/framework-neoforge-1.21.1-0.13.11 (2).jar",
+      "title": "framework-neoforge-1.21.1-0.13.11 (2)",
+      "source": "repo",
+      "size": 387334,
+      "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+      "sha512": "bcc662c5588d0bd898f0878913b6d94d13e8fe7d58b54ae4fa15cf584a6ed5a4d202533f71f7ca40affcbd221da3d29d8b3af06329ae84faf75c68da99f27551",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "title": "ImmediatelyFast",
       "slug": "immediatelyfast",
