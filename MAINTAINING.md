@@ -45,14 +45,14 @@ That converts your instance into a git clone in place — worlds and settings un
 | Keep a config personal (never shared) | Add its path to the "Personal settings" block in `.gitignore` |
 | Roll back a bad change | `git revert <commit>` + `git push` (or download an older `.mrpack` from Releases) |
 
-`publish.bat` shows exactly which mods and files it's about to publish and asks before pushing.
+`publish.bat` is instant: no questions, it writes the commit message for you (e.g. "Add Create; update Sodium") and pushes. It prints exactly what it published.
 It merges with whatever other people pushed in the meantime, so two people publishing on the same day is fine.
 
 ### Rules of thumb
 
 - **Test before you publish.** Launch the game, load a world.
 - Only use mods that are on **Modrinth** when you can. Others work (they get stored in `pack/extra/`) but bloat the repo.
-- Don't publish your personal stuff: check the "Changed files" list `publish.bat` shows you. Say `n` if something looks wrong.
+- Don't publish your personal stuff: anything you changed in shared folders (like `config/`) goes out. Made a mistake? `git revert HEAD` + `git push`.
 - Big change (new mod loader version, removing a major mod)? Tell people first — it can break worlds.
 
 ## Repo admin (owner only)

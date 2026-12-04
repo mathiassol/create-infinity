@@ -8,9 +8,12 @@
 #   4. merge, rewrite pack/manifest.json + MODS.md, sync your folder
 #   5. commit and push straight to the main branch
 #
-#   -Message "text"  commit message (otherwise you are asked)
-#   -Yes             do not ask for confirmation
+# It never asks anything: the commit message is generated from the changes
+# (e.g. "Add Create; update Sodium; remove Jade").
+#
+#   -Message "text"  use your own commit message instead
 #   -Refresh         look up every file on Modrinth again (refreshes names, links, client/server info)
+#   -Yes             no-op, kept so old shortcuts keep working
 
 param([string]$Message, [switch]$Yes, [switch]$Refresh)
 
@@ -180,7 +183,7 @@ if ($status.Count -eq 0) {
 }
 
 Write-Host ''
-Write-Host 'About to publish:' -ForegroundColor White
+Write-Host 'Publishing:' -ForegroundColor White
 foreach ($x in $addedOnly)   { Write-Ok "add     $x" }
 foreach ($x in $updated)     { Write-Ok "update  $x" }
 foreach ($x in $removedOnly) { Write-Gone "remove  $x" }
@@ -193,18 +196,23 @@ $parts = @()
 if ($addedOnly.Count)   { $parts += 'add ' + ($addedOnly -join ', ') }
 if ($updated.Count)     { $parts += 'update ' + ($updatedTitles -join ', ') }
 if ($removedOnly.Count) { $parts += 'remove ' + ($removedOnly -join ', ') }
-$default = if ($parts.Count) { ($parts -join '; ') } else { 'Update configs' }
+if ($parts.Count -eq 0) {
+    # No mod changes: name what changed instead.
+    $paths = @($status | ForEach-Object { $_.Substring(3).Trim('"') })
+    if (@($paths | Where-Object { $_ -notlike 'config/*' }).Count -eq 0) { $parts += 'update configs' }
+    else {
+        $names = @($paths | Select-Object -First 3 | ForEach-Object { ($_.TrimEnd('/') -split '/')[-1] })
+        $more = if ($paths.Count -gt 3) { " and $($paths.Count - 3) more" } else { '' }
+        $parts += 'update ' + ($names -join ', ') + $more
+    }
+}
+$default = $parts -join '; '
 $default = $default.Substring(0, 1).ToUpper() + $default.Substring(1)
 if ($default.Length -gt 120) { $default = $default.Substring(0, 117) + '...' }
 
-if (-not $Message) {
-    $Message = Read-Host "Describe the change (Enter = '$default')"
-    if ([string]::IsNullOrWhiteSpace($Message)) { $Message = $default }
-}
-if (-not $Yes) {
-    $answer = Read-Host 'Publish this to everyone? [Y/n]'
-    if ($answer -match '^[nN]') { Write-Note 'Cancelled. Your local files are left as they are.'; exit 1 }
-}
+# No questions asked: the message is generated from the changes (pass -Message to override).
+if (-not $Message) { $Message = $default }
+Write-Host "Commit message: $Message" -ForegroundColor White
 
 if ((Invoke-GitLive @('add', '-A')) -ne 0) { throw 'git add failed' }
 if ((Invoke-GitLive @('commit', '-q', '-m', $Message)) -ne 0) { throw 'git commit failed' }
