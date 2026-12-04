@@ -17,10 +17,13 @@ New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 $files = @()
 foreach ($e in $entries) {
     if ($e.source -eq 'repo') { continue }   # shipped as an override instead
+    # Everything in the pack is meant to be installed on clients, so "optional" becomes "required".
+    $client = if ($e.client -eq 'unsupported') { 'unsupported' } else { 'required' }
+    $server = if ($e.server) { $e.server } else { 'required' }
     $files += [ordered]@{
         path      = $e.path
         hashes    = [ordered]@{ sha1 = $e.sha1; sha512 = $e.sha512 }
-        env       = [ordered]@{ client = $e.client; server = $e.server }
+        env       = [ordered]@{ client = $client; server = $server }
         downloads = @($e.url)
         fileSize  = [long]$e.size
     }
