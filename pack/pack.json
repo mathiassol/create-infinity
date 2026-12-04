@@ -7,5 +7,5 @@
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
   "contentFolders": ["mods", "resourcepacks", "shaderpacks"],
-  "overrides": ["config", "defaultconfigs", "kubejs", "pack", "scripts", "update.bat", "repair.bat", "publish.bat", "setup-git.bat"]
+  "overrides": ["icon.png", "config", "defaultconfigs", "kubejs", "pack", "scripts", "update.bat", "repair.bat", "publish.bat", "setup-git.bat"]
 }

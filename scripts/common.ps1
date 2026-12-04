@@ -2,6 +2,16 @@
 # Written for Windows PowerShell 5.1 (built into every Windows) and PowerShell 7+.
 # Keep this file ASCII-only: PowerShell 5.1 misreads UTF-8 files without a BOM.
 
+# When Windows PowerShell 5.1 is started from PowerShell 7 it inherits PS7's module path and
+# can't find built-in commands like Get-FileHash. Reset to the 5.1 defaults.
+if ($PSVersionTable.PSEdition -ne 'Core') {
+    $env:PSModulePath = (@(
+        (Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'WindowsPowerShell\Modules'),
+        (Join-Path $env:ProgramFiles 'WindowsPowerShell\Modules'),
+        (Join-Path $env:SystemRoot 'system32\WindowsPowerShell\v1.0\Modules')
+    ) -join ';')
+}
+
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'   # the progress bar makes downloads 10x slower on PS 5.1
 try {

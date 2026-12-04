@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" align="right" alt="">
+
 # Create Infinity
 
 Our friend group's Minecraft modpack — **Minecraft 1.21.1 · NeoForge**.

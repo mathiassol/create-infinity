@@ -43,6 +43,7 @@ That converts your instance into a git clone in place — worlds and settings un
 | Bump NeoForge / Minecraft version | Change it in the Modrinth app, edit `minecraft` / `loaderVersion` in `pack/pack.json`, update mods → `publish.bat`. Players get a warning telling them to switch. |
 | Share a new folder (e.g. `kubejs/`, `defaultconfigs/`) | Add `!/folder/` to `.gitignore` **and** to `overrides` in `pack/pack.json` (kubejs & defaultconfigs are already in both) |
 | Keep a config personal (never shared) | Add its path to the "Personal settings" block in `.gitignore` |
+| Change the pack icon / name | Replace `icon.png` (square PNG, 256x256 is good) / edit `name` in `pack/pack.json` → `publish.bat`. Applies to new installs from the .mrpack |
 | Roll back a bad change | `git revert <commit>` + `git push` (or download an older `.mrpack` from Releases) |
 
 `publish.bat` is instant: no questions, it writes the commit message for you (e.g. "Add Create; update Sodium") and pushes. It prints exactly what it published.
