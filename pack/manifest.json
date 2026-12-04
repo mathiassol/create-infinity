@@ -434,21 +434,6 @@
       "sha512": "461d06ec60b62e95c3a6cc47cff8a698658af3a09fe4ffd07f8645a3c31cb4078217d3a138acd8a52872b671513e678f51bb9a46d15b42d842362839bb35b8c7",
       "client": "optional",
       "server": "optional"
-    },
-    {
-      "path": "mods/wardenteleporter-1.1.0.jar",
-      "title": "Create: warden Teleporter",
-      "slug": "create-warden-teleporter",
-      "projectId": "hycseTqq",
-      "versionId": "16JJuC1I",
-      "version": "1.0.0",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/hycseTqq/versions/16JJuC1I/wardenteleporter-1.1.0.jar",
-      "size": 50595,
-      "sha1": "d61035048beca1dc69c0e8026ad5b33cd2ee2287",
-      "sha512": "02236e802938955addd6b436b36ce41ff085cc926b1849d306f953cc860bff6d86a779ea653578c681b66cf65ef7acfed5a48edeeba0fce1db6e2e7ae930cabf",
-      "client": "required",
-      "server": "required"
     }
   ]
 }
