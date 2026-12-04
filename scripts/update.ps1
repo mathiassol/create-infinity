@@ -47,8 +47,10 @@ function Update-FromZip($Info, [bool]$ForceCopy) {
             $newFiles[$rel] = $hash
             $dest = Get-FullPath $rel
             $exists = Test-Path -LiteralPath $dest
-            # Unchanged upstream since last update -> keep the local copy (keeps your own config tweaks).
-            if ($exists -and -not $ForceCopy -and $state.repoFiles[$rel] -eq $hash) { continue }
+            # Pack/tool files must always match the repo. For everything else (configs):
+            # unchanged upstream since last update -> keep the local copy (keeps your own tweaks).
+            $toolFile = $rel -like 'pack/*' -or $rel -like 'scripts/*' -or $rel -like '*.bat' -or $rel -like '*.md'
+            if ($exists -and -not $ForceCopy -and -not $toolFile -and $state.repoFiles[$rel] -eq $hash) { continue }
             if ($exists -and (Get-FileSha $dest 'SHA1') -eq $hash) { continue }
             $dir = Split-Path -Parent $dest
             if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
