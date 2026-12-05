@@ -13,6 +13,9 @@ if ($PSVersionTable.PSEdition -ne 'Core') {
 }
 
 $ErrorActionPreference = 'Stop'
+# Git for Windows asks "Deletion of directory ... failed. Should I try again? (y/n)" when a folder is
+# in use (Minecraft / the Modrinth app open). Never ask - just leave the folder, it does no harm.
+$env:GIT_ASK_YESNO = 'false'
 $ProgressPreference = 'SilentlyContinue'   # the progress bar makes downloads 10x slower on PS 5.1
 try {
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
@@ -253,6 +256,15 @@ function Resolve-PackConflicts {
         Get-GitOutput @('rebase', '--abort') | Out-Null
     }
     if (Test-Path -LiteralPath (Join-Path $gitDir 'MERGE_HEAD')) { Get-GitOutput @('merge', '--abort') | Out-Null }
+    # A pull that was cancelled (Ctrl+C) can leave its set-aside changes behind as MERGE_AUTOSTASH,
+    # which blocks the next pull ("cannot lock ref 'MERGE_AUTOSTASH': reference already exists").
+    # Move them into the normal stash list (nothing is lost) and clear the ref.
+    $leftover = @(Get-GitOutput @('rev-parse', '-q', '--verify', 'MERGE_AUTOSTASH'))[0]
+    if ($leftover) {
+        Get-GitOutput @('stash', 'store', '-m', 'leftover from a cancelled update', $leftover) | Out-Null
+        Get-GitOutput @('update-ref', '-d', 'MERGE_AUTOSTASH') | Out-Null
+        Write-Note 'cleaned up a cancelled update (your old local changes are kept in: git stash list)'
+    }
 
     $unmerged = @(Get-GitOutput @('-c', 'core.quotepath=off', 'diff', '--name-only', '--diff-filter=U') | Where-Object { $_ })
     if ($unmerged.Count -eq 0) { return $false }
