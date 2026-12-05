@@ -36,7 +36,7 @@ New shared texture packs show up in Options → Resource Packs; your own texture
 | Problem | Fix |
 |---|---|
 | Game crashes / mods missing after an update | Close Minecraft, run `pull.bat` again |
-| You messed up a config and want the pack defaults back | Run `repair.bat` |
+| You messed up a config and want the defaults back | Close Minecraft and delete that file from `config/` - the mod recreates it on the next launch |
 | Update says "the pack now uses a different Minecraft / loader version" | Instance → Settings → Installation → set the version it tells you |
 | You added your own mod and the game crashes with "duplicate mod" | Delete that jar from the `mods` folder |
 | Nothing works | Delete the instance and install again from the `.mrpack` (back up `saves` first!) |

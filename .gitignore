@@ -16,15 +16,15 @@
 !/*.bat
 !/pack/
 !/scripts/
-!/config/
-!/defaultconfigs/
 !/kubejs/
 
-# Personal settings that should stay per-person
-/config/sodium-options.json
-/config/iris.properties
-/config/jei/world/
-/config/essential/
+# Configs are NOT shared - mods create their own, and everyone keeps their own settings.
+# Only these pack-defining ones are synced (also list them in "overrides" in pack/pack.json):
+!/config/
+/config/*
+!/config/tectonic.json
+!/config/c2me.toml
+!/config/DistantHorizons.toml
 
 # Junk
 *.bak

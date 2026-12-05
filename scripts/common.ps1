@@ -242,6 +242,91 @@ function Clear-PullBlockers([string]$Branch) {
     }
 }
 
+# Gets the folder out of a half-finished pull ("you have unmerged files").
+# That happens when 'git pull --rebase --autostash' puts your local changes back and one of them
+# conflicts with what someone else pushed to the same file (often a config a mod rewrote by itself).
+# For every conflicted file the pushed version wins and your copy (with both versions marked
+# <<<<<<< / >>>>>>> inside) is saved in .pack-backup\<time>\. Returns $true if it fixed something.
+function Resolve-PackConflicts {
+    $gitDir = Join-Path $Root '.git'
+    if ((Test-Path -LiteralPath (Join-Path $gitDir 'rebase-merge')) -or (Test-Path -LiteralPath (Join-Path $gitDir 'rebase-apply'))) {
+        Get-GitOutput @('rebase', '--abort') | Out-Null
+    }
+    if (Test-Path -LiteralPath (Join-Path $gitDir 'MERGE_HEAD')) { Get-GitOutput @('merge', '--abort') | Out-Null }
+
+    $unmerged = @(Get-GitOutput @('-c', 'core.quotepath=off', 'diff', '--name-only', '--diff-filter=U') | Where-Object { $_ })
+    if ($unmerged.Count -eq 0) { return $false }
+
+    $topStash = @(Get-GitOutput @('stash', 'list', '-n', '1'))[0]
+    $backupDir = Join-Path $Root ('.pack-backup\' + (Get-Date -Format 'yyyy-MM-dd_HH-mm-ss'))
+    foreach ($rel in $unmerged) {
+        $full = Get-FullPath $rel
+        if (Test-Path -LiteralPath $full -PathType Leaf) {
+            $dest = Join-Path $backupDir ($rel -replace '/', '\')
+            $destParent = Split-Path -Parent $dest
+            if (-not (Test-Path -LiteralPath $destParent)) { New-Item -ItemType Directory -Force -Path $destParent | Out-Null }
+            Copy-Item -LiteralPath $full -Destination $dest -Force
+        }
+        Get-GitOutput @('checkout', 'HEAD', '--', $rel) | Out-Null
+        if ($script:GitExit -eq 0) {
+            Write-Note "$rel conflicted with someone else's change - using theirs, yours is saved in $backupDir"
+            continue
+        }
+        # Not in the pushed version any more. If it is now a local-only file (e.g. a config that
+        # stopped being shared) keep yours; otherwise it was really removed from the pack.
+        Get-GitOutput @('rm', '-q', '--cached', '--', $rel) | Out-Null
+        Get-GitOutput @('check-ignore', '-q', '--', $rel) | Out-Null
+        if ($script:GitExit -eq 0) {
+            if ($full -and (Test-Path -LiteralPath $full)) {
+                # the working file may contain conflict markers - prefer the clean copy from the stash
+                if ($topStash -match 'autostash') { [void](Save-GitBlob "stash@{0}:$rel" $full) }
+            }
+            Write-Note "$rel is no longer shared - kept your version"
+        } else {
+            if (Test-Path -LiteralPath $full) { Remove-Item -LiteralPath $full -Force }
+            Write-Note "$rel was removed from the pack - your copy is saved in $backupDir"
+        }
+    }
+    Get-GitOutput @('reset', '-q') | Out-Null
+    # The non-conflicting stashed changes were already put back; the stash is only a leftover now.
+    if ($topStash -match 'autostash') { Get-GitOutput @('stash', 'drop', '-q') | Out-Null }
+    return $true
+}
+
+# Writes one file from git history to disk, byte for byte.
+function Save-GitBlob([string]$Spec, [string]$Destination) {
+    $psi = New-Object Diagnostics.ProcessStartInfo
+    $psi.FileName = 'git'
+    $psi.Arguments = (@('-C', $Root, 'cat-file', 'blob', $Spec) | ForEach-Object { Format-Arg $_ }) -join ' '
+    $psi.UseShellExecute = $false
+    $psi.RedirectStandardOutput = $true
+    $psi.CreateNoWindow = $true
+    $dir = Split-Path -Parent $Destination
+    if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
+    $p = [Diagnostics.Process]::Start($psi)
+    $fs = [IO.File]::Create($Destination)
+    try { $p.StandardOutput.BaseStream.CopyTo($fs) } finally { $fs.Close() }
+    $p.WaitForExit()
+    if ($p.ExitCode -ne 0) { Remove-Item -LiteralPath $Destination -Force -ErrorAction SilentlyContinue }
+    return ($p.ExitCode -eq 0)
+}
+
+# When a config stops being shared, git deletes it on everyone's next pull. Put those files back
+# (they become local-only, ignored files) so nobody loses their settings. $Before = HEAD before the pull.
+function Restore-DroppedConfigs([string]$Before) {
+    if (-not $Before) { return }
+    $gone = @(Get-GitOutput @('-c', 'core.quotepath=off', 'diff', '--name-only', '--diff-filter=D', $Before, 'HEAD', '--', 'config', 'defaultconfigs') | Where-Object { $_ })
+    $n = 0
+    foreach ($rel in $gone) {
+        $full = Get-FullPath $rel
+        if (Test-Path -LiteralPath $full) { continue }
+        Get-GitOutput @('check-ignore', '-q', '--', $rel) | Out-Null
+        if ($script:GitExit -ne 0) { continue }          # still shared -> it was really removed
+        if (Save-GitBlob "${Before}:$rel" $full) { $n++ }
+    }
+    if ($n -gt 0) { Write-Ok "kept $n config file(s) that are no longer shared (they are yours now)" }
+}
+
 # Runs git and returns its stdout lines. Exit code is left in $script:GitExit.
 function Get-GitOutput([string[]]$GitArgs) {
     $old = $ErrorActionPreference

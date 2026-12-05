@@ -93,10 +93,15 @@ if ($Refresh) { $changedPaths = @($local.Keys) }
 $remoteHasBranch = [bool](Get-GitOutput @('ls-remote', '--heads', 'origin', $branch))
 if ($remoteHasBranch) {
     Write-Step 'Getting the latest changes from GitHub'
+    [void](Resolve-PackConflicts)              # left over from an earlier pull
+    $before = @(Get-GitOutput @('rev-parse', 'HEAD'))[0]
     Clear-PullBlockers $branch
-    if ((Invoke-GitLive @('pull', '--rebase', '--autostash', 'origin', $branch)) -ne 0) {
+    $pullCode = Invoke-GitLive @('pull', '--rebase', '--autostash', 'origin', $branch)
+    $fixed = Resolve-PackConflicts              # the pull itself may leave conflicts behind
+    if ($pullCode -ne 0 -and -not $fixed) {
         throw "git pull failed. Fix it (git status), then run push.bat again."
     }
+    Restore-DroppedConfigs $before
 }
 $remoteEntries = @(Get-ManifestEntries)
 

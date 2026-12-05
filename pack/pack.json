@@ -7,5 +7,5 @@
   "loader": "neoforge",
   "loaderVersion": "21.1.268",
   "contentFolders": ["mods", "shared-resourcepacks"],
-  "overrides": ["icon.png", "config", "defaultconfigs", "kubejs", "pack", "scripts", "pull.bat", "repair.bat", "push.bat", "setup-git.bat"]
+  "overrides": ["icon.png", "config/tectonic.json", "config/c2me.toml", "config/DistantHorizons.toml", "kubejs", "pack", "scripts", "pull.bat", "repair.bat", "push.bat", "setup-git.bat"]
 }

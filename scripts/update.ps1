@@ -59,6 +59,8 @@ function Update-FromZip($Info, [bool]$ForceCopy) {
         }
         foreach ($rel in @($state.repoFiles.Keys)) {
             if ($newFiles.ContainsKey($rel)) { continue }
+            # A config that is no longer shared stays as your own file instead of being deleted.
+            if ($rel -like 'config/*' -or $rel -like 'defaultconfigs/*') { continue }
             $dest = Get-FullPath $rel
             if (Test-Path -LiteralPath $dest) { Remove-Item -LiteralPath $dest -Force; Write-Gone "removed $rel" }
         }
@@ -82,9 +84,13 @@ try {
     if (Test-GitRepo) {
         Write-Step 'Pulling the latest changes with git'
         $env:PACK_SKIP_HOOK = '1'   # we sync ourselves below
+        [void](Resolve-PackConflicts)          # left over from an earlier pull
+        $before = @(Get-GitOutput @('rev-parse', 'HEAD'))[0]
         Clear-PullBlockers $info.branch
         $code = Invoke-GitLive @('pull', '--rebase', '--autostash')
-        if ($code -ne 0) { throw "git pull failed. Run 'git status' to see what is going on, then try again." }
+        $fixed = Resolve-PackConflicts          # the pull itself may leave conflicts behind
+        if ($code -ne 0 -and -not $fixed) { throw "git pull failed. Run 'git status' to see what is going on, then try again." }
+        Restore-DroppedConfigs $before
         if ($Force) { Write-Note "repair restores the mods; configs in a git folder are reset with: git checkout -- config" }
     } else {
         Update-FromZip $info ([bool]$Force)
