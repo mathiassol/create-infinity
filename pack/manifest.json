@@ -511,14 +511,29 @@
       "server": "optional"
     },
     {
-      "path": "mods/framework-neoforge-1.21.1-0.13.11 (2).jar",
-      "title": "framework-neoforge-1.21.1-0.13.11 (2)",
+      "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "title": "framework-neoforge-1.21.1-0.13.11",
       "source": "repo",
       "size": 387334,
       "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
       "sha512": "bcc662c5588d0bd898f0878913b6d94d13e8fe7d58b54ae4fa15cf584a6ed5a4d202533f71f7ca40affcbd221da3d29d8b3af06329ae84faf75c68da99f27551",
       "client": "required",
       "server": "required"
+    },
+    {
+      "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "title": "Fusion (Connected Textures)",
+      "slug": "fusion-connected-textures",
+      "projectId": "p19vrgc2",
+      "versionId": "bMsje0Q7",
+      "version": "1.3.17-neoforge-mc1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/bMsje0Q7/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "size": 949827,
+      "sha1": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8",
+      "sha512": "1d7d353816c092b6eab640dc63c7a52615a71572cfecde593d3790b0b47160008b938f50955ff4308fceee67308badcdd215aa8936a1cf2388db0dec9015c986",
+      "client": "required",
+      "server": "unsupported"
     },
     {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -671,6 +686,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/Platform-neoforge-1.21.1-1.4.2.jar",
+      "title": "Platform",
+      "slug": "platform",
+      "projectId": "i6fiqm5y",
+      "versionId": "rh4p4ixM",
+      "version": "1.4.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/rh4p4ixM/Platform-neoforge-1.21.1-1.4.2.jar",
+      "size": 550771,
+      "sha1": "38947983b65b08bffdcbbc347949a7bc5c6426e1",
+      "sha512": "24f9640cc830ffc9b921f89187aaa2ee41aeb9949b36a9ab11b94313c9f4eebb94e5aa7ee3089237f677d3c72aa860bb2bf332c900030c8f7dd5bbcc25ece73a",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
       "title": "Polymorph",
       "slug": "polymorph",
@@ -818,6 +848,21 @@
       "sha1": "db15156eec4320c2997c4dd4948119472de01224",
       "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
       "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "title": "Vanilla Backport",
+      "slug": "vanillabackport",
+      "projectId": "6xwxDTgf",
+      "versionId": "mGS7BxD4",
+      "version": "1.2.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/6xwxDTgf/versions/mGS7BxD4/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "size": 63870495,
+      "sha1": "12871e5330f8b33df7740a975047fc9a584d0387",
+      "sha512": "89b0fbe66fb26cbc74d8ba55d2e6c76ea9652a0812582a955b1f32604a1d033f2be59f06df7cd4232520b8edba6074ac724525136d5ceaa1cfce88a53ab7d9a0",
+      "client": "required",
       "server": "required"
     },
     {
