@@ -616,6 +616,21 @@
       "server": "required"
     },
     {
+      "path": "mods/createdeco-2.1.3.jar",
+      "title": "Create Deco",
+      "slug": "create-deco",
+      "projectId": "sMvUb4Rb",
+      "versionId": "qrcMVoBD",
+      "version": "2.1.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+      "size": 3328498,
+      "sha1": "93d9eff58b46c6953e907d071e6be4e3ce07be38",
+      "sha512": "c536662f9d47ad57a37419165ded14835b23ad6c3e82a920298ecd7ee074244b0b6062ef9cc7ea4501ddd35919a840faccd7fc64e43eb8df31e12076681c3c0d",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
       "title": "Create: Diesel Generators",
       "slug": "create-diesel-generators",
@@ -657,6 +672,21 @@
       "size": 1283517,
       "sha1": "4ad5c181c805a548e15892500b07c0c0f88f0734",
       "sha512": "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/createframed-1.21.1-1.8.2.jar",
+      "title": "Create: Framed",
+      "slug": "create-framed",
+      "projectId": "15fFZ3f4",
+      "versionId": "yioQUGiO",
+      "version": "1.8.2+1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/yioQUGiO/createframed-1.21.1-1.8.2.jar",
+      "size": 2871366,
+      "sha1": "222c998ffc62cd734e1318134c7f182c68f2b527",
+      "sha512": "38a3ad408a563543ebee89da2e3dd624188864d42d2d208ac695f2fc2240f6a3c26746ec516aa4b1e0ff45ced8de97317328dbae594bb18f914003680bceaf00",
       "client": "required",
       "server": "required"
     },
@@ -762,6 +792,21 @@
       "size": 2087298,
       "sha1": "61c1bd1b4fd9afa856d9952f932cf6005b91364c",
       "sha512": "79de95ca85ccb17f622c9caff7a2dfded5dfb1845953010e0e9db662a9cf99545d9ba0aeb67a16ee21454525fdeb5eed88d683bc4271d3b2324870299ef4fd39",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/Design-n-Decor-1.21.1-2.2b.jar",
+      "title": "Create: Design n' Decor",
+      "slug": "create-design-n-decor",
+      "projectId": "x49wilh8",
+      "versionId": "uQsIRky8",
+      "version": "2.2b",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+      "size": 6329899,
+      "sha1": "ff5f0411a3d82e15d69b65617128f6d54e818e1b",
+      "sha512": "d888553c8a254c3654f8da2ae2cae0bb642594546c71988739c93bf6b18668145e0ce5b1c20ae0544b9b6019f17e4da944bd5bc17e4c6b73e7f1374cfa2c9db9",
       "client": "required",
       "server": "required"
     },
@@ -1044,6 +1089,21 @@
       "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
+      "title": "Create: Interiors",
+      "slug": "interiors",
+      "projectId": "r4Knci2k",
+      "versionId": "gBrfZy6S",
+      "version": "0.6.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/r4Knci2k/versions/gBrfZy6S/interiors-1.21.1-neoforge-0.6.1.jar",
+      "size": 486912,
+      "sha1": "a558777ef4510da2f4d32ca3da6ac7384c9a9940",
+      "sha512": "68b0d915e41fb0ce9d12a8c580d688a604770ded2b21e963058aa6d80cbc5661c481416d051a541395b5c79f461edcb658046e53cfcfb405179a450662ed01b5",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
