@@ -226,6 +226,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/cinematic_respawn-1.21.1-neoforge-1.5.0.jar",
+      "title": "Cinematic Respawn",
+      "slug": "cinematic-respawn",
+      "projectId": "CFJWaa89",
+      "versionId": "jrylbjTD",
+      "version": "1.21.1-neoforge-1.5.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/CFJWaa89/versions/jrylbjTD/cinematic_respawn-1.21.1-neoforge-1.5.0.jar",
+      "size": 39805,
+      "sha1": "67867848629125e18c194d1c56ac098d368e5810",
+      "sha512": "1b7f8564e5bddf3278ca423fa055cef290ae0b773439b7ddfbfa4fdef9588bbe0bd8aea388b946ae2d7bf93dd3eae36dfbf66f58e74ed06477f3d7049c4b235f",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "title": "Cloth Config API",
       "slug": "cloth-config",
