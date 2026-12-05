@@ -1166,6 +1166,21 @@
       "server": "required"
     },
     {
+      "path": "mods/polytone-1.21-5.3.8-neoforge.jar",
+      "title": "Polytone",
+      "slug": "polytone",
+      "projectId": "3qAYkBMB",
+      "versionId": "Ty5Aowoi",
+      "version": "1.21-5.3.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/Ty5Aowoi/polytone-1.21-5.3.8-neoforge.jar",
+      "size": 1806379,
+      "sha1": "e9814fe5f81b66e1017a74ba5f8df1669b9ac2b4",
+      "sha512": "35a74af530df7819c0cb6877b51e094bd1738732a36f5c32f5e515172753acc2c10d9107d67d712fd6b946960c931d727029e8a9c1dfa84c31930e026d96b4e2",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar",
       "title": "Create Aeronautics: Portable Engine Liquid Fuel",
       "slug": "create-aeronautics-portable-engine-liquid-fuel",
@@ -1533,6 +1548,16 @@
       "sha1": "7b9f0b4d62a6e30505f8e64ebb58dfd2dc46c81e",
       "sha512": "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8af7b5570403d83c88ebfb53296969af47198fdb637058753d3974278",
       "client": "unsupported",
+      "server": "required"
+    },
+    {
+      "path": "shared-resourcepacks/Enhanced 26.3 (no UI).zip",
+      "title": "Enhanced 26.3 (no UI)",
+      "source": "repo",
+      "size": 7187964,
+      "sha1": "36128a6fc027a9bc0596d17deca8df78022fc2a7",
+      "sha512": "a59fc3ef74d2af4ab65522d71c6c98c3a5b2f0f61fe151e28dcef4d53ae760f45617a654a4bed7905921ec2a6aca4ec75171b00c77adcdd3595873e0b651f2cb",
+      "client": "required",
       "server": "required"
     },
     {
