@@ -1166,6 +1166,16 @@
       "server": "required"
     },
     {
+      "path": "mods/studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
+      "title": "studious-keybinds-neoforge-1.21.1-1.0.8-beta.1",
+      "source": "repo",
+      "size": 50696,
+      "sha1": "774dae2a81ba825edd5decde37f466b052aeeb5e",
+      "sha512": "6ff5dbcec683a0a8c01912c37a6c22971c571bf50e62720816c1854717e5d0ce3732867815f78af3d63c84ecea714e3e8238a8ae9e2c98facd608b4321b17abe",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/tcdcommons-3.12.8+neoforge-1.21.1-rev.1.jar",
       "title": "TCDCommons API",
       "slug": "tcdcommons",
@@ -1196,17 +1206,17 @@
       "server": "required"
     },
     {
-      "path": "mods/tracks_plus-1.0.5.jar",
+      "path": "mods/tracks_plus-1.0.6b7.jar",
       "title": "Create: Tracks+",
       "slug": "create-tracks-plus",
       "projectId": "E8eHF2Yl",
-      "versionId": "cju2ayQC",
-      "version": "1.0.5",
+      "versionId": "qUDRhHla",
+      "version": "1.0.6b7",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/cju2ayQC/tracks_plus-1.0.5.jar",
-      "size": 610174,
-      "sha1": "87f72a49f53d7cf4202a11e4fc68f9bd18ab2c38",
-      "sha512": "69f8d8cf46ed16cd9b567e3e12a1f07b94dded56a5d236efec13088960dbc1453acbd48811ad620223a923311b53d73cf1ba0a85a0baebacd1c4a6c16c048ab7",
+      "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/qUDRhHla/tracks_plus-1.0.6b7.jar",
+      "size": 613537,
+      "sha1": "a1df1c19211ce8288e241dc8c3f9167694b20a8f",
+      "sha512": "b250a25a78de9fceeafd8d26c85d1b91948db903ea39e58df6afb6224e60268f59d42a40a3485cfaa705c2f501d0f73b6eaa25905457a0643a4873b12824db20",
       "client": "required",
       "server": "required"
     },
