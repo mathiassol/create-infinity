@@ -256,6 +256,21 @@
       "server": "required"
     },
     {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "title": "CoroUtil",
+      "slug": "coroutil",
+      "projectId": "rLLJ1OZM",
+      "versionId": "H2YXCYUY",
+      "version": "1.21.0-1.3.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "size": 63981,
+      "sha1": "b044c51d00d60b5645a0c0890812935cd933555f",
+      "sha512": "daae9e37acddedccad05e3f8e565f8b4c237f25b2462e043428f88b32fc27e4bc3a00955ed7426a7d7f93f068b4e96b37e2e42d121d40fdf94a31b6c2b7440e0",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/Create Aeronautics Gyroscope Stabilizers.jar",
       "title": "Create Aeronautics: Gyro Stabilizers",
       "slug": "create-aeronautics-gyroscope-stabilizers",
@@ -626,6 +641,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/let-them-talk-1.0.3+1.21.1+neoforge.jar",
+      "title": "Let Them Talk (LTT)",
+      "slug": "let-them-talk",
+      "projectId": "SZ1DDiij",
+      "versionId": "sN2SDI5K",
+      "version": "1.0.3+1.21.1+neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/SZ1DDiij/versions/sN2SDI5K/let-them-talk-1.0.3%2B1.21.1%2Bneoforge.jar",
+      "size": 400668,
+      "sha1": "2630391c120accf077537c3a8e471f8b23add90b",
+      "sha512": "7b628d6da0af1f079f59f5de46daf847b5006365cf9609d11084680f0f2bebee75e86d4244b25198bff5ee47c132ff668e24705a44e002a2c0eab14940fb9a66",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
       "title": "Lithium",
       "slug": "lithium",
@@ -684,6 +714,21 @@
       "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+      "title": "Not Enough Animations",
+      "slug": "not-enough-animations",
+      "projectId": "MPCX6s5C",
+      "versionId": "f9RkhlA0",
+      "version": "1.12.7",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/f9RkhlA0/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+      "size": 1868196,
+      "sha1": "137a878ed276a3dfab2715df1864d14f60bd3237",
+      "sha512": "0d0a2080c14a513962e9183aae028649b0d40514881481735141d7e137a3e9d5751f6c5468ace369bde09f81c15c06f76e3f8f5785f8c783fce2c26a4f3c4fbf",
+      "client": "required",
+      "server": "unsupported"
     },
     {
       "path": "mods/Platform-neoforge-1.21.1-1.4.2.jar",
@@ -806,6 +851,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/spawnanimations-v1.11.6-mc1.17-26.3.9-mod.jar",
+      "title": "Spawn Animations",
+      "slug": "spawn-animations",
+      "projectId": "zrzYrlm0",
+      "versionId": "xFTfXEwk",
+      "version": "1.11.6+mod",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/zrzYrlm0/versions/xFTfXEwk/spawnanimations-v1.11.6-mc1.17-26.3.9-mod.jar",
+      "size": 240770,
+      "sha1": "d2b94aa76c395df17f2fdda31c145a49c83d3ca3",
+      "sha512": "c2da9e00064d697c52016c2d823c6f5a079a2fb71ae4e23566be2dc064a3825b28d687c03cc309853188bad0a2ba3cac66653b550003e14c3f1fac7098e46f3b",
+      "client": "optional",
+      "server": "required"
+    },
+    {
       "path": "mods/struts-1.3.1.jar",
       "title": "Strut Your Stuff (Struts)",
       "slug": "strut-your-stuff",
@@ -866,17 +926,17 @@
       "server": "required"
     },
     {
-      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.26.jar",
       "title": "Simple Voice Chat",
       "slug": "simple-voice-chat",
       "projectId": "9eGKb6K1",
-      "versionId": "2s7zUspF",
-      "version": "neoforge-1.21.1-2.6.22",
+      "versionId": "BdfNq5zU",
+      "version": "neoforge-1.21.1-2.6.26",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
-      "size": 4918442,
-      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
-      "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/BdfNq5zU/voicechat-neoforge-1.21.1-2.6.26.jar",
+      "size": 4936690,
+      "sha1": "290776453dcd26131f466ea3af80f2e480068cbb",
+      "sha512": "919033cadb14715630d2904b682daa063de8b4a7482fe75559fc20a6b7c7e03c2f27e18770a5102d35e5ecc7539f64bf8f44039fd7eeea406547f1d748145edf",
       "client": "optional",
       "server": "optional"
     },
@@ -892,6 +952,21 @@
       "size": 1297458,
       "sha1": "a159d8f9491854fcec77536bb07c73fdfdded422",
       "sha512": "da04d48e89500b34505730b1f9f5c672a6b2f0bebcec3fdc96ade98871c361a5db3b699d1f5908caa1777e17581bcb269bdcb4da03ba11ec6bd24dd31a3a35bc",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
+      "title": "What Are They Up To (Watut)",
+      "slug": "what-are-they-up-to",
+      "projectId": "AtB5mHky",
+      "versionId": "uWr2aTW9",
+      "version": "1.21.0-1.2.7",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar",
+      "size": 432269,
+      "sha1": "07cfb8fb1269f1eae1056492912e3544be979f62",
+      "sha512": "b96bd6146344a86e4ad45fd4c274a15f0e146bcc13747940f8b9f0ea21c8ea8bca4d005444f2bf8082f29ec7ad1ce03507764ddfbdda64ac9284d8ac400b44c5",
       "client": "required",
       "server": "required"
     },
