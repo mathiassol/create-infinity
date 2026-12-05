@@ -17,25 +17,23 @@ You need the **[Modrinth app](https://modrinth.com/app)**. You do **not** need g
 
 ## Update to the newest version
 
-1. Close Minecraft
-2. In the Modrinth app: right-click the instance → **Open folder**
-3. Double-click **`pull.bat`**
+**You don't have to do anything.** Every time you press **Play**, a small window checks for updates,
+installs them and closes by itself, then the game starts. If you're offline it just lets you play.
 
-That's it. Your worlds, screenshots, keybinds, video settings and shaders are never touched.
+You can also update without starting the game: double-click **Update Create Infinity** on your desktop.
+
+> **First time only:** in the Modrinth app right-click the instance → **Open folder** → double-click
+> **`pull.bat`** once. That turns on the automatic updates and adds the desktop shortcut.
+
+Your worlds, screenshots, keybinds, video settings and shaders are never touched.
 New shared texture packs show up in Options → Resource Packs; your own texture packs stay yours.
-
-> **Lazy mode — update automatically every time you press Play:**
-> instance → **Settings** → **Launch hooks** → turn on custom hooks → put this in **Pre-launch**:
-> ```
-> powershell -NoProfile -ExecutionPolicy Bypass -File scripts\update.ps1 -Hook
-> ```
-> (`-Hook` means the game still starts if you're offline or GitHub is down.)
 
 ## Something broke?
 
 | Problem | Fix |
 |---|---|
-| Game crashes / mods missing after an update | Close Minecraft, run `pull.bat` again |
+| Game crashes / mods missing after an update | Close Minecraft, double-click **Update Create Infinity** again |
+| The update window says it couldn't update | Click **Copy details** and paste it in the group chat |
 | You messed up a config and want the defaults back | Close Minecraft and delete that file from `config/` - the mod recreates it on the next launch |
 | Update says "the pack now uses a different Minecraft / loader version" | Instance → Settings → Installation → set the version it tells you |
 | You added your own mod and the game crashes with "duplicate mod" | Delete that jar from the `mods` folder |

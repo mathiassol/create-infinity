@@ -159,6 +159,15 @@ if (Test-Path -LiteralPath $iconFile) {
 }
 Save-State $state
 
+# 6. Updater window: run it automatically when Play is pressed (Modrinth pre-launch hook)
+#    and keep the "Update <pack>" shortcuts. Best-effort, never fails the update.
+. "$PSScriptRoot\appdb.ps1"
+switch (Set-UpdaterHook) {
+    'set'    { Write-Ok 'the pack now updates itself every time you press Play' }
+    'custom' { Write-Note 'you have your own pre-launch hook in the Modrinth app - left it alone (auto-update on Play is off)' }
+}
+foreach ($where in @(Install-UpdaterShortcuts)) { Write-Ok "added an 'Update' shortcut ($where)" }
+
 if ($failed.Count -gt 0) {
     Write-Host ''
     Write-Host 'Some files could not be synced:' -ForegroundColor Red

@@ -97,3 +97,99 @@ function Set-AppIcon([string]$PngPath) {
         return $false
     }
 }
+
+# ---------------------------------------------------------------- updater window integration
+# The updater window (scripts\updater-gui.ps1) runs with NO console through conhost --headless.
+# Forward slashes on purpose: the Modrinth app splits hook commands like a shell (backslash = escape),
+# and it runs them from inside the instance folder, so a relative path works for everyone.
+$script:UpdaterHookCommand = 'conhost.exe --headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/updater-gui.ps1 -OnLaunch'
+
+# Makes the Modrinth app run the updater every time this instance is started (Play button).
+# Leaves a pre-launch hook alone if someone set their own. Returns 'set', 'ok', 'custom' or $null.
+function Set-UpdaterHook {
+    try {
+        if (-not (Initialize-AppDb)) { return $null }
+        $id = [PackTools.AppDb]::Run($script:AppDbPath, $false, 'SELECT id FROM instances WHERE path = ?', [string[]]@($script:InstanceFolder))
+        if (-not $id) { return $null }
+        $hasRow = [PackTools.AppDb]::Run($script:AppDbPath, $false, 'SELECT count(*) FROM instance_launch_overrides WHERE instance_id = ?', [string[]]@($id))
+        if ($hasRow -ne '1') { return $null }
+        $current = [PackTools.AppDb]::Run($script:AppDbPath, $false,
+            'SELECT json_extract(overrides, ''$.hooks.pre_launch'') FROM instance_launch_overrides WHERE instance_id = ?', [string[]]@($id))
+        if ($current -eq $script:UpdaterHookCommand) { return 'ok' }
+        # ours (any older version of it) or empty -> replace; anything else is someone's own hook
+        if ($current -and $current -notmatch 'update\.ps1|updater-gui\.ps1') { return 'custom' }
+        [void][PackTools.AppDb]::Run($script:AppDbPath, $true,
+            'UPDATE instance_launch_overrides SET overrides = jsonb_set(overrides, ''$.hooks.pre_launch'', ?) WHERE instance_id = ?',
+            [string[]]@($script:UpdaterHookCommand, $id))
+        return 'set'
+    } catch {
+        return $null
+    }
+}
+
+# A Windows .ico made from icon.png (PNG-in-ICO, supported since Windows Vista).
+function New-UpdaterIcon([string]$PngPath, [string]$IcoPath) {
+    Add-Type -AssemblyName System.Drawing
+    $src = New-Object Drawing.Bitmap($PngPath)
+    try {
+        $bmp = New-Object Drawing.Bitmap(256, 256)
+        $g = [Drawing.Graphics]::FromImage($bmp)
+        $g.InterpolationMode = 'HighQualityBicubic'
+        $g.DrawImage($src, 0, 0, 256, 256)
+        $g.Dispose()
+        $ms = New-Object IO.MemoryStream
+        $bmp.Save($ms, [Drawing.Imaging.ImageFormat]::Png)
+        $bmp.Dispose()
+        $png = $ms.ToArray()
+    } finally { $src.Dispose() }
+    $out = New-Object IO.MemoryStream
+    $w = New-Object IO.BinaryWriter($out)
+    $w.Write([uint16]0); $w.Write([uint16]1); $w.Write([uint16]1)          # ICONDIR: reserved, type=icon, count
+    $w.Write([byte]0); $w.Write([byte]0); $w.Write([byte]0); $w.Write([byte]0)   # 256x256, no palette
+    $w.Write([uint16]1); $w.Write([uint16]32)                               # planes, bits per pixel
+    $w.Write([uint32]$png.Length); $w.Write([uint32]22)                     # data size, data offset
+    $w.Write($png)
+    $w.Flush()
+    [IO.File]::WriteAllBytes($IcoPath, $out.ToArray())
+}
+
+# "Update <pack>" shortcuts that open the updater window without any console:
+#   - in the instance folder (always kept up to date)
+#   - on the desktop, once (if you delete it, it stays deleted)
+function Install-UpdaterShortcuts {
+    try {
+        $packName = (Get-PackInfo).name
+        $gui = Join-Path $Root 'scripts\updater-gui.ps1'
+        $ico = Join-Path $Root '.pack-updater.ico'
+        $png = Join-Path $Root 'icon.png'
+        if ((Test-Path -LiteralPath $png) -and -not (Test-Path -LiteralPath $ico)) { New-UpdaterIcon $png $ico }
+
+        $shell = New-Object -ComObject WScript.Shell
+        $make = {
+            param([string]$LinkPath)
+            $lnk = $shell.CreateShortcut($LinkPath)
+            $lnk.TargetPath = Join-Path $env:SystemRoot 'System32\conhost.exe'
+            $lnk.Arguments = '--headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File "' + $gui + '"'
+            $lnk.WorkingDirectory = $Root
+            $lnk.Description = "Update $packName to the newest version"
+            if (Test-Path -LiteralPath $ico) { $lnk.IconLocation = "$ico,0" }
+            $lnk.Save()
+        }
+        $made = @()
+        $local = Join-Path $Root "Update $packName.lnk"
+        if (-not (Test-Path -LiteralPath $local) -or $shell.CreateShortcut($local).Arguments -notlike "*$gui*") { & $make $local; $made += 'instance folder' }
+
+        $marker = Join-Path $Root '.pack-desktop-shortcut'
+        if (-not (Test-Path -LiteralPath $marker)) {
+            $desktop = [Environment]::GetFolderPath('Desktop')
+            if ($desktop -and (Test-Path -LiteralPath $desktop)) {
+                & $make (Join-Path $desktop "Update $packName.lnk")
+                $made += 'desktop'
+            }
+            Set-Content -LiteralPath $marker -Value 'desktop shortcut created once - delete the shortcut if you do not want it' -Encoding ASCII
+        }
+        return $made
+    } catch {
+        return @()
+    }
+}
