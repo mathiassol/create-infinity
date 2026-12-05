@@ -16,6 +16,21 @@
       "server": "required"
     },
     {
+      "path": "mods/aeroworks-1.5.0.jar",
+      "title": "Create: Aeroworks",
+      "slug": "create-aeroworks",
+      "projectId": "P26k79kP",
+      "versionId": "6kk7ruR3",
+      "version": "1.5.0+mc1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/P26k79kP/versions/6kk7ruR3/aeroworks-1.5.0.jar",
+      "size": 790152,
+      "sha1": "0dffcd74781e2f7d0495c4aad1165eb3473476ec",
+      "sha512": "d79435aaf9c8d8697d1cb5a95b2189ab00ac1387dcbcdc0fbd701a25a22678eba2107e55b8da47bf0089282280ee2b3ff36418d9d7bda744b210d5fa5f4ca697",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "title": "AppleSkin",
       "slug": "appleskin",
@@ -147,6 +162,21 @@
       "size": 1438535,
       "sha1": "c209e451ae6830dc2cc83c3b3cc9cb0490778998",
       "sha512": "5e94655294b568e08e7d04de7ce369811baad3c01355a614e04933c5c46e6f33700cc44688e9038b61ded245c8bb1cd0c01d14ab8369898ac3a0dfb263a7deed",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/cbc_equally_opposite-0.1.3.jar",
+      "title": "Create Big Cannons: Equally Opposite",
+      "slug": "create-big-cannons-equally-opposite",
+      "projectId": "9PsdRq7Q",
+      "versionId": "NHXvaWNX",
+      "version": "0.1.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/9PsdRq7Q/versions/NHXvaWNX/cbc_equally_opposite-0.1.3.jar",
+      "size": 160112,
+      "sha1": "4ae8b803ea19ae155f31d86bc646993aac5a3fc8",
+      "sha512": "a32e91408f149b44269326de89b2f8872ad40ea43891ba3d8e39129aa3fed119c1e5074b0de23239d0d16d245381215e0e6917fb89f4ddc34e3a64659f77b8cd",
       "client": "required",
       "server": "required"
     },
@@ -286,6 +316,36 @@
       "server": "required"
     },
     {
+      "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+      "title": "Create: Connected",
+      "slug": "create-connected",
+      "projectId": "Vg5TIO6d",
+      "versionId": "nu0SRAzo",
+      "version": "1.3.4-mc1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+      "size": 6806594,
+      "sha1": "62d5040bc2411dda50b09187d721388255b285a1",
+      "sha512": "05dd0871ae5813b4cc395be5a667e93ffd85e50a86543744331257dd65ea9ba3b801486c557d1687bf114fe446e5265ab10fce606c499f25b313d8af561641f4",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/create_easy_structures-0.2a-neoforge-1.21.1.jar",
+      "title": "Create: Easy Structures",
+      "slug": "create-easy-structures",
+      "projectId": "z69Pxatv",
+      "versionId": "ECkmsrG4",
+      "version": "0.2a",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/z69Pxatv/versions/ECkmsrG4/create_easy_structures-0.2a-neoforge-1.21.1.jar",
+      "size": 469490,
+      "sha1": "5878bdf8facd954cce7da3a55ab1d5274fe4ef6d",
+      "sha512": "69c340c6ef729d41e3ecb71de5d7d8db53a32dd08780458bb8828a960cd54d5d53dc19ad2aa948a0e7328013fef49dc5276edb6641eec33a52fe5f6ba373c75c",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/create_radar-5.1.3-1.21.1.jar",
       "title": "Create: Radars",
       "slug": "create-radars",
@@ -297,6 +357,21 @@
       "size": 5736688,
       "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
       "sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
+      "title": "Create: Misc and Things",
+      "slug": "create-misc-and-things",
+      "projectId": "uWrs8XlB",
+      "versionId": "zfExofVB",
+      "version": "4.1.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/uWrs8XlB/versions/zfExofVB/create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
+      "size": 1055815,
+      "sha1": "d483dc9564ec37db97dfca306e439c998a7366bb",
+      "sha512": "3e4530d97403cd8efabd3ac0dddfc2360b3c94b0cfc061ed36546a56d8857d1a4d95094c92087387c87904e117d3c05fd415d0f0062b9e3f83de7c663efb87b8",
       "client": "required",
       "server": "required"
     },
@@ -361,6 +436,36 @@
       "server": "required"
     },
     {
+      "path": "mods/CreateDragonsPlus-1.11.9.jar",
+      "title": "Create: Dragons Plus",
+      "slug": "create-dragons-plus",
+      "projectId": "dzb1a5WV",
+      "versionId": "b0u9vk8C",
+      "version": "1.11.9",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+      "size": 1085674,
+      "sha1": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
+      "sha512": "43299e49afe7132515aa8ad545b8c9566d90f12cfb39456b3d6e1ebc8e03f05787fbc420e7cc9495df4d6b585d13e7a4c4c7385f82f20aeb829c9491b725af53",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/create-enchantment-industry-2.4.2.jar",
+      "title": "Create: Enchantment Industry",
+      "slug": "create-enchantment-industry",
+      "projectId": "JWGBpFUP",
+      "versionId": "qUpvzZ83",
+      "version": "2.4.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar",
+      "size": 1283517,
+      "sha1": "4ad5c181c805a548e15892500b07c0c0f88f0734",
+      "sha512": "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/createliquidfuel-3.0.0-1.21.1.jar",
       "title": "Create: Liquid Fuel",
       "slug": "create-liquid-fuel",
@@ -391,6 +496,36 @@
       "server": "required"
     },
     {
+      "path": "mods/createsa_tank_fix-1.3.jar",
+      "title": "Create: Stuff 'N Additions - Tank Fix (Spout, Curios & Upgrade)",
+      "slug": "create-stuff-and-addition-tank-fix",
+      "projectId": "LANuxfjR",
+      "versionId": "4VObKKFd",
+      "version": "1.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/LANuxfjR/versions/4VObKKFd/createsa_tank_fix-1.3.jar",
+      "size": 48514,
+      "sha1": "8e3214432c1d0137b34d6e098be30032874db3e4",
+      "sha512": "e1e55a15149dc1247c41cf1fda52c8e4c6f5703ed5e20b4c9fb3916fffb6001e03514cd229e4340d34366b8a6386250e2decd8432c166d81078ea988ecb3ebb6",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/create-stones-2.0.1.jar",
+      "title": "Create: Stones",
+      "slug": "create-stones",
+      "projectId": "KKlx33Ch",
+      "versionId": "ndmghTMU",
+      "version": "2.0.1+mod",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/KKlx33Ch/versions/ndmghTMU/create-stones-2.0.1.jar",
+      "size": 219969,
+      "sha1": "80e327f4f791b511e5197409dccafac0a76cdf39",
+      "sha512": "dc2ff19f57f6a627fd1d924c97257b329047fb79d0f82eec481046ecd39d40e390a3abfb0c854551554182a8573b417fe64e40aaf2d4c1fb934e0e60e88cee6e",
+      "client": "optional",
+      "server": "required"
+    },
+    {
       "path": "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
       "title": "Create Stuff 'N Additions",
       "slug": "create-stuff-additions",
@@ -418,6 +553,21 @@
       "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
       "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
       "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/deployer-1.1.0.jar",
+      "title": "Create: Deployer API",
+      "slug": "deployer",
+      "projectId": "OZhUIuou",
+      "versionId": "Ft787w8j",
+      "version": "1.1.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/Ft787w8j/deployer-1.1.0.jar",
+      "size": 2087298,
+      "sha1": "61c1bd1b4fd9afa856d9952f932cf6005b91364c",
+      "sha512": "79de95ca85ccb17f622c9caff7a2dfded5dfb1845953010e0e9db662a9cf99545d9ba0aeb67a16ee21454525fdeb5eed88d683bc4271d3b2324870299ef4fd39",
+      "client": "required",
       "server": "required"
     },
     {
@@ -496,6 +646,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/extra_gauges-2.2.0.jar",
+      "title": "Create: Extra Gauges",
+      "slug": "extra-gauges",
+      "projectId": "6YJgomwt",
+      "versionId": "nfiXMLiA",
+      "version": "2.2.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/6YJgomwt/versions/nfiXMLiA/extra_gauges-2.2.0.jar",
+      "size": 1086230,
+      "sha1": "fe16fe8793ddb74de259d554fa357bf5b3eb39bd",
+      "sha512": "76cc83b2c1ce49314d2d788baa59416d0be6eda41bbc0b73c6dad74405f2e1a9a6de1b8be46097a4fc3767ac2e264522905c4e311985fa1941aaa9f1a84c1918",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
       "title": "FerriteCore",
       "slug": "ferrite-core",
@@ -509,6 +674,21 @@
       "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/flyhigher-1.21.1-1.1.0.jar",
+      "title": "Create: FlyHigher-ç´ä¸ä¹é",
+      "slug": "flyhigher",
+      "projectId": "cePRJjRZ",
+      "versionId": "WPBGGFVT",
+      "version": "1.1.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/cePRJjRZ/versions/WPBGGFVT/flyhigher-1.21.1-1.1.0.jar",
+      "size": 18773,
+      "sha1": "f88262fe75d2a89b075bc46bec77ed80bd93445b",
+      "sha512": "8958493348be421498e6d1278d680393906553dc687d21d1abc827096a3d5635b19780251786c7b99c54416aae9fe4afeb755c2774cf67d3afbe814a36d233e9",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
@@ -639,6 +819,36 @@
       "sha512": "7b628d6da0af1f079f59f5de46daf847b5006365cf9609d11084680f0f2bebee75e86d4244b25198bff5ee47c132ff668e24705a44e002a2c0eab14940fb9a66",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/linearbearing-1.3.5.jar",
+      "title": "Create: Linear Bearing",
+      "slug": "linear-bearing",
+      "projectId": "ZTwCjE7O",
+      "versionId": "8SJdnoXS",
+      "version": "1.3.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ZTwCjE7O/versions/8SJdnoXS/linearbearing-1.3.5.jar",
+      "size": 203626,
+      "sha1": "eea526a9e5b22ef1482f3f6f739d65a53681f1f0",
+      "sha512": "c9862f34cac34c09109dec8257056f88228d0d751cf1c4f57627eff4cecfecae4c6685f8a06786b7a17f6ed21164a285b4b7242fd68dba0e22d2ad53d35eed78",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/linearbearingsfix-1.0.3.jar",
+      "title": "Linear Bearings Fix",
+      "slug": "linear-bearings-fix",
+      "projectId": "xLxyRluH",
+      "versionId": "MQ6XuOMQ",
+      "version": "1.0.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/xLxyRluH/versions/MQ6XuOMQ/linearbearingsfix-1.0.3.jar",
+      "size": 28688,
+      "sha1": "035f3e0654522796aab12ba9161fe5e7fbeb9fa3",
+      "sha512": "a468de73f1cd009cd7ad522e7c998d68ad2cdb397359e42e9872a172a1dbcbd0117c712d6ed7ed6fc94b6a9f5788e5cb9234b553f0f018269855844e1c2b00e9",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -851,6 +1061,21 @@
       "server": "required"
     },
     {
+      "path": "mods/SSRD-1.8.8-1.21.1.jar",
+      "title": "Separate Sable Render Distance (Create Aeronautics Addon)",
+      "slug": "ssrd",
+      "projectId": "fJ183v3D",
+      "versionId": "Zdhm9p2k",
+      "version": "1.8.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/Zdhm9p2k/SSRD-1.8.8-1.21.1.jar",
+      "size": 74365,
+      "sha1": "0639b720f16bfc817724b029433b55acbfb76ce7",
+      "sha512": "d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/struts-1.3.1.jar",
       "title": "Strut Your Stuff (Struts)",
       "slug": "strut-your-stuff",
@@ -893,6 +1118,21 @@
       "sha1": "db15156eec4320c2997c4dd4948119472de01224",
       "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
       "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/tracks_plus-1.0.5.jar",
+      "title": "Create: Tracks+",
+      "slug": "create-tracks-plus",
+      "projectId": "E8eHF2Yl",
+      "versionId": "cju2ayQC",
+      "version": "1.0.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/cju2ayQC/tracks_plus-1.0.5.jar",
+      "size": 610174,
+      "sha1": "87f72a49f53d7cf4202a11e4fc68f9bd18ab2c38",
+      "sha512": "69f8d8cf46ed16cd9b567e3e12a1f07b94dded56a5d236efec13088960dbc1453acbd48811ad620223a923311b53d73cf1ba0a85a0baebacd1c4a6c16c048ab7",
+      "client": "required",
       "server": "required"
     },
     {
