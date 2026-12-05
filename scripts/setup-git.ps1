@@ -1,5 +1,5 @@
 # Turns this instance folder into a git clone of the pack repo (for maintainers).
-# Safe to run on a folder that was installed from the .mrpack or kept up to date with update.bat.
+# Safe to run on a folder that was installed from the .mrpack or kept up to date with pull.bat.
 # Safe to run again - it only fixes what is missing.
 
 . "$PSScriptRoot\common.ps1"
@@ -51,6 +51,6 @@ if (-not $mail) {
 
 Write-Host ''
 Write-Host '  All set. You are now a maintainer:' -ForegroundColor Green
-Write-Host '   - update.bat / git pull   get the newest pack'
-Write-Host '   - publish.bat             publish your mod + config changes to everyone'
+Write-Host '   - pull.bat / git pull   get the newest pack'
+Write-Host '   - push.bat              publish your mod + config changes to everyone'
 Write-Host '  The first push opens a browser window to log in to GitHub.'

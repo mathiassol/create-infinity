@@ -3,7 +3,7 @@
 #  - removes files that an earlier sync installed but the pack no longer has
 #  - never touches files you added yourself (it only warns about them)
 #  - respects mods you disabled in the Modrinth app (*.jar.disabled)
-# Runs automatically from update.bat, publish.bat and after every `git pull`.
+# Runs automatically from pull.bat, push.bat and after every `git pull`.
 
 param([switch]$Force)
 
@@ -163,7 +163,7 @@ if ($failed.Count -gt 0) {
     Write-Host ''
     Write-Host 'Some files could not be synced:' -ForegroundColor Red
     foreach ($f in $failed) { Write-Host "  x $f" -ForegroundColor Red }
-    Write-Host 'Close Minecraft, check your internet connection, and run update.bat again.' -ForegroundColor Red
+    Write-Host 'Close Minecraft, check your internet connection, and run pull.bat again.' -ForegroundColor Red
     exit 1
 }
 if ($changes -eq 0) { Write-Ok 'all files already up to date' }

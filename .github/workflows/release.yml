@@ -38,7 +38,7 @@ jobs:
           PREV=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
           {
             echo "Install: Modrinth app > + > Import > choose the .mrpack below."
-            echo "Already installed? Run **update.bat** in the instance folder."
+            echo "Already installed? Run **pull.bat** in the instance folder."
             echo
             echo "### Changes"
             if [ -n "$PREV" ]; then

@@ -19,7 +19,7 @@ You need the **[Modrinth app](https://modrinth.com/app)**. You do **not** need g
 
 1. Close Minecraft
 2. In the Modrinth app: right-click the instance → **Open folder**
-3. Double-click **`update.bat`**
+3. Double-click **`pull.bat`**
 
 That's it. Your worlds, screenshots, keybinds, video settings and shaders are never touched.
 New shared texture packs show up in Options → Resource Packs; your own texture packs stay yours.
@@ -35,7 +35,7 @@ New shared texture packs show up in Options → Resource Packs; your own texture
 
 | Problem | Fix |
 |---|---|
-| Game crashes / mods missing after an update | Close Minecraft, run `update.bat` again |
+| Game crashes / mods missing after an update | Close Minecraft, run `pull.bat` again |
 | You messed up a config and want the pack defaults back | Run `repair.bat` |
 | Update says "the pack now uses a different Minecraft / loader version" | Instance → Settings → Installation → set the version it tells you |
 | You added your own mod and the game crashes with "duplicate mod" | Delete that jar from the `mods` folder |
@@ -49,4 +49,4 @@ Still stuck? [Open an issue](https://github.com/mathiassol/create-infinity/issue
 
 ## For maintainers
 
-See **[MAINTAINING.md](MAINTAINING.md)**. Short version: change mods in the Modrinth app → double-click `publish.bat`.
+See **[MAINTAINING.md](MAINTAINING.md)**. Short version: change mods in the Modrinth app → double-click `push.bat`.

@@ -23,15 +23,15 @@
     // The narrow, claustrophobic noodle-shaped caves.
     "noodle_enabled": true,
     // Alters ore generation to generate at more acceptable levels when min_y is lowered.
-    "ore_fix": false,
+    "ore_fix": true,
     // The tunneling, medium sized spaghetti-shaped caves.
     "spaghetti_enabled": true
   },
   "continents": {
     // Horizontally scales continents. Lower values = larger continents and oceans between them.
-    "continents_scale": 0.13,
+    "continents_scale": 0.1,
     // Horizontally scales erosion, primarily impacting mountains. Lower values = thicker mountain ranges and terrain between them.
-    "erosion_scale": 0.25,
+    "erosion_scale": 0.18,
     // The threshold where plateau terrain becomes flatter terrain. Positive numbers favor flat terrain and negative numbers favor plateau terrain.
     "flat_terrain_skew": 0.1,
     // Some jungles generate massive pillars that can extend upwards of a hundred blocks tall.
@@ -39,7 +39,7 @@
     // Skews terrain towards or away from oceans. Lower values = more oceans. Above -0.45, deep oceans will not spawn! Above -0.2, oceans will not spawn!
     "ocean_offset": -0.8,
     // Horizontally scales the ridge noise, primarily impacting rivers and terrain around them like plateaus. Lower values = wider rivers and terrain between them.
-    "ridge_scale": 0.25,
+    "ridge_scale": 0.2,
     // Underground rivers under snowy biomes will generate with ice.
     "river_ice": false,
     // Underground rivers will rarely generate with hanging lanterns.
@@ -58,19 +58,19 @@
     // When disabled, the mod lays dormant and does nothing. Game restart required!
     "mod_enabled": true,
     // Offsets the y-level snow in cold biomes like Taigas starts at.
-    "snow_start_offset": 128
+    "snow_start_offset": 200
   },
   "global_terrain": {
     // Increases the effects of Vertical Scale on mountainous terrain. This will increase the scale of mountains and plateaus faster than lowlands.
-    "elevation_boost": 0.0,
+    "elevation_boost": 0.3,
     // Rare, deep underground tunnels of lava sometimes generate at the bottom of the world.
     "lava_tunnels": true,
-    "max_y": 320,
-    "min_y": -64,
+    "max_y": 640,
+    "min_y": -128,
     // Greatly smoothens out the terrain like Tectonic v2, removing staircasing artifacts at the cost of strange/broken generation in deep oceans and windswept biomes.
     "ultrasmooth": false,
     // Vertically stretches terrain above sea level. Doubling this value will double the surface's height at a given point from sea level.
-    "vertical_scale": 1.125
+    "vertical_scale": 1.75
   },
   "islands": {
     "enabled": true,

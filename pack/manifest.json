@@ -76,6 +76,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "title": "Balm",
+      "slug": "balm",
+      "projectId": "MBAkmtvl",
+      "versionId": "b9HO7oBA",
+      "version": "21.0.68+neoforge-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+      "size": 786009,
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
       "title": "Better Advancements",
       "slug": "better-advancements",
@@ -224,6 +239,21 @@
       "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/cloud_tweaks+1.21-0.4.1-neoforge.jar",
+      "title": "Cloud Tweaks",
+      "slug": "cloud_tweaks",
+      "projectId": "3VF0kOsp",
+      "versionId": "oLdRl6XY",
+      "version": "0.4.1+1.21",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/3VF0kOsp/versions/oLdRl6XY/cloud_tweaks%2B1.21-0.4.1-neoforge.jar",
+      "size": 727838,
+      "sha1": "65005a2a34824de988afed6b9b207a412b2ccfd7",
+      "sha512": "958055cfd26cd477af2e63f8c0e528a01c0e016099ea80b78131fde91acd107ecb42f4fb0452f0efb0c25c89a5b022a2c9453eea8032008304f91ade6528d141",
+      "client": "required",
+      "server": "unsupported"
     },
     {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -419,6 +449,21 @@
       "sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8",
       "client": "required",
       "server": "required"
+    },
+    {
+      "path": "mods/createbetterfps-1.21.1-1.1.5.jar",
+      "title": "CreateBetterFps",
+      "slug": "createbetterfps",
+      "projectId": "lMYIHZNH",
+      "versionId": "dxmPYimo",
+      "version": "1.1.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar",
+      "size": 26542,
+      "sha1": "c06111569e30af58d1cec4b4ee4b545f0021172a",
+      "sha512": "d98deec79eefb8e0c8ddda7def8a46f4c66402a213da5242f8ff029f43b844e68914fa31af3c8aed646d131ee9bfac3a63032df399b1f76cc99b5c312f32df24",
+      "client": "required",
+      "server": "unsupported"
     },
     {
       "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
@@ -911,6 +956,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "title": "NetherPortalFix",
+      "slug": "netherportalfix",
+      "projectId": "nPZr02ET",
+      "versionId": "O09BGtgh",
+      "version": "21.1.1+neoforge-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/nPZr02ET/versions/O09BGtgh/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "size": 211972,
+      "sha1": "9f1ba483216aebce1ee6185601231158684f5de8",
+      "sha512": "be26c53b4e7aa9dc27b05fe4cafdd120a3d1356410b35d25381d473bd9a7aa19ce6cec1bb982fda842f2a663d15dec5d12248b50141f9479a5e9ec33ed2ab3f7",
+      "client": "unsupported",
+      "server": "required"
+    },
+    {
       "path": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
       "title": "Not Enough Animations",
       "slug": "not-enough-animations",
@@ -1224,6 +1284,21 @@
       "sha512": "cc2dc46dcaa0424c820cb7931fd2ceb3826669934189c011fd1ebd5692cdf7652c725034abec2828bfea2238c9615d6f9c36e3e01e21fc9eb44551eb51e06fe3",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "title": "YetAnotherConfigLib (YACL)",
+      "slug": "yacl",
+      "projectId": "1eAoo2KR",
+      "versionId": "7TVdVtxF",
+      "version": "3.8.2+1.21.1-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "size": 1118651,
+      "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+      "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/zfastnoise-1.0.13+1.21.1+neoforge.jar",
