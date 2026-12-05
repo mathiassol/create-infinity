@@ -59,6 +59,13 @@
     "entity": true,
     "entity_variant": true
   },
+  "mekanism": {
+    "chemical": true,
+    "remove_builtin": true,
+    "fluid": true,
+    "energy": true,
+    "tooltip_renderer": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -70,7 +77,23 @@
     "block_properties": false,
     "mod_name": true
   },
+  "appliedcreate": {
+    "grid_node_state": true,
+    "power_storage": true
+  },
   "balm": {
     "jade": true
+  },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
   }
 }

@@ -1,6 +1,21 @@
 {
   "files": [
     {
+      "path": "mods/AdvancedAE-1.6.12-1.21.1.jar",
+      "title": "AdvancedAE",
+      "slug": "advancedae",
+      "projectId": "rxYaglEe",
+      "versionId": "ablTMAjP",
+      "version": "1.6.12-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/rxYaglEe/versions/ablTMAjP/AdvancedAE-1.6.12-1.21.1.jar",
+      "size": 4791255,
+      "sha1": "9358ccfa5477c7ab1c5ffab6c831e105fe46ecc3",
+      "sha512": "ab61c57355649a967a0bcf6b9413cd6b62728d26e914543b3231eea33bde5571536bd589ae1ac026d46799711508c942284c3419e19ff5d5bf80f1045442f33a",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/aerocopycats-1.1.1.jar",
       "title": "Copycats+ aeronautics weight",
       "slug": "copycats-plus-aeronautics-weight",
@@ -46,6 +61,51 @@
       "server": "optional"
     },
     {
+      "path": "mods/appliedcreate-1.21.1-1.1.8.jar",
+      "title": "Applied Create",
+      "slug": "applied-create",
+      "projectId": "XmZgyZzj",
+      "versionId": "rqrW3P8C",
+      "version": "1.1.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/XmZgyZzj/versions/rqrW3P8C/appliedcreate-1.21.1-1.1.8.jar",
+      "size": 442774,
+      "sha1": "0c2ba09e5828c6389ce1634d8e48313891a45015",
+      "sha512": "916dd94c82669afee2413a1f7e6bac8054d65e81ed4895f81ad8c2cd131964fcfba4520f33e2fd8f4a3b92f72ad08effa15e7c40456089d72dc863de1de31d01",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/appliedenergistics2-19.2.20.jar",
+      "title": "Applied Energistics 2",
+      "slug": "ae2",
+      "projectId": "XxWD5pD3",
+      "versionId": "7Ac6mXbf",
+      "version": "19.2.20",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+      "size": 8242323,
+      "sha1": "6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28",
+      "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/Applied-Mekanistics-1.6.3.jar",
+      "title": "Applied Mekanistics",
+      "slug": "applied-mekanistics",
+      "projectId": "IiATswDj",
+      "versionId": "TpUCzFaW",
+      "version": "1.6.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/IiATswDj/versions/TpUCzFaW/Applied-Mekanistics-1.6.3.jar",
+      "size": 149709,
+      "sha1": "bec4a47269ec23bca2329742e13409bfde69c5c3",
+      "sha512": "1a693c3c05862805bd88cf1265fd4b9b98b2da4efe986c9ff26efa0e675df14373983ffdf7ededb26f07864b6702fabc299ac1a06fb8fa35de0b341b596dbf9b",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/azimuth-1.4.10.jar",
       "title": "Azimuth API",
       "slug": "azimuth-api",
@@ -89,6 +149,21 @@
       "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
+      "title": "Better Advanced Tooltips",
+      "slug": "better-advanced-tooltips",
+      "projectId": "iHLDc0eo",
+      "versionId": "uPFbnD32",
+      "version": "2101.1.0-build.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
+      "size": 37653,
+      "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+      "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
@@ -391,6 +466,21 @@
       "server": "required"
     },
     {
+      "path": "mods/create_mekanism_compat-0.1.21.jar",
+      "title": "Create Aeronautics: Mekanism Compatibility",
+      "slug": "create-aeronautics-mekanism-compatibility",
+      "projectId": "4TghD0jp",
+      "versionId": "fmumFNcF",
+      "version": "0.1.21",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/4TghD0jp/versions/fmumFNcF/create_mekanism_compat-0.1.21.jar",
+      "size": 139829,
+      "sha1": "048742b32d94daeba286e85d57ce6aa961f36280",
+      "sha512": "d4b95d140c8a8f8ddb8ef51f038381fe75fdd765e689450ef380005ca0439f0d50131e9c43d1a3eca27e71fb6303883dd6d4e511ee59b256d2191557bcaf8a20",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/create_radar-5.1.3-1.21.1.jar",
       "title": "Create: Radars",
       "slug": "create-radars",
@@ -448,6 +538,21 @@
       "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
       "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
       "client": "optional",
+      "server": "required"
+    },
+    {
+      "path": "mods/createaddition-1.7.2.jar",
+      "title": "Create Crafts & Additions",
+      "slug": "createaddition",
+      "projectId": "kU1G12Nn",
+      "versionId": "hsjVajlP",
+      "version": "neoforge-1.21.1-1.7.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+      "size": 1772844,
+      "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+      "sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
+      "client": "required",
       "server": "required"
     },
     {
@@ -851,6 +956,36 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "title": "Geckolib",
+      "slug": "geckolib",
+      "projectId": "8BmcQJ2H",
+      "versionId": "k7D9pAsm",
+      "version": "4.9.6",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "size": 639024,
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+      "client": "required",
+      "server": "optional"
+    },
+    {
+      "path": "mods/guideme-21.1.22.jar",
+      "title": "GuideME",
+      "slug": "guideme",
+      "projectId": "Ck4E7v7R",
+      "versionId": "QeYKsstN",
+      "version": "21.1.22",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
+      "size": 9332340,
+      "sha1": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
+      "sha512": "2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "title": "ImmediatelyFast",
       "slug": "immediatelyfast",
@@ -926,6 +1061,21 @@
       "server": "required"
     },
     {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "title": "Kotlin for Forge",
+      "slug": "kotlin-for-forge",
+      "projectId": "ordsPcFz",
+      "versionId": "9ZlVvei8",
+      "version": "5.13.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "size": 7364729,
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+      "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
       "title": "Krypton Reno",
       "slug": "krypton-fnp",
@@ -937,6 +1087,21 @@
       "size": 1015871,
       "sha1": "3b9253fcfaa11586ce528fbc0a26175991c9408f",
       "sha512": "72892ac3bee596d30ee5e5d64d78c3da237c3e30c913c58cfadc3fad555c0140e4d04db5ce537805d991e111deeb03c23eea0d10e385ad1b7502b674102cac74",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
+      "path": "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+      "title": "KubeJS",
+      "slug": "kubejs",
+      "projectId": "umyGl7zF",
+      "versionId": "GDXCpKlp",
+      "version": "2101.7.2-build.381",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar",
+      "size": 2295092,
+      "sha1": "b282ba250cdd247f319c016df02ff9e600caadb1",
+      "sha512": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529",
       "client": "optional",
       "server": "optional"
     },
@@ -1028,6 +1193,21 @@
       "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
       "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
       "client": "unsupported",
+      "server": "required"
+    },
+    {
+      "path": "mods/Mekanism-1.21.1-10.7.19.85.jar",
+      "title": "Mekanism",
+      "slug": "mekanism",
+      "projectId": "Ce6I4WUE",
+      "versionId": "5KzzycBT",
+      "version": "10.7.19.85",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/5KzzycBT/Mekanism-1.21.1-10.7.19.85.jar",
+      "size": 11976009,
+      "sha1": "b78945c40cfe7640408f3fd1e44da385a8c8b805",
+      "sha512": "66745825330a98f3e4a5ea3a44aff8b00870f715c144edc38dd2f61b4240589600b58ae89efac3b54dbb5aa430b1059dac1a28fd71cac5cc9002bbeb5ba3f22b",
+      "client": "required",
       "server": "required"
     },
     {
@@ -1209,6 +1389,21 @@
       "sha512": "f262adfdc441cf718d01549de2f52b81d71492825c4e24e42d5cf87fb02787e8f81a28071995124271caf42eb61840b47beaff6a86e709f74be221572748f7b1",
       "client": "required",
       "server": "required"
+    },
+    {
+      "path": "mods/rhino-2101.2.7-build.85.jar",
+      "title": "Rhino",
+      "slug": "rhino",
+      "projectId": "sk9knFPE",
+      "versionId": "cQ4POTah",
+      "version": "2101.2.7-build.85+Rhino-1.21",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar",
+      "size": 882075,
+      "sha1": "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
+      "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693",
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
