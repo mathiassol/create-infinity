@@ -102,7 +102,8 @@ ServerEvents.recipes(event => {
   // So a Create crushing setup always gives more; Mekanism is only an alternative way to smelt.
 
   // 3x / 4x / 5x tiers: purifying (clumps), injecting (shards), dissolving (slurry) ores are gone
-  event.remove({ id: /^mekanism:processing\/[^/]+\/(clump|shard|slurry\/dirty)\/from_(ore|raw_ore|raw_block)$/ })
+  // (no bare "/" inside [...] - KubeJS's Rhino engine ends the regex there)
+  event.remove({ id: /^mekanism:processing\/[^\/]+\/(clump|shard|slurry\/dirty)\/from_(ore|raw_ore|raw_block)$/ })
 
   const enrich = (inputTag, inputCount, output, outputCount, name) => {
     event.custom({

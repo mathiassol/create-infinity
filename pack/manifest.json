@@ -106,6 +106,21 @@
       "server": "required"
     },
     {
+      "path": "mods/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
+      "title": "Astemir Re Lib",
+      "slug": "astemir-re-lib",
+      "projectId": "xMZpvyiF",
+      "versionId": "sRcfgtNX",
+      "version": "NeoForge-1.21.1-1.2.988-SNAPSHOT",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/xMZpvyiF/versions/sRcfgtNX/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
+      "size": 1142309,
+      "sha1": "71f63725048a167a697f9179a9582d8d7b0bd957",
+      "sha512": "65ff041217891d7a3cf5716fb853280a3cf7e1eaa410907d46c91ad4de2e5f2ec8a8cec8f6c69ab0fd2848600a478d0f868ba4433ff6fbe82b3b50743f78a552",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/azimuth-1.4.10.jar",
       "title": "Azimuth API",
       "slug": "azimuth-api",
@@ -601,6 +616,21 @@
       "server": "required"
     },
     {
+      "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "title": "Create: Diesel Generators",
+      "slug": "create-diesel-generators",
+      "projectId": "ZM3tt6p1",
+      "versionId": "yzsE99E2",
+      "version": "1.21.1-1.3.16",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar",
+      "size": 3155795,
+      "sha1": "93e12d7febbe8b032b8609a5994db90a928cf556",
+      "sha512": "af43bdbceb4b3443833ee8e97ff7b516516c3bd785efb7e4fd6befb436f65964e53ead3bec77a45ef86ebb2d8057f9cd6c85fda2eff87707c2c7becd0e3c85fb",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/CreateDragonsPlus-1.11.9.jar",
       "title": "Create: Dragons Plus",
       "slug": "create-dragons-plus",
@@ -764,6 +794,21 @@
       "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/ec_ad-neoforge-1.21.1-1.0.8.jar",
+      "title": "Archie's Dinosaurs",
+      "slug": "archies-dinosaurs",
+      "projectId": "RQU6eQq9",
+      "versionId": "OhFiFZWb",
+      "version": "1.0.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/RQU6eQq9/versions/OhFiFZWb/ec_ad-neoforge-1.21.1-1.0.8.jar",
+      "size": 8691356,
+      "sha1": "26865c07c0517e21387a34f0c11f7a7fac9b3e47",
+      "sha512": "a510b65bbb4343afc8afd7dc0e0bb7c468fabe51e258159dd1fa5ac32b4e7131ec482e99a3384131630b0eee34ab0a18ee3d6335d0013594666bec1ac63e4fcb",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/enderscape-neoforge-1.0.9+mc1.21.1.jar",

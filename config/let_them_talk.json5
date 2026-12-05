@@ -5,6 +5,18 @@
     },
     {
       "process": "chrome"
+    },
+    {
+      "process": "brave"
+    },
+    {
+      "process": "msedge"
+    },
+    {
+      "process": "firefox"
+    },
+    {
+      "process": "opera"
     }
   ],
   "duckGameSounds": false,
