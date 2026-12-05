@@ -616,6 +616,21 @@
       "server": "required"
     },
     {
+      "path": "mods/diorama-0.11.0+neoforge-1.21.1.jar",
+      "title": "Diorama",
+      "slug": "diorama-map",
+      "projectId": "kwpTgbCk",
+      "versionId": "NdN1l4hm",
+      "version": "0.11.0+neoforge-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/NdN1l4hm/diorama-0.11.0%2Bneoforge-1.21.1.jar",
+      "size": 1621856,
+      "sha1": "91f9d5920985da83bf4272133d9bd32f3bc7b029",
+      "sha512": "7c757f971c0c154d30776b5e17f91e1d4d3848cf0109bc80677b71059f0a73851540e924a76f56942bbd3131ce0c15e64508fe65cb833021cc1f5c5d6e456e09",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
       "title": "Distant Horizons",
       "slug": "distanthorizons",

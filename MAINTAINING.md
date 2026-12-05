@@ -68,6 +68,9 @@ Split the work however you like (one person on tech mods, one on Create addons) 
   update) and puts them on top of everyone else's. If someone pushes in the same second, it redoes itself automatically.
 - **Updating never undoes your unpublished work.** If you removed or updated a mod and haven't published yet,
   `pull.bat` / `git pull` leaves it the way you have it and says so. (`repair.bat` puts the pack version back.)
+- **Same new config file on two PCs** (e.g. you both added the same mod and it generated its config): handled
+  automatically. If yours is identical it's just replaced; if it differs, the pushed one wins and yours is moved
+  to `.pack-backup\<date>\` (the script tells you), so you can copy back anything you want to keep.
 - **Configs:** your unpublished config edits are kept when you update. Only if two people edit the *same* config
   file at once does git stop and ask you to sort it out (`git status` shows the file). Splitting by mod area
   avoids this almost completely.

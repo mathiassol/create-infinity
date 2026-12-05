@@ -211,6 +211,37 @@ function Invoke-GitLive([string[]]$GitArgs) {
     return $p.ExitCode
 }
 
+# Fixes "untracked working tree files would be overwritten by merge" before a pull.
+# That happens when someone else pushed a file (usually a config a mod just generated)
+# that also exists here but was never committed. For each such file:
+#   identical to the pushed one -> delete the local copy (nothing is lost)
+#   different                   -> move the local copy to .pack-backup\<time>\ and let the pushed one win
+function Clear-PullBlockers([string]$Branch) {
+    if ((Invoke-GitLive @('fetch', '--quiet', 'origin', $Branch)) -ne 0) { return }
+    $remote = "origin/$Branch"
+    $added = @(Get-GitOutput @('-c', 'core.quotepath=off', 'diff', '--name-only', '--diff-filter=A', 'HEAD', $remote))
+    $backupDir = $null
+    foreach ($rel in $added) {
+        if (-not $rel) { continue }
+        $full = Get-FullPath $rel
+        if (-not (Test-Path -LiteralPath $full -PathType Leaf)) { continue }
+        if (@(Get-GitOutput @('ls-files', '--', $rel)).Count -gt 0) { continue }   # tracked/staged: git handles it
+        # hash-object applies the same line-ending rules git uses, so CRLF vs LF does not count as different
+        $localId = @(Get-GitOutput @('hash-object', '--', $rel))[0]
+        $remoteId = @(Get-GitOutput @('rev-parse', "${remote}:$rel"))[0]
+        if ($localId -and $localId -eq $remoteId) {
+            Remove-Item -LiteralPath $full -Force
+            continue
+        }
+        if (-not $backupDir) { $backupDir = Join-Path $Root ('.pack-backup\' + (Get-Date -Format 'yyyy-MM-dd_HH-mm-ss')) }
+        $dest = Join-Path $backupDir ($rel -replace '/', '\')
+        $destParent = Split-Path -Parent $dest
+        if (-not (Test-Path -LiteralPath $destParent)) { New-Item -ItemType Directory -Force -Path $destParent | Out-Null }
+        Move-Item -LiteralPath $full -Destination $dest -Force
+        Write-Note "$rel was also pushed by someone else - using theirs, yours is saved in $dest"
+    }
+}
+
 # Runs git and returns its stdout lines. Exit code is left in $script:GitExit.
 function Get-GitOutput([string[]]$GitArgs) {
     $old = $ErrorActionPreference

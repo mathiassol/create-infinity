@@ -93,6 +93,7 @@ if ($Refresh) { $changedPaths = @($local.Keys) }
 $remoteHasBranch = [bool](Get-GitOutput @('ls-remote', '--heads', 'origin', $branch))
 if ($remoteHasBranch) {
     Write-Step 'Getting the latest changes from GitHub'
+    Clear-PullBlockers $branch
     if ((Invoke-GitLive @('pull', '--rebase', '--autostash', 'origin', $branch)) -ne 0) {
         throw "git pull failed. Fix it (git status), then run push.bat again."
     }

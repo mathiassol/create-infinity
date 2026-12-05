@@ -82,6 +82,7 @@ try {
     if (Test-GitRepo) {
         Write-Step 'Pulling the latest changes with git'
         $env:PACK_SKIP_HOOK = '1'   # we sync ourselves below
+        Clear-PullBlockers $info.branch
         $code = Invoke-GitLive @('pull', '--rebase', '--autostash')
         if ($code -ne 0) { throw "git pull failed. Run 'git status' to see what is going on, then try again." }
         if ($Force) { Write-Note "repair restores the mods; configs in a git folder are reset with: git checkout -- config" }
