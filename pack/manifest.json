@@ -106,6 +106,21 @@
       "server": "required"
     },
     {
+      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "title": "Concurrent Chunk Management Engine (NeoForge)",
+      "slug": "c2me-neoforge",
+      "projectId": "COlSi5iR",
+      "versionId": "VACgDPOc",
+      "version": "0.4.0-alpha.0.124+1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "size": 3717706,
+      "sha1": "469497c209e77742a85020845a361851f14d99e2",
+      "sha512": "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778087aa8ec0edcfd802c21ee773f6483397bde858ff30a2b62887b208b",
+      "client": "optional",
+      "server": "required"
+    },
+    {
       "path": "mods/CarryOnAeroCompat-1.21.1-1.1.1.jar",
       "title": "Carry On + Create Aeronautics Compat",
       "slug": "carryon-aeronautics-compat",
@@ -164,6 +179,21 @@
       "sha512": "97ec4a08ffe54917591e7e05ba5ed9359e591719e4f3246745de36923a8080e68332aff28be437997c40a215b7aebc3537df892c99db4de6a5348ac7b4995144",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/Chunky-NeoForge-1.4.23.jar",
+      "title": "Chunky",
+      "slug": "chunky",
+      "projectId": "fALzjamp",
+      "versionId": "LuFhm4eU",
+      "version": "1.4.23",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+      "size": 340572,
+      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+      "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
@@ -849,6 +879,21 @@
       "sha512": "cc2dc46dcaa0424c820cb7931fd2ceb3826669934189c011fd1ebd5692cdf7652c725034abec2828bfea2238c9615d6f9c36e3e01e21fc9eb44551eb51e06fe3",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/zfastnoise-1.0.13+1.21.1+neoforge.jar",
+      "title": "Fast Noise",
+      "slug": "zfastnoise",
+      "projectId": "OnlVIpq5",
+      "versionId": "9vSFkDAr",
+      "version": "1.0.13+1.21.1+neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/9vSFkDAr/zfastnoise-1.0.13%2B1.21.1%2Bneoforge.jar",
+      "size": 39526,
+      "sha1": "7b9f0b4d62a6e30505f8e64ebb58dfd2dc46c81e",
+      "sha512": "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8af7b5570403d83c88ebfb53296969af47198fdb637058753d3974278",
+      "client": "unsupported",
+      "server": "required"
     }
   ]
 }
