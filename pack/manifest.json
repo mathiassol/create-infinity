@@ -1416,6 +1416,21 @@
       "server": "required"
     },
     {
+      "path": "mods/TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "title": "HT's TreeChop",
+      "slug": "treechop",
+      "projectId": "gHoB7SHO",
+      "versionId": "iLXWmfax",
+      "version": "0.19.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "size": 517750,
+      "sha1": "7bf7c1bde0f574e3fb9077115a2d4f59e534486c",
+      "sha512": "f7e2dba5b40d544383048e9cb846977b01eca7f653d6513cf9d2b26abd10ab5d73eefe3956a0759cb342c7ac8af41e61fc338873ca47a8e4899e4407cb44b17d",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/trek-B0.6.2.jar",
       "title": "Trek",
       "slug": "trek",
@@ -1474,6 +1489,21 @@
       "sha512": "919033cadb14715630d2904b682daa063de8b4a7482fe75559fc20a6b7c7e03c2f27e18770a5102d35e5ecc7539f64bf8f44039fd7eeea406547f1d748145edf",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
+      "title": "VS / Sable Hose Connectors",
+      "slug": "vs-hose-connectors",
+      "projectId": "YaZEkFmd",
+      "versionId": "2UHpqeLs",
+      "version": "0.2.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/YaZEkFmd/versions/2UHpqeLs/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
+      "size": 2088408,
+      "sha1": "c7bcae645d9c505b2bb68c97648008c65cd69621",
+      "sha512": "601e1ba5f4d25cba01bf1cfce3e55cf5ecae0f14f7b1a072742a30f59af769636edf83c49ec0eb1a4ea67a5478687df69400bfe96f48ad136c92f09923b8f9ea",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/wanderersbackpack-neoforge-1.21.1-1.1.0.jar",
