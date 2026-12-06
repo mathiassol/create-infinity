@@ -436,6 +436,21 @@
       "server": "required"
     },
     {
+      "path": "mods/create_aeronautics_throwable_rope_connector-0.5.1.jar",
+      "title": "Create Aeronautics: Throwable Rope Connector",
+      "slug": "create-aeronautics-throwable-rope-connector",
+      "projectId": "9xiCbKmM",
+      "versionId": "appTe0Pt",
+      "version": "0.5.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/9xiCbKmM/versions/appTe0Pt/create_aeronautics_throwable_rope_connector-0.5.1.jar",
+      "size": 204689,
+      "sha1": "b84718582f70486f350f74a40bf7d48918c206d5",
+      "sha512": "23573e4b4ffd36851d76627cf8069751c0a6ea43d34b4eaea57204731f1ce8171049baf90839995f83be25ec382f41fc5daaa66bc432ee7bf5fa083f2ed6808d",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/create_aeronautics_transmission_linkage-0.2.9.jar",
       "title": "Create Aeronautics: Transmission & Linkage",
       "slug": "create-aeronautics-transmission-linkage",
