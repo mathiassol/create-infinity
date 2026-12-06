@@ -451,6 +451,36 @@
       "server": "required"
     },
     {
+      "path": "mods/create_bb-1.0.8-1.21.1.jar",
+      "title": "Create: Blocks & Bogies",
+      "slug": "blocks-bogies",
+      "projectId": "j4ARnQwY",
+      "versionId": "nC19ZMKK",
+      "version": "1.0.8-1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/j4ARnQwY/versions/nC19ZMKK/create_bb-1.0.8-1.21.1.jar",
+      "size": 2618795,
+      "sha1": "59220d82cf962773e26778fc24c454e761368092",
+      "sha512": "9f40b8c13f3acad65c479ae763c9cb1d27edf8c391746719409b72f01b1d7396a0d39db907fb7e5c3d97b57b24a27b6b5e2f16cc454c3d73e874dd30ec548e1b",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/create_cardan_shafts-0.1.6.jar",
+      "title": "Create Cardan Shafts",
+      "slug": "create-cardan-shafts",
+      "projectId": "5zf6e26A",
+      "versionId": "gN7NRzux",
+      "version": "0.1.6",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/5zf6e26A/versions/gN7NRzux/create_cardan_shafts-0.1.6.jar",
+      "size": 141597,
+      "sha1": "bda138b18aa77f107ac7aac1c4b324afc092e3a3",
+      "sha512": "722bb2331ad081950c1a4b6def2964f73bc757bfa14be5c3a9028f758e079cc51ba4810bb198813d05b5fd4fb6fb4acde42f9c098fb7a89e853eeb92587f9743",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
       "title": "Create: Connected",
       "slug": "create-connected",
@@ -586,6 +616,16 @@
       "server": "required"
     },
     {
+      "path": "mods/createastronautics-0.4.4.jar",
+      "title": "createastronautics-0.4.4",
+      "source": "repo",
+      "size": 1372530,
+      "sha1": "375547ed0108458448578a9aed50a240a72904b8",
+      "sha512": "f9f4a07a409bcfcd5f2508a1a7e6d8b495191bb3a2e726700238fd3a0c292e08645a6fa513bc961d0c22026885d8105395f1cd404d4ba1d32ba0de09b4b58586",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/createbetterfps-1.21.1-1.1.5.jar",
       "title": "CreateBetterFps",
       "slug": "createbetterfps",
@@ -703,6 +743,21 @@
       "sha1": "c061215a48f76d909675894aab165f1261267ab2",
       "sha512": "3925e0f7e7b883d719c12c2cdd409fa954fbd53cbb63295764fdf06d57f63553b5dd99f94ae69b071a2aa17fb5bff53817e3394191d8933f7916220861e1bc76",
       "client": "unsupported",
+      "server": "required"
+    },
+    {
+      "path": "mods/create-more-girder-2.3.0-neo.jar",
+      "title": "Create: More Girder",
+      "slug": "create-more-girder",
+      "projectId": "sPg2LVAd",
+      "versionId": "24zvpwoC",
+      "version": "2.3.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/sPg2LVAd/versions/24zvpwoC/create-more-girder-2.3.0-neo.jar",
+      "size": 1407593,
+      "sha1": "32a50bbb067b1d757d2475eb8e92810318ccc3db",
+      "sha512": "b7ef4ffc87b15dfa344373378a433f80f11eb66491b448e2b7d7e5c070a5d6ccaf3f8bc330f272b5ab1491d727e7c1e427e82d6d074157a074e0fa38b181d672",
+      "client": "required",
       "server": "required"
     },
     {
@@ -1521,6 +1576,21 @@
       "server": "required"
     },
     {
+      "path": "mods/railways-0.2.1+neoforge-mc1.21.1.jar",
+      "title": "Steam 'n' Rails Neoforge",
+      "slug": "create-steam-n-rails-1.21.1",
+      "projectId": "L3Jv0QZI",
+      "versionId": "HOPX5oro",
+      "version": "0.2.1+neoforge-mc1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/HOPX5oro/railways-0.2.1%2Bneoforge-mc1.21.1.jar",
+      "size": 12118736,
+      "sha1": "f2d71927ef504b597a6c992d02118c1e6ee6e369",
+      "sha512": "dac8efb7c8b4b525114c2548bd2a8254d3b1e9e44664ba84b0f4e8467e1584029f8a219dd1ddf4389ab0a94e525183ee7753d33babdf319926cd63d2fc9cdffd",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/rhino-2101.2.7-build.85.jar",
       "title": "Rhino",
       "slug": "rhino",
@@ -1653,6 +1723,21 @@
       "sha1": "0639b720f16bfc817724b029433b55acbfb76ce7",
       "sha512": "d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0",
       "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/structures-1.4.jar",
+      "title": "Create Aeronautics Structures",
+      "slug": "aeronautics-structures",
+      "projectId": "PZIWeQhv",
+      "versionId": "NGkhoehn",
+      "version": "1.4",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/PZIWeQhv/versions/NGkhoehn/structures-1.4.jar",
+      "size": 20296,
+      "sha1": "3d8b50a86ca7c5bf7d24e291628ebae2870caabf",
+      "sha512": "0649cfeddce4135847c826c511b3f0630869c38f0f8282fbdb3946e3e9d506acde0ce3abfe5edafc1d8d4700dda177fd1c281942568dfedee9926b0de06a0fad",
+      "client": "optional",
       "server": "required"
     },
     {
