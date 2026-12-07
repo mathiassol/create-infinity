@@ -646,12 +646,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.6.jar",
-      "title": "createastronautics-0.4.6",
+      "path": "mods/createastronautics-0.4.8.jar",
+      "title": "createastronautics-0.4.8",
       "source": "repo",
-      "size": 1390259,
-      "sha1": "3962aaa1fb6a46b61a4c3a6ad37398bee1671e3f",
-      "sha512": "f22dc9ff227b066cad01b963dcefe76ca545e6e7cf2c83528e8ed7bbf367888d46ae7e06fcaa3c9930db2e29962a653ab65af14217593671fce5484e024cc011",
+      "size": 1395687,
+      "sha1": "ff07a59e439eee6b6f091b9bea53dd18f30f27af",
+      "sha512": "da9e383f811c363fc69da65722ddbdab08d85d1167c49047c0588247e55a3436e89147254391bb93f08039e8b9793b5f08aba76b4417173a20c2f04a943092e3",
       "client": "required",
       "server": "required"
     },
@@ -1453,6 +1453,21 @@
       "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
       "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
       "client": "unsupported",
+      "server": "required"
+    },
+    {
+      "path": "mods/loconautics-0.1.4BETA.jar",
+      "title": "Create: Loconautics",
+      "slug": "loconautics",
+      "projectId": "VeDZqxHa",
+      "versionId": "UFlwCsft",
+      "version": "0.1.4BETA",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar",
+      "size": 5282590,
+      "sha1": "d79a687e210fa889a62d5b282ad4e48604d9732d",
+      "sha512": "3b6db7f26e46be64281c974ae9fc0cec652d52ae5215d56712ce4f919cb8df7a2ba972c65b9daaf0c8aa67f38764c8465fc20150aa3b763aa3152a90476ba02e",
+      "client": "required",
       "server": "required"
     },
     {
