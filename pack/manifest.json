@@ -211,6 +211,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/BetterThirdPerson-neoforge-1.9.0.jar",
+      "title": "Better Third Person",
+      "slug": "better-third-person",
+      "projectId": "G1s2WpNo",
+      "versionId": "aG5y4JUQ",
+      "version": "1.9.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/aG5y4JUQ/BetterThirdPerson-neoforge-1.9.0.jar",
+      "size": 60941,
+      "sha1": "e91af996b413bb498e276bf410d0deff52a34a74",
+      "sha512": "053acb813940aac69578810558056942966f2f0a24006a3a5de545c82888f8190b3bdc27a2401d0f70200dc4c927c0f84a45bf17821fb94fb9b886d633644619",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/bits_n_bobs-2.3.5.jar",
       "title": "Create: Bits 'n' Bobs",
       "slug": "create-bits-n-bobs",
@@ -631,12 +646,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.4.jar",
-      "title": "createastronautics-0.4.4",
+      "path": "mods/createastronautics-0.4.6.jar",
+      "title": "createastronautics-0.4.6",
       "source": "repo",
-      "size": 1372530,
-      "sha1": "375547ed0108458448578a9aed50a240a72904b8",
-      "sha512": "f9f4a07a409bcfcd5f2508a1a7e6d8b495191bb3a2e726700238fd3a0c292e08645a6fa513bc961d0c22026885d8105395f1cd404d4ba1d32ba0de09b4b58586",
+      "size": 1390259,
+      "sha1": "3962aaa1fb6a46b61a4c3a6ad37398bee1671e3f",
+      "sha512": "f22dc9ff227b066cad01b963dcefe76ca545e6e7cf2c83528e8ed7bbf367888d46ae7e06fcaa3c9930db2e29962a653ab65af14217593671fce5484e024cc011",
       "client": "required",
       "server": "required"
     },
@@ -896,17 +911,17 @@
       "server": "required"
     },
     {
-      "path": "mods/diorama-0.11.0+neoforge-1.21.1.jar",
+      "path": "mods/diorama-0.13.0+neoforge-1.21.1.jar",
       "title": "Diorama",
       "slug": "diorama-map",
       "projectId": "kwpTgbCk",
-      "versionId": "NdN1l4hm",
-      "version": "0.11.0+neoforge-1.21.1",
+      "versionId": "z0hfNJpM",
+      "version": "0.13.0+neoforge-1.21.1",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/NdN1l4hm/diorama-0.11.0%2Bneoforge-1.21.1.jar",
-      "size": 1621856,
-      "sha1": "91f9d5920985da83bf4272133d9bd32f3bc7b029",
-      "sha512": "7c757f971c0c154d30776b5e17f91e1d4d3848cf0109bc80677b71059f0a73851540e924a76f56942bbd3131ce0c15e64508fe65cb833021cc1f5c5d6e456e09",
+      "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/z0hfNJpM/diorama-0.13.0%2Bneoforge-1.21.1.jar",
+      "size": 1980583,
+      "sha1": "be893ff4549abcb7aee17d1865067da8a7e3c94f",
+      "sha512": "ace5743727a3840adcc6b796a8efc7f0d0be0ae6ec739ad4e1f4f7260bdb7544419e23547bc8ca9a701d033f476b5f08e65e295735343040c7e800284b6400b6",
       "client": "required",
       "server": "unsupported"
     },
@@ -1031,6 +1046,36 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/explosiveenhancement-neoforge-1.21.1-1.2.0.jar",
+      "title": "Explosive Enhancement: Reforged",
+      "slug": "explosive-enhancement-forge",
+      "projectId": "r0camchr",
+      "versionId": "GYn7YRXz",
+      "version": "1.2.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/r0camchr/versions/GYn7YRXz/explosiveenhancement-neoforge-1.21.1-1.2.0.jar",
+      "size": 96211,
+      "sha1": "84aa1cd862ac5053a7e5c722370556ac12ccead8",
+      "sha512": "82b4926b20d7a66724c97d8988ecd83c24708b803743385a578e9f6a6465da11fc73115872abdef4dda25ce75329143d47f54a82bff3a8b2ce8e179c6c15d941",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
+      "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+      "title": "Exposure",
+      "slug": "exposure",
+      "projectId": "hB899VmG",
+      "versionId": "tjX0GpFW",
+      "version": "1.9.21",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar",
+      "size": 2206630,
+      "sha1": "6964c32c57f27297d2d773b2ff6d43b3807fa32a",
+      "sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/extra_gauges-2.2.0.jar",
       "title": "Create: Extra Gauges",
       "slug": "extra-gauges",
@@ -1131,6 +1176,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "title": "Fzzy Config",
+      "slug": "fzzy-config",
+      "projectId": "hYykXjDp",
+      "versionId": "jRuOkBAG",
+      "version": "0.7.7+fix1+1.21+neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "size": 2392720,
+      "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+      "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
       "title": "Geckolib",
       "slug": "geckolib",
@@ -1221,17 +1281,17 @@
       "server": "optional"
     },
     {
-      "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
       "title": "Just Enough Items (JEI)",
       "slug": "jei",
       "projectId": "u6dRKJwZ",
-      "versionId": "iv3KiVkE",
-      "version": "19.64.0.455",
+      "versionId": "Eynzc0hl",
+      "version": "19.76.1.484",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
-      "size": 2375741,
-      "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
-      "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "size": 7104181,
+      "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+      "sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8",
       "client": "optional",
       "server": "optional"
     },
@@ -1426,6 +1486,21 @@
       "server": "optional"
     },
     {
+      "path": "mods/modelfix-1.21-1.10.jar",
+      "title": "Model Gap Fix",
+      "slug": "modelfix",
+      "projectId": "QdG47OkI",
+      "versionId": "X2U8ceG9",
+      "version": "1.21-1.10",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/QdG47OkI/versions/X2U8ceG9/modelfix-1.21-1.10.jar",
+      "size": 47035,
+      "sha1": "9608b1bff92e075ad8c2feb07f7ef095f6887117",
+      "sha512": "647cab9a1bed84e10cfe77732a66bdfe116a6371dcceadcf896083654f7ab39542df4152674b5a3a653e3b36f517f5c1bff4c25db37dd789df9eeb1e1d799c07",
+      "client": "required",
+      "server": "unsupported"
+    },
+    {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "title": "ModernFix",
       "slug": "modernfix",
@@ -1456,17 +1531,17 @@
       "server": "required"
     },
     {
-      "path": "mods/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+      "path": "mods/MoogsVoyagerStructures-universal-1.21-5.2.0.jar",
       "title": "MVS - Moog's Voyager Structures",
       "slug": "moogs-voyager-structures",
       "projectId": "OQAgZMH1",
-      "versionId": "PiFoSPXI",
-      "version": "5.1.3",
+      "versionId": "CzbK2Bgj",
+      "version": "5.2.0",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/PiFoSPXI/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
-      "size": 2234287,
-      "sha1": "6759fa57891f731e54f865c13ffa0601a829b76a",
-      "sha512": "80e9e4a6543e8fc7d24d7e1fb4d4245d1d30f9aaf02ae2ba1098956106bea411a4502ce1d4b8fa97b935c9421a0eebf42226a46c8172cbbf621cc8ca16a50457",
+      "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/CzbK2Bgj/MoogsVoyagerStructures-universal-1.21-5.2.0.jar",
+      "size": 2346698,
+      "sha1": "7bf523f69cea6374d0d5f44dfc2cfc95cdd1df0a",
+      "sha512": "441a83b5c5e2db1d02404c7f5f7a2dc71e89bf91e054d2afcbe421dafd8702470425caf0ca908cd6a4f6145d46dca6232e7d4b8502e5d2026af5cd7d2ea89cee",
       "client": "unsupported",
       "server": "required"
     },
@@ -1794,6 +1869,21 @@
       "sha512": "6ff5dbcec683a0a8c01912c37a6c22971c571bf50e62720816c1854717e5d0ce3732867815f78af3d63c84ecea714e3e8238a8ae9e2c98facd608b4321b17abe",
       "client": "required",
       "server": "required"
+    },
+    {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "title": "Subtle Effects",
+      "slug": "subtle-effects",
+      "projectId": "4q8UOK1d",
+      "versionId": "1Cj3QYAu",
+      "version": "1.15.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "size": 3477966,
+      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
+      "sha512": "cdd70d36cd2837cf97b61c276b085d1517e3a4c04e495aa0da7f48af989900853f6e8ac248351d78b062bd08be7cbabc0826299e5d3afa44d94f38dc4cb83b53",
+      "client": "required",
+      "server": "optional"
     },
     {
       "path": "mods/tcdcommons-3.12.8+neoforge-1.21.1-rev.1.jar",
