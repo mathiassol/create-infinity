@@ -1161,6 +1161,16 @@
       "server": "required"
     },
     {
+      "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
+      "title": "ftb-quests-neoforge-2101.1.41",
+      "source": "repo",
+      "size": 1748472,
+      "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
+      "sha512": "50646e727f26f74ec7a2f4cc36a4aea443cf563cab63af9800edc29c2c6b39c57107ccbb2b321707d8051f91c47d4b1d70ce0b80810c7f967bcdcf554a042731",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
       "title": "Fusion (Connected Textures)",
       "slug": "fusion-connected-textures",

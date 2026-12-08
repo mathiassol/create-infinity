@@ -49,7 +49,7 @@ defaultGlobalExecutorParallelismExpression = "max(1, min(cores / 2, (mem_gb - 1.
 # 
 threadPoolPriorityPreset = "default"
 # ================================================================
-# (Default: 3) Configures the parallelism of global executor
+# (Default: 8) Configures the parallelism of global executor
 globalExecutorParallelism = "default"
 
 [fixes]
@@ -78,7 +78,7 @@ globalExecutorParallelism = "default"
 		# (Default: true) Whether to modify maximum view distance
 		enabled = "default"
 		# ================================================================
-		# (Default: 66) Max render distance allowed in game options
+		# (Default: 97) Max render distance allowed in game options
 		maxViewDistance = "default"
 		# ================================================================
 		# (Default: true) Enable client-side support for extended render distance protocol (c2me:ext_render_distance_v1)
@@ -243,7 +243,7 @@ globalExecutorParallelism = "default"
 
 [noTickViewDistance]
 	# ================================================================
-	# (Default: 9) No-tick view distance max concurrent chunk loads 
+	# (Default: 24) No-tick view distance max concurrent chunk loads 
 	#  Lower this for a better latency and higher this for a faster loading
 	maxConcurrentChunkLoads = "default"
 	# ================================================================
