@@ -106,6 +106,21 @@
       "server": "required"
     },
     {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "title": "Architectury API",
+      "slug": "architectury-api",
+      "projectId": "lhGA9TYQ",
+      "versionId": "xGfBrBzj",
+      "version": "13.0.12+neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "size": 584731,
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
       "title": "Astemir Re Lib",
       "slug": "astemir-re-lib",
@@ -1161,12 +1176,32 @@
       "server": "required"
     },
     {
+      "path": "mods/ftb-library-neoforge-2101.1.41.jar",
+      "title": "ftb-library-neoforge-2101.1.41",
+      "source": "repo",
+      "size": 1709635,
+      "sha1": "74f01c5288fa370996e18260597b46ec58bc4c55",
+      "sha512": "aa924709204103a4bd60186e463d0172448c8f4806eb8799bf6facb80d98e9987581df50865033c9e7423d495836509e2b9ef7a9e5800480e0c02d3d4218820c",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
       "title": "ftb-quests-neoforge-2101.1.41",
       "source": "repo",
       "size": 1748472,
       "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
       "sha512": "50646e727f26f74ec7a2f4cc36a4aea443cf563cab63af9800edc29c2c6b39c57107ccbb2b321707d8051f91c47d4b1d70ce0b80810c7f967bcdcf554a042731",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "title": "ftb-teams-neoforge-2101.1.12",
+      "source": "repo",
+      "size": 308430,
+      "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
+      "sha512": "c2c8853615c1ec97e0ace07c320db8f0ad4a18c59746e1d30c86f7af0e6ad36d9bbfe0ca6a365aa63d29244e1690323296fb29d99a38bab97e2c19181a57e376",
       "client": "required",
       "server": "required"
     },
