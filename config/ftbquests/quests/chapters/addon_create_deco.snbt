@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_create_deco"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "createdeco:brass_catwalk"
+	}
+	id: "08016464655918DD"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "315004096CF8ED98"
+			tasks: [{
+				id: "6ECB112A7B46CF1B"
+				item: { count: 1, id: "createdeco:brass_catwalk" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "0974CFBF57BB7873"
+			tasks: [{
+				id: "69B6B2AC97905060"
+				item: { count: 1, id: "createdeco:andesite_support" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "29A467D941ED506E"
+			tasks: [{
+				id: "79293932BDE309E0"
+				item: { count: 1, id: "createdeco:andesite_hull" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "62799311D8682B41"
+			tasks: [{
+				id: "6489E0DB6E06AFD8"
+				item: { count: 1, id: "createdeco:decal_warning" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "1628F9CAE6C0A595"
+			tasks: [{
+				id: "0441E6ADEEE3C74B"
+				item: { count: 1, id: "createdeco:brass_coin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

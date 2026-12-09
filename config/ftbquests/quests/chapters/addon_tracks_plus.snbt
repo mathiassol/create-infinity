@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_tracks_plus"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "tracks:track_mount"
+	}
+	id: "659235CA568EA29E"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B67F1BA1FD6A97D"
+			tasks: [{
+				id: "4D6FA56312329DE7"
+				item: { count: 1, id: "tracks:track_mount" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "4A780BDE2F4F81AA"
+			tasks: [{
+				id: "06F6CB8E73326FCB"
+				item: { count: 1, id: "tracks:suspension_track" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "5D7CD4B6FACFC203"
+			tasks: [{
+				id: "791CAA16E50B8B1E"
+				item: { count: 1, id: "tracks:track_drive_wheel" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "7617F2BCAAD1807E"
+			tasks: [{
+				id: "03F3947F6086AC50"
+				item: { count: 1, id: "tracks:suspension_key" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

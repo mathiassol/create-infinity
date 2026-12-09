@@ -1,0 +1,119 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_steam_n_rails"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "railways:semaphore"
+	}
+	id: "5EAEA6B16ADF256D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:track"
+			}
+			id: "2A135442D8310050"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1A1BA593548F4C0F"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "591BC8DBCEBFC468"
+			tasks: [{
+				id: "291B1D2674D76F17"
+				item: { count: 1, id: "railways:semaphore" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "680626DDE8A93F90"
+			tasks: [{
+				id: "4094804F64B8BF3C"
+				item: { count: 1, id: "railways:track_coupler" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "0A97514B0F044EA5"
+			tasks: [{
+				id: "24301A71C25CB2A8"
+				item: { count: 1, id: "railways:track_switch_andesite" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "117EB95ABA8996FB"
+			tasks: [{
+				id: "07BAFB26B07B64F0"
+				item: { count: 1, id: "railways:handcar" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 2.5d
+		}
+		{
+			id: "5E09034F7709AD64"
+			tasks: [{
+				id: "282F5059E3131F6B"
+				item: { count: 1, id: "railways:conductor_whistle" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "73A4755B1C456859"
+			tasks: [{
+				id: "6DD7F26AB72E99E0"
+				item: { count: 1, id: "railways:fuel_tank" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "32164663733764A8"
+			tasks: [{
+				id: "107392B061B2992C"
+				item: { count: 1, id: "railways:smokestack_coalburner" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "7299D2255435EEF8"
+			tasks: [{
+				id: "5B0EA511C531425F"
+				item: { count: 1, id: "railways:link_and_pin" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "6529A2A62C7CDC27"
+			tasks: [{
+				id: "39A6A3C2461357EB"
+				item: { count: 1, id: "railways:benchcart" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 2.5d
+		}
+	]
+}

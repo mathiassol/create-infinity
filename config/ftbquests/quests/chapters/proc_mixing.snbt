@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_mixing"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:mechanical_mixer"
+	}
+	id: "6338072B99D310D5"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1CE8ED82E766B91A"
+			tasks: [{
+				id: "63D009F7FB9FCA0A"
+				item: { count: 1, id: "create:basin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "5DFB58324CFACE64"
+			tasks: [{
+				id: "61DD8F6F9C67CE7C"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0B7DCDCFB5307DF5"
+			tasks: [{
+				id: "04F500EEE0EDB76E"
+				item: { count: 1, id: "create:whisk" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -25,6 +25,7 @@
 !/config/tectonic.json
 !/config/c2me.toml
 !/config/DistantHorizons.toml
+!/config/ftbquests/
 
 # Junk
 *.bak

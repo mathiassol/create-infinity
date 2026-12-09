@@ -1,0 +1,115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_sensors"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "simulated:gimbal_sensor"
+	}
+	id: "03F915C3C8E374AF"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5272EDAC445E02B7"
+			tasks: [{
+				id: "267E8A30749C1758"
+				item: { count: 1, id: "simulated:gimbal_sensor" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "03902D72514A3DF7"
+			tasks: [{
+				id: "3B64EB56092F90EB"
+				item: { count: 1, id: "simulated:velocity_sensor" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "7F56D368DE1489B8"
+			tasks: [{
+				id: "172E3BD91D32E116"
+				item: { count: 1, id: "simulated:optical_sensor" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "70C20CF8DB90F67C"
+			tasks: [{
+				id: "0E9EC9031C4E19C7"
+				item: { count: 1, id: "simulated:navigation_table" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "4411765969654619"
+			tasks: [{
+				id: "6B269693012CB06E"
+				item: { count: 1, id: "simulated:laser_pointer" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 2.5d
+		}
+		{
+			id: "4896F9E8A3F9CBCA"
+			tasks: [{
+				id: "228C55BF3886A3F9"
+				item: { count: 1, id: "simulated:laser_sensor" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "69F4E06D0AF583A7"
+			tasks: [{
+				id: "239507FA059B8BBF"
+				item: { count: 1, id: "simulated:redstone_inductor" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "344693D88B812E98"
+			tasks: [{
+				id: "57B7E568D650FF00"
+				item: { count: 1, id: "simulated:redstone_accumulator" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "46D9E31CBF6AEA6B"
+			tasks: [{
+				id: "1535636FFC8F72CA"
+				item: { count: 1, id: "simulated:directional_linked_receiver" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "64D95D579F47C6FF"
+			tasks: [{
+				id: "7F29A14823763F80"
+				item: { count: 1, id: "simulated:modulating_linked_receiver" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 2.5d
+		}
+	]
+}

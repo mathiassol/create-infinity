@@ -1,0 +1,109 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_propulsion"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "aeronautics:propeller_bearing"
+	}
+	id: "14E48426A8E62BD9"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aeronautics:andesite_propeller"
+			}
+			id: "029ABD22E58CB31E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "78A8907205616781"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "782761330018719F"
+			tasks: [{
+				id: "5F325A8B52376559"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "16372239692821A9"
+			tasks: [{
+				id: "3FE8CF8F40A7251B"
+				item: { count: 1, id: "aeronautics:wooden_propeller" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "013BE58525A45D48"
+			tasks: [{
+				id: "0CE90C596E4AF854"
+				item: { count: 1, id: "aeronautics:andesite_propeller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "4A70B1E9F4E07AC7"
+			tasks: [{
+				id: "6907B5AE928D14FA"
+				item: { count: 1, id: "aeronautics:smart_propeller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "00AE9136A3A47E0B"
+			tasks: [{
+				id: "7693727765321E64"
+				item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "076639D9943CDEB6"
+			tasks: [{
+				id: "75F96D65D15C64CB"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "4F1EC3D36DB61E87"
+			tasks: [{
+				id: "16BA5B41DEDCF548"
+				item: { count: 1, id: "simulated:white_symmetric_sail" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "2CE70BF333A30884"
+			tasks: [{
+				id: "31BB787EC62FEA08"
+				item: { count: 1, id: "create:nozzle" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+	]
+}

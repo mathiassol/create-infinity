@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "con_actors"
+	group: "07D4BF4904F08BAD"
+	icon: {
+		id: "create:mechanical_drill"
+	}
+	id: "1B320502B5B6E064"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:mechanical_harvester"
+			}
+			id: "79AADCFF4391F024"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "527E9CE4FD35F371"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5F06A34F1880C9F8"
+			tasks: [{
+				id: "015AFAC8E14AE631"
+				item: { count: 1, id: "create:mechanical_drill" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "1AAE2DD910FE6F87"
+			tasks: [{
+				id: "1C8BF64488DA600E"
+				item: { count: 1, id: "create:mechanical_harvester" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "0CB0CD2CD73B9122"
+			tasks: [{
+				id: "3DBF78A4813AFBFB"
+				item: { count: 1, id: "create:mechanical_plough" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "466669F05ACB6256"
+			tasks: [{
+				id: "72B073F702497301"
+				item: { count: 1, id: "create:mechanical_roller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "3FBAD028EECFAD1D"
+			tasks: [{
+				id: "2FB1BBA456528F0D"
+				item: { count: 1, id: "create:contraption_controls" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

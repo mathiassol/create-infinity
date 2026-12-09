@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_hose_connectors"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "vsfluidlink:hose_connector"
+	}
+	id: "780DD50B53BDDA20"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5E6B6F714BE38672"
+			tasks: [{
+				id: "575A5E4C2C35EE3F"
+				item: { count: 1, id: "vsfluidlink:hose_connector" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "402059CA3F6E4035"
+			tasks: [{
+				id: "5CC123093286A558"
+				item: { count: 1, id: "vsfluidlink:item_hose_connector" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "3EB6A1EEEB3F594A"
+			tasks: [{
+				id: "27CA82F25C83D045"
+				item: { count: 1, id: "vsfluidlink:electric_wire_connector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F9B16D4FD7624B3"
+			tasks: [{
+				id: "6347DBC19A67DD9A"
+				item: { count: 1, id: "vsfluidlink:chain_connector" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "62B1DC1460ED3255"
+			tasks: [{
+				id: "6EC04C2936D9AE77"
+				item: { count: 1, id: "vsfluidlink:magnet_hose_connector" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

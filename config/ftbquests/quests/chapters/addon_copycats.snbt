@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_copycats"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "copycats:copycat_slope"
+	}
+	id: "5FC6C430691788A5"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3840529545CB8723"
+			tasks: [{
+				id: "5D1555F010FB4FF4"
+				item: { count: 1, id: "copycats:copycat_slope" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "5CEA9F9A98070C0A"
+			tasks: [{
+				id: "7507B8F0A0800EF7"
+				item: { count: 1, id: "copycats:copycat_layer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "159682594672737E"
+			tasks: [{
+				id: "485F1708C3A128F4"
+				item: { count: 1, id: "copycats:copycat_board" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "19C9D3A557DECE6E"
+			tasks: [{
+				id: "1F9DD06D1D1CE4B3"
+				item: { count: 1, id: "copycats:copycat_sliding_door" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3D3E827EF889043A"
+			tasks: [{
+				id: "31EAC593E61BBEA9"
+				item: { count: 1, id: "copycats:copycat_cogwheel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

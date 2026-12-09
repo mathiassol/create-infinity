@@ -1,0 +1,2918 @@
+{
+	chapter.0230A7327DBF224A.chapter_subtitle: [
+		"A bridge between Create and Applied Energistics 2: store stress in ME and connect kinetics to your network."
+	]
+	chapter.0230A7327DBF224A.title: "Applied Create"
+	chapter.025C17497D61D941.chapter_subtitle: [
+		"Oil drilling, refining and fuel-burning engines."
+	]
+	chapter.025C17497D61D941.title: "Create: Diesel Generators"
+	chapter.03211D753837CABA.chapter_subtitle: [
+		"Some recipes need heat. Blaze Burners provide it."
+	]
+	chapter.03211D753837CABA.title: "Heat \\& Blaze Burners"
+	chapter.03F915C3C8E374AF.chapter_subtitle: [
+		"Let redstone fly the ship: level flight, height hold, collision warnings and navigation."
+	]
+	chapter.03F915C3C8E374AF.title: "Sensors \\& Autopilot"
+	chapter.05083F06DE307469.chapter_subtitle: [
+		"Create 6's logistics system: wrap items into addressed packages and order them from anywhere."
+	]
+	chapter.05083F06DE307469.title: "Packages \\& Stock Keeping"
+	chapter.0512D7F6F082B1EB.chapter_subtitle: [
+		"Turning your ship and controlling it from the helm."
+	]
+	chapter.0512D7F6F082B1EB.title: "Steering \\& Controls"
+	chapter.05B46EE64E59FFA5.chapter_subtitle: [
+		"Moving and storing liquids: water, lava, honey, chocolate and modded fuels."
+	]
+	chapter.05B46EE64E59FFA5.title: "Fluids"
+	chapter.073BE1432F9E5DBA.chapter_subtitle: [
+		"Putting items into, and pulling them out of, inventories and belts."
+	]
+	chapter.073BE1432F9E5DBA.title: "Funnels \\& Tunnels"
+	chapter.08016464655918DD.chapter_subtitle: [
+		"Metal building blocks in Create's style: catwalks, supports, hulls, bars, windows and decals."
+	]
+	chapter.08016464655918DD.title: "Create Deco"
+	chapter.09C5FB1E4A14393E.chapter_subtitle: [
+		"Fun gadgets: fluid guns, sprinklers, launch pads, access cards and train signs."
+	]
+	chapter.09C5FB1E4A14393E.title: "Create: Things and Misc"
+	chapter.0ADC79F44A391FDC.chapter_subtitle: [
+		"Everything stopped and the Goggles say 'Overstressed'. Here's how to fix it."
+	]
+	chapter.0ADC79F44A391FDC.title: "Overstressed Networks"
+	chapter.0FC07F12411F2B46.chapter_subtitle: [
+		"More item vaults: coloured, vertical and shipping-container styles."
+	]
+	chapter.0FC07F12411F2B46.title: "Create: Vibrant Vaults"
+	chapter.107AFBD9E673ED6D.chapter_subtitle: [
+		"Useful kinetic blocks: batteries, better gearboxes, safety clutches and more."
+	]
+	chapter.107AFBD9E673ED6D.title: "Create: Connected"
+	chapter.11898A33A156D721.chapter_subtitle: [
+		"Too slow, too fast, or 'wrong direction'. Common speed problems."
+	]
+	chapter.11898A33A156D721.title: "Kinetic Speed Limits"
+	chapter.14E48426A8E62BD9.chapter_subtitle: [
+		"Propellers, engines and sails: how to push your ship through the air."
+	]
+	chapter.14E48426A8E62BD9.title: "Propulsion: Moving Forward"
+	chapter.14F64A4CECFDF7B2.chapter_subtitle: [
+		"Stationary spots for processing and launching items."
+	]
+	chapter.14F64A4CECFDF7B2.title: "Depots, Ejectors \\& Arms"
+	chapter.15C3F7CEEBBD1FAB.chapter_subtitle: [
+		"The second tier of Create, unlocked by mixing copper and zinc."
+	]
+	chapter.15C3F7CEEBBD1FAB.title: "Brass \\& Advanced Parts"
+	chapter.1710322A70DEA82C.chapter_subtitle: [
+		"Build real artillery: cast and bore barrels, load shells and fire. Includes Advanced Technologies."
+	]
+	chapter.1710322A70DEA82C.title: "Create Big Cannons"
+	chapter.1B0F478ADD2292E1.chapter_subtitle: [
+		"Huge decoration set: coloured cogs, boilers, lights, floors, containers and more."
+	]
+	chapter.1B0F478ADD2292E1.title: "Create: Design n' Decor"
+	chapter.1B320502B5B6E064.chapter_subtitle: [
+		"Blocks that do work while riding on a moving contraption."
+	]
+	chapter.1B320502B5B6E064.title: "Contraption Tools (Actors)"
+	chapter.1C70A4E36C92FEF1.chapter_subtitle: [
+		"Addons in this pack that add recipes, structures or behaviour, but no items of their own."
+	]
+	chapter.1C70A4E36C92FEF1.title: "Small Create Tweaks"
+	chapter.1D710555B7EE4F32.chapter_subtitle: [
+		"Flexible shaft links between moving parts."
+	]
+	chapter.1D710555B7EE4F32.title: "Create Cardan Shafts"
+	chapter.1DFA6189D7C8DA75.chapter_subtitle: [
+		"Detect ships and mobs, show them on monitors, and aim cannons automatically."
+	]
+	chapter.1DFA6189D7C8DA75.title: "Create: Radars"
+	chapter.1F41EB7EBD5761A9.chapter_subtitle: [
+		"How this book works, and the three tools every Create player needs."
+	]
+	chapter.1F41EB7EBD5761A9.title: "Start Here"
+	chapter.21292CD284A02A4F.chapter_subtitle: [
+		"What to build first: the cheap, andesite-tier machines that get your base going."
+	]
+	chapter.21292CD284A02A4F.title: "The Andesite Age"
+	chapter.243C71F773BBDD8C.chapter_subtitle: [
+		"A robot arm that acts like a player, and how it builds complex parts."
+	]
+	chapter.243C71F773BBDD8C.title: "Deployers \\& Sequenced Assembly"
+	chapter.268A53EDB284687B.chapter_subtitle: [
+		"Controlling exactly which blocks move with a contraption."
+	]
+	chapter.268A53EDB284687B.title: "Glue \\& Chassis"
+	chapter.2767E593AD8BD054.chapter_subtitle: [
+		"The conveyor belt: Create's main way to move items, and a way to carry rotation too."
+	]
+	chapter.2767E593AD8BD054.title: "Belts"
+	chapter.2A29D9318DADB9A8.chapter_subtitle: [
+		"The single most important idea in Create. Read this before building anything big."
+	]
+	chapter.2A29D9318DADB9A8.title: "Speed vs. Stress"
+	chapter.2BC223332A0AEF7E.chapter_subtitle: [
+		"Why your contraption ate your base, and how to stop it."
+	]
+	chapter.2BC223332A0AEF7E.title: "Contraptions Breaking Blocks"
+	chapter.2BDAE12CD32A5C82.chapter_subtitle: [
+		"A bearing that slides in a straight line."
+	]
+	chapter.2BDAE12CD32A5C82.title: "Create: Linear Bearing"
+	chapter.2EF3EEECDD9B3D96.chapter_subtitle: [
+		"More windows and glass: every colour of framed glass, metal windows and cardboard."
+	]
+	chapter.2EF3EEECDD9B3D96.title: "Create: Framed"
+	chapter.363671B085D4D3B4.chapter_subtitle: [
+		"Storing lots of items in a form that automation can reach."
+	]
+	chapter.363671B085D4D3B4.title: "Item Vaults \\& Storage"
+	chapter.37C6E8CB0A9ADDF5.chapter_subtitle: [
+		"Jetpacks, exoskeletons, drones and Create-powered tools."
+	]
+	chapter.37C6E8CB0A9ADDF5.title: "Create Stuff 'N Additions"
+	chapter.394E6909B4500601.chapter_subtitle: [
+		"More Factory Gauge types for programming Create 6 factory panels."
+	]
+	chapter.394E6909B4500601.title: "Create: Extra Gauges"
+	chapter.3A0AE5BF99006C63.chapter_subtitle: [
+		"Create Offroad comes with Aeronautics: wheels for cars and tanks, and boring heads for drill rigs."
+	]
+	chapter.3A0AE5BF99006C63.title: "Ground Vehicles \\& Drills (Offroad)"
+	chapter.3FD1D19C38528A7A.chapter_subtitle: [
+		"Checklist for when a contraption refuses to move or leaves blocks behind."
+	]
+	chapter.3FD1D19C38528A7A.title: "Why Won't It Assemble?"
+	chapter.418F538B05B1A118.chapter_subtitle: [
+		"Rocket-style thrusters, wings, heat engines and platinum."
+	]
+	chapter.418F538B05B1A118.title: "Create Propulsion: Simulated"
+	chapter.429264ACD93F6F7A.chapter_subtitle: [
+		"A support library that also adds new fan processing types, liquid dyes and handy fluid blocks."
+	]
+	chapter.429264ACD93F6F7A.title: "Create: Dragons Plus"
+	chapter.447DB9200EC4593C.chapter_subtitle: [
+		"What 'Simulated Contraptions' are, and how to get a small ship into the air."
+	]
+	chapter.447DB9200EC4593C.title: "Your First Airship"
+	chapter.44C95225F51EB82E.chapter_subtitle: [
+		"Making blocks move: the idea behind bearings, pistons, gantries, trains and airships."
+	]
+	chapter.44C95225F51EB82E.title: "What Is a Contraption?"
+	chapter.4542AB6514F97921.chapter_subtitle: [
+		"Build detailed cockpit panels with switches, knobs, gauges and indicators."
+	]
+	chapter.4542AB6514F97921.title: "Dashpanels"
+	chapter.45A734ABB568273C.chapter_subtitle: [
+		"Moving items straight up and down."
+	]
+	chapter.45A734ABB568273C.title: "Chutes"
+	chapter.45B64BAA9970DF1B.chapter_subtitle: [
+		"Flattening ingots into sheets and squeezing items together."
+	]
+	chapter.45B64BAA9970DF1B.title: "Pressing \\& Compacting"
+	chapter.47D4CA6117826E6B.chapter_subtitle: [
+		"One fan, four different processing methods. Which one depends on what the air blows through."
+	]
+	chapter.47D4CA6117826E6B.title: "Fans: Washing, Smoking, Blasting, Haunting"
+	chapter.49A50C90DD480434.chapter_subtitle: [
+		"Redirect rotation, switch it on and off, reverse it and set exact speeds."
+	]
+	chapter.49A50C90DD480434.title: "Gearboxes \\& Speed Control"
+	chapter.4BAD9F32B01E8FF8.chapter_subtitle: [
+		"Pneumatic rods, hinges and universal joints for linking moving parts together."
+	]
+	chapter.4BAD9F32B01E8FF8.title: "Aeronautics: Transmission \\& Linkage"
+	chapter.4E681BC65C0550E8.chapter_subtitle: [
+		"Telling machines exactly which items to handle, and reacting to what's happening."
+	]
+	chapter.4E681BC65C0550E8.title: "Filters \\& Smart Blocks"
+	chapter.5016A7CBB87453BE.chapter_subtitle: [
+		"Cockpit consoles with mountable controls, plus servos for precise angles."
+	]
+	chapter.5016A7CBB87453BE.title: "Create: Aeroworks"
+	chapter.5090BDCFE279FD28.chapter_subtitle: [
+		"Placing rope anchor points from a distance."
+	]
+	chapter.5090BDCFE279FD28.title: "Aeronautics: Throwable Rope Connector"
+	chapter.523634983806B53E.chapter_subtitle: [
+		"Create machines run on rotation, not electricity. Here is where rotation comes from."
+	]
+	chapter.523634983806B53E.title: "Rotation Sources"
+	chapter.5425057A4B7DDF20.chapter_subtitle: [
+		"Moving rotation from the generator to your machines."
+	]
+	chapter.5425057A4B7DDF20.title: "Shafts \\& Cogwheels"
+	chapter.5727790B5B1681F3.chapter_subtitle: [
+		"Handy kinetic extras plus lots of decoration: chains, struts, flywheels, nixie displays and chairs."
+	]
+	chapter.5727790B5B1681F3.title: "Create: Bits 'n' Bobs"
+	chapter.5B9158E2DF22825F.chapter_subtitle: [
+		"Furniture that fits Create: chairs, cushions and tables that work on contraptions."
+	]
+	chapter.5B9158E2DF22825F.title: "Create: Interiors"
+	chapter.5DBFEE74D271038D.chapter_subtitle: [
+		"Weight, balance and stability once your ships get serious."
+	]
+	chapter.5DBFEE74D271038D.title: "Larger Ships"
+	chapter.5EAEA6B16ADF256D.chapter_subtitle: [
+		"Lots more for Create trains: new tracks, signals, switches, couplers, smokestacks and train blocks."
+	]
+	chapter.5EAEA6B16ADF256D.title: "Create: Steam 'n' Rails"
+	chapter.5F8C88433DBECABD.chapter_subtitle: [
+		"Quick fixes for the things almost everyone gets stuck on."
+	]
+	chapter.5F8C88433DBECABD.title: "Common Beginner Mistakes"
+	chapter.5FC6C430691788A5.chapter_subtitle: [
+		"Dozens of copycat shapes that copy any block's texture. Perfect for detailed ships."
+	]
+	chapter.5FC6C430691788A5.title: "Create: Copycats+"
+	chapter.5FF74F87B7F52B8B.chapter_subtitle: [
+		"Rotating structures: windmills, doors, turrets, clocks."
+	]
+	chapter.5FF74F87B7F52B8B.title: "Bearings"
+	chapter.627324F6572CCC5C.chapter_subtitle: [
+		"Bringing ships down safely, tying them up and parking them."
+	]
+	chapter.627324F6572CCC5C.title: "Landing, Docking \\& Storage"
+	chapter.6338072B99D310D5.chapter_subtitle: [
+		"Combining ingredients and fluids in a Basin."
+	]
+	chapter.6338072B99D310D5.title: "Mixing"
+	chapter.659235CA568EA29E.chapter_subtitle: [
+		"Tank-style tracks and suspension for Offroad ground vehicles."
+	]
+	chapter.659235CA568EA29E.title: "Create Tracks+"
+	chapter.6A21F513E283473D.chapter_subtitle: [
+		"Leaving the atmosphere: rockets, space suits, oxygen and the Moon."
+	]
+	chapter.6A21F513E283473D.title: "Create Astronautics"
+	chapter.6AF487EB8EB451E2.chapter_subtitle: [
+		"Grinding things down: flour, dyes, and extra ore."
+	]
+	chapter.6AF487EB8EB451E2.title: "Milling \\& Crushing"
+	chapter.6CC6F2A410F238C5.chapter_subtitle: [
+		"Thrusters with upgrades, flight computers, displays and big-ship logistics."
+	]
+	chapter.6CC6F2A410F238C5.title: "Create Aeronautics: Gadgets \\& Gizmos"
+	chapter.6D3A10D00AA0B7E7.chapter_subtitle: [
+		"Physics-based trains that run on the Sable engine, with steam boilers, engines and cab controls."
+	]
+	chapter.6D3A10D00AA0B7E7.title: "Create: Loconautics"
+	chapter.7055E3A656C4C768.chapter_subtitle: [
+		"A rotation-powered gyroscope that pushes your ship back upright."
+	]
+	chapter.7055E3A656C4C768.title: "Aeronautics: Gyroscope Stabilizers"
+	chapter.71E93B7C3B19FA5F.chapter_subtitle: [
+		"Addons in this pack that change behaviour without adding items."
+	]
+	chapter.71E93B7C3B19FA5F.title: "Other Aeronautics Tweaks"
+	chapter.745C837E17ADE94A.chapter_subtitle: [
+		"Balloons, burners, steam vents and levitite: everything that holds a ship up."
+	]
+	chapter.745C837E17ADE94A.title: "Lift: Getting Off the Ground"
+	chapter.74E4C5323EAF4232.chapter_subtitle: [
+		"Liquid experience, automatic enchanting and enchantment copying."
+	]
+	chapter.74E4C5323EAF4232.title: "Create: Enchantment Industry"
+	chapter.76B0EE6B836953F1.chapter_subtitle: [
+		"Girders, trusses and brackets in every Create metal."
+	]
+	chapter.76B0EE6B836953F1.title: "Create: More Girder"
+	chapter.780DD50B53BDDA20.chapter_subtitle: [
+		"Moving fluids, items, power and rotation between separate ships (or ship and ground)."
+	]
+	chapter.780DD50B53BDDA20.title: "VS / Sable Hose Connectors"
+	chapter.79A6AB416AE014AC.chapter_subtitle: [
+		"Create's real trains: tracks, stations, schedules and signals."
+	]
+	chapter.79A6AB416AE014AC.title: "Trains"
+	chapter.79E98C0DA85EBC03.chapter_subtitle: [
+		"Electricity (FE) for Create: motors, alternators, wires and tesla coils."
+	]
+	chapter.79E98C0DA85EBC03.title: "Create Crafts \\& Additions"
+	chapter.7A4E21D88C8743F5.chapter_subtitle: [
+		"Moving things along a track in two or three directions."
+	]
+	chapter.7A4E21D88C8743F5.title: "Gantries"
+	chapter.7F0BD9FA88FE1E33.chapter_subtitle: [
+		"Moving structures in straight lines."
+	]
+	chapter.7F0BD9FA88FE1E33.title: "Pistons, Pulleys \\& Elevators"
+	chapter_group.07D4BF4904F08BAD.title: "Contraptions"
+	chapter_group.0914547B5CEF32E4.title: "Create Addons: Machines \\& Gear"
+	chapter_group.0F50466A5940501F.title: "Aeronautics Addons"
+	chapter_group.24F881DF0738290B.title: "Logistics"
+	chapter_group.49E530EE147721C7.title: "Aeronautics"
+	chapter_group.4B7A1209E9843CA8.title: "Create Addons: Decoration \\& Building"
+	chapter_group.4C4D05D6062CA5CA.title: "Create Basics"
+	chapter_group.5DC9735D2CCB2A5F.title: "Troubleshooting"
+	chapter_group.61631636C2DF57D7.title: "Processing"
+	file.0000000000000001.title: "Create Infinity Field Guide"
+	quest.002AFABE6D60B2CE.quest_desc: [
+		"Passes rotation one way only and free-spins the other way."
+		"A Large Ratchet Cogwheel version exists too."
+		"Stops engines from being driven backwards."
+	]
+	quest.00396C1F26896A62.quest_desc: [
+		"A small drone you control with the Drone Controller."
+		"Check its tooltip for what it can do."
+		"Fun for scouting."
+	]
+	quest.0067E1D070BF1815.quest_desc: [
+		"A strong solid fuel made from biomass (plant waste)."
+		"Feed it to Blaze Burners and furnaces."
+		"Plant farms can feed your power plant."
+	]
+	quest.00A17EA66662D7CD.quest_desc: [
+		"Windmill Sails are the blades for a Windmill Bearing. Sail Frames work too and are see-through."
+		"Sails stick to each other and to the bearing's front block without glue."
+		"Right-click a sail with dye to colour it."
+	]
+	quest.00A72E6CB0F63BB6.quest_desc: [
+		"Connects the panel's controls to the rest of your redstone."
+		"Control Cables wire modules together. The Cable Stripper and Panel Wrench help you edit them."
+		"See the in-game wiki for wiring details."
+	]
+	quest.00AE9136A3A47E0B.quest_desc: [
+		"A propeller bearing that tries to keep its propeller upright. It's made for &ehelicopters&r, where normal bearings tip over."
+		"Facing down (upside down), it can stabilize a top-heavy floating structure."
+		"A redstone signal resets its tilt to zero."
+	]
+	quest.00CB53E05A2E4ED5.quest_desc: [
+		"Casing for brass-tier machines."
+		"It's made by applying a Brass Ingot to stripped logs or wood, just like Andesite Casing."
+		"It can also encase shafts and cogwheels for a nicer look."
+	]
+	quest.00ED93E3A30EB168.quest_desc: [
+		"Only &eattached&r blocks move: glued, on a sticky chassis, or naturally sticky (like sails on a windmill)."
+		"Hold Super Glue to see glued areas. Missing blocks are usually just outside the glue box."
+		"Some blocks hang onto others (torches, ladders, levers). They come along only if what they hang on does."
+	]
+	quest.00ED93E3A30EB168.title: "Blocks Get Left Behind"
+	quest.0121C461B28E736E.quest_desc: [
+		"Is it actually spinning? Check it with Goggles."
+		"Is the network overstressed? Then nothing on it runs."
+		"Is it facing the right way, at the right height? Presses and Mixers need one block of air above the depot or basin."
+	]
+	quest.0121C461B28E736E.title: "'My Machine Does Nothing'"
+	quest.013BE58525A45D48.quest_desc: [
+		"A sturdier ready-made propeller."
+		"Same rules as the wooden one: spin it, and reverse it to back up."
+		"Mix and match propellers until your ship flies the way you want."
+	]
+	quest.0168AEFAD5F0107C.quest_desc: [
+		"Adds world structures built from Create blocks, like wrecked railways."
+		"Explore to find them and loot their parts."
+		"Nothing to craft."
+	]
+	quest.0168AEFAD5F0107C.title: "Create: Easy Structures"
+	quest.01BBBAF619CE93B4.quest_desc: [
+		"Press &eR&r over an item to see how to make it, and &eU&r to see what it's used in."
+		"Create recipes often aren't crafting-table recipes. JEI shows the machine you need (Press, Mixer, Fan...) at the top of each recipe page."
+		"A small flame icon on a Mixing or Compacting recipe means it needs heat from a Blaze Burner."
+	]
+	quest.01BBBAF619CE93B4.title: "JEI: Finding Recipes"
+	quest.0207E8DA7CC33873.quest_desc: [
+		"A panel that reads one value off a boiler. Four fit on one block face."
+		"Gauge Buttons, Levers, Switches and Valves fit on the panel to control things."
+		"Build a proper locomotive cab with them."
+	]
+	quest.0236B76B8B595494.quest_desc: [
+		"The core part of the Portable Engine. It's made by sequenced assembly from an Iron Sheet over 8 loops (check JEI)."
+		"Big fleets need many engines, so automate it early."
+		"Some failed loops give scrap instead of a finished assembly."
+	]
+	quest.02418D197272F44C.quest_desc: [
+		"Works like an enchanting table, powered by Liquid Experience. Set the enchanting level on its panel (vanilla max is 30)."
+		"Put an item in its filter slot for Template mode, which writes only that item's enchantments onto an Enchanting Template."
+		"Higher level isn't always better, since some enchantments vanish at high levels."
+	]
+	quest.024E5645A9AC8BF5.quest_desc: [
+		"A funnel placed normally &epulls&r out of an inventory. Sneak-place it, or wrench it, to make it &epush&r in."
+		"Andesite funnels move one item at a time. Use Brass Funnels for stacks."
+		"Find the first place items stop. The problem is right after it."
+	]
+	quest.024E5645A9AC8BF5.title: "'Items Pile Up / Go Nowhere'"
+	quest.029ABD22E58CB31E.quest_desc: [
+		"A spinning propeller pushes air and makes &bThrust&r, which moves the whole ship."
+		"Reversing the rotation reverses the thrust. You can also wrench a propeller to flip it."
+		"As the ship speeds up, propellers push less (the air is already moving). Like lift, thrust gets weaker with altitude."
+		"&6Tip:&r Look at a propeller with Goggles to see its thrust and airflow."
+	]
+	quest.029ABD22E58CB31E.title: "How Thrust Works"
+	quest.03902D72514A3DF7.quest_desc: [
+		"Outputs redstone based on speed along the direction it faces."
+		"Set the speed for a full signal, and which side the signal comes out of."
+		"Use it for cruise control or automatic braking."
+	]
+	quest.03C7D53E8D94F09F.quest_desc: [
+		"Decorative boilers in many metals."
+		"Build fake engine rooms that look the part."
+		"Pair them with real Steam Engines."
+	]
+	quest.03CCDE3A3EBCA26F.quest_desc: [
+		"The Industrial Alternator turns shaft rotation into FE. More RPM gives more power, but costs more stress."
+		"The Industrial Motor does the opposite: FE in, rotation out."
+		"Andesite Cable carries the FE between them."
+	]
+	quest.044F8C3617C9FA12.quest_desc: [
+		"Reels a fluid hose out to a Hose Nozzle. It's handy for watering a boiler or refuelling from a station."
+		"Hose Connectors and Nozzle Sockets let you dock the hose quickly."
+		"Ropes can extend a hose over long distances."
+	]
+	quest.0581CA353DCD6916.quest_desc: [
+		"A smithing template that upgrades a Blaze Burner with working blocks."
+		"Check JEI for the upgrade recipes."
+		"Turns your blaze into a more useful worker."
+	]
+	quest.05C5D7408583FC82.quest_desc: [
+		"Connects two shafts with a flexible cardan shaft. Select one endpoint, then the second."
+		"It's made for passing rotation to parts that move relative to each other, like a swivelling engine or a trailer."
+		"Both ends must be in the same dimension and within the maximum distance. Each endpoint takes only one link."
+	]
+	quest.05EBDCA850C63A56.quest_desc: [
+		"Cuts a thruster's sound volume by 70%."
+		"Your friends (and your ears) will thank you."
+		"Apply it to noisy thrusters."
+	]
+	quest.05F30EF0A8E0E5D2.quest_desc: [
+		"A gauge that shows the speed of whatever it's connected to."
+		"Wearing Goggles while looking at it shows exact numbers."
+		"A Redstone Comparator next to it outputs a signal based on speed, which is handy for automatic safety shut-offs."
+	]
+	quest.061912E285D9F3F8.quest_desc: [
+		"A thruster that pushes in one direction when powered by redstone, as long as it has fuel."
+		"Its fuel is &eTurpentine&r, piped into it."
+		"Bigger 2x2 and 3x3 thrusters are possible. Check Ponder for their fuel inputs."
+	]
+	quest.064D621DDA440037.quest_desc: [
+		"A standing console with module sockets, the same idea as the Control Desk."
+		"Sneak + right-click a control to configure its keys and frequencies."
+		"Copycat versions of both consoles can match your build."
+	]
+	quest.0659C3417F46C003.quest_desc: [
+		"A solid grate that lets air straight through on every side."
+		"Use it to join rooms that one Oxygen Fan should fill as a single space."
+		"The Smart Titanium Vent only opens when the fans can fill every room it touches."
+	]
+	quest.06EE25C122933613.quest_desc: [
+		"Rolls metal into Rods and Wires using rotation."
+		"Drop ingots or plates on top, and right-click to take the output, or automate it."
+		"Wires and rods are used in many of this addon's recipes."
+	]
+	quest.072102EDC68AE83B.quest_desc: [
+		"Passes rotation straight through, but reverses it while powered by redstone."
+		"Perfect for things that need to go both ways: pistons, gantries, elevators and drills."
+		"Pair it with a lever or a Redstone Link for remote control."
+	]
+	quest.0729FBAB9C8FDF6D.quest_desc: [
+		"A cheap grinder. Drop or insert items on top, and it grinds them over time."
+		"Power it from the side with cogwheels. Take outputs out with right-click or automation."
+		"Good for flour, dyes and gravel. It's slow but cheap (4 SU per RPM)."
+	]
+	quest.075D0E5CC8069813.quest_desc: [
+		"A big, joinable screen for Display Links to write on."
+		"Combine several into a large board."
+		"Great for factory dashboards and train station signs."
+	]
+	quest.076639D9943CDEB6.quest_desc: [
+		"A compact engine that burns fuel to make rotation. It's the easiest power source for a ship's propellers."
+		"It runs in either direction, and fuel can be fed by hand or by automation."
+		"Feed it a Blaze Cake to superheat it for extra power. In this pack it can also burn liquid fuel (Portable Engine Liquid Fuel addon)."
+		"&6Tip:&r Craft it, then dye it any colour you like."
+	]
+	quest.076E50FF0EF6E83B.quest_desc: [
+		"Each redstone signal toggles it: it grabs the block in front of it, and the next signal lets go."
+		"Use it to connect and disconnect contraptions on command, like grabbing cargo with a crane."
+		"It needs to be part of the contraption doing the grabbing."
+	]
+	quest.07B0203ED1ACE36F.quest_desc: [
+		"The Network Controller links radars, monitors and weapons into one network."
+		"Put filters inside to control what is detected and what gets targeted."
+		"Everything on the network shares contacts."
+	]
+	quest.081C9D523F1C58E4.quest_desc: [
+		"A Brass Funnel can move up to a full stack at once."
+		"It has a &efilter slot&r, so it only moves matching items. The value panel sets the exact stack size."
+		"Brass Funnels as Mechanical Arm targets also tell the arm what they accept."
+		"&6Tip:&r Put a List Filter or Attribute Filter in the slot for advanced sorting."
+	]
+	quest.088B7AAF7C3E387B.quest_desc: [
+		"Part of the Brass Space Suit (helmet, suit, leggings, boots)."
+		"Wear the full set to survive without air."
+		"Make the whole set before your first launch."
+	]
+	quest.08C9DDC935952E0C.quest_desc: [
+		"A powered shaft that carries items along it and pulls drops out of harvesting tools (drills, harvesters) beside it."
+		"Wrench it to switch between the shaft and the Auger Cog. Industrial Iron Blocks can encase it."
+		"Items can't be put in or taken out at the cog or at either end."
+		"&6Tip:&r This is how mining ships collect what their drills dig up."
+	]
+	quest.091CB115691BE289.quest_desc: [
+		"The Threshold Switch outputs redstone based on how full an inventory or tank is."
+		"Set an upper and lower limit: 'turn on below 10%, turn off above 90%'."
+		"Perfect for 'keep this chest stocked' automation."
+	]
+	quest.0974CFBF57BB7873.quest_desc: [
+		"Metal support beams. Support Wedges make angled braces."
+		"Every metal has its own version."
+		"Hold up your catwalks in style."
+	]
+	quest.0A00803CD1FBF9AF.quest_desc: [
+		"Placed normally on a chest or other inventory, it &epulls&r items out. Placed while sneaking, it &epushes&r items in."
+		"On the end of a belt, it puts belt items into the inventory behind it."
+		"Andesite Funnels move one item at a time. Wrench them to flip direction."
+	]
+	quest.0A2C66C5C9B68866.quest_desc: [
+		"Big girders for large structures."
+		"Coloured variants exist."
+		"Use them for bridges, towers and hangars."
+	]
+	quest.0A4B3C742675A3A3.quest_desc: [
+		"The shop counter of your logistics network. A seated mob or Blaze Burner in front of it acts as the shopkeeper."
+		"Right-click the keeper to browse every item on the network and order some. They arrive as packages."
+		"It can even order everything a Schematicannon needs, from a printed clipboard."
+	]
+	quest.0A4E226339811A6F.quest_desc: [
+		"Brass is copper and zinc mixed in a &6heated&r Basin (Mixer + Basin + Blaze Burner)."
+		"Brass unlocks the second tier: smart funnels, tunnels, arms, speed controllers and much more."
+		"&6Tip:&r Automate copper and zinc into the mixer early, since you'll want a lot of brass."
+	]
+	quest.0A895AD88D4F71E1.quest_desc: [
+		"The same as a Gearbox, but placed to turn horizontal rotation vertical (and back)."
+		"Use it to send power up or down a tower without long cogwheel stairs."
+		"It works exactly like a normal Gearbox, just turned on its side."
+	]
+	quest.0A97514B0F044EA5.quest_desc: [
+		"An automatic track switch at a junction. Control it with redstone or let schedules use it."
+		"Brass versions exist too."
+		"Goggles show the switch's current state."
+	]
+	quest.0AA90B4F96D74174.quest_desc: [
+		"Burns supported fuel to push away from its nozzle."
+		"Fuel gets less effective at high altitude unless it's oxidized (see Fuel Oxidizer)."
+		"Upgrades can multiply its thrust or add item processing to its exhaust."
+	]
+	quest.0AE00E90CF5B8248.quest_desc: [
+		"Rotation in this pack is capped at 256 RPM (server config). Gearing beyond that does nothing."
+		"Going faster also multiplies stress cost, so very high speed is rarely worth it."
+		"If you need more output, build more machines instead of spinning them faster."
+	]
+	quest.0AE00E90CF5B8248.title: "The 256 RPM Cap"
+	quest.0B5728434D70B006.quest_desc: [
+		"Titanium is this addon's metal, used for vents, casings and doors."
+		"Check JEI with &eR&r for where it comes from."
+		"Titanium Casing builds space-grade machines."
+	]
+	quest.0B7DCDCFB5307DF5.quest_desc: [
+		"A crafting part used to make the Mechanical Mixer."
+		"You don't need to place it, just craft it."
+		"If you can't find a recipe ingredient, JEI's &eU&r key on it shows everything it's used in."
+	]
+	quest.0BAF43D6AE81DE99.quest_desc: [
+		"A gyroscope that helps keep a ship level. Goggles show its status: Level, Steady, Unstable or Underpowered."
+		"It needs enough rotational power. 'Underpowered' means give it more."
+		"Check its tooltip and Ponder for setup details."
+	]
+	quest.0C2A3FA3AB2312D8.quest_desc: [
+		"Hold right-click on a handle to grab it and pull yourself around it."
+		"Sneak + hold right-click to move the &eship&r instead. Scroll while holding to change the distance."
+		"Great for nudging a ship into its dock by hand."
+	]
+	quest.0C2EFBB077FB3D27.quest_desc: [
+		"Create's handheld remote. Bind its buttons to Redstone Link frequencies and you can control things from anywhere nearby."
+		"Right-click a Lectern with it to make a fixed control station."
+		"Many ships use one for basic up/down/forward controls."
+	]
+	quest.0C468FE1B3922683.quest_desc: [
+		"A Packager with a Stock Link built in. Put a Vault and a Docking Connector against it."
+		"While the connector is docked, Stock Tickers can order from that vault."
+		"Ship-based logistics for space stations."
+	]
+	quest.0C8FCB9AC1BE3F4F.quest_desc: [
+		"Fires a plunger on a rope. Two plungers connect and pull the blocks they hit together."
+		"Sneak + right-click removes your plungers. Wearing a Backtank powers it with air pressure instead of durability."
+		"Fun for towing and pulling ships into place."
+	]
+	quest.0C99DB8A838C7284.quest_desc: [
+		"An automatic coupler that locks two train carriages together."
+		"Fit one to each carriage end and they couple when pushed together."
+		"The Handbrake locks a single carriage to the rail for parking."
+	]
+	quest.0CB0CD2CD73B9122.quest_desc: [
+		"Tills dirt into farmland as it moves. It also knocks over small things like torches and snow."
+		"Can launch entities it bumps into, which is a fun trap."
+		"Use it with Harvesters and Deployers (holding seeds) for a moving farm."
+	]
+	quest.0D599E0EA8C9B7DA.quest_desc: [
+		"Works like a Linear Chassis, but doesn't connect to normal Linear Chassis."
+		"Use it to build two separate chassis groups side by side without them merging."
+		"Sticky faces and range work the same way."
+	]
+	quest.0DFB74557F6B2E6A.quest_desc: [
+		"Blocks destroyed by a Mechanical Roller have a chance to give &cno drops&r."
+		"Don't use rollers where you care about the broken blocks."
+		"They're for clearing and paving, not mining."
+	]
+	quest.0DFB74557F6B2E6A.title: "Rollers May Not Drop Items"
+	quest.0E14F00C7103A3E5.quest_desc: [
+		"A gun that sprays fluid. Fill versions exist for water, lava, honey, chocolate and slime."
+		"Its tooltip shows what it's loaded with."
+		"Messy fun."
+	]
+	quest.0E2324E2D669AC3F.quest_desc: [
+		"Rotation flows through connected blocks. Everything touching in a chain is one &bnetwork&r and shares the same power."
+		"Shafts pass rotation in a straight line. Cogwheels pass it to other cogwheels beside them."
+		"Two meshing cogwheels spin in opposite directions. Usually that's fine, but some machines care which way they turn."
+	]
+	quest.0E2324E2D669AC3F.title: "How Rotation Travels"
+	quest.0E27C6799EC1CE13.quest_desc: [
+		"Several throttle levers in one module, each on its own frequency."
+		"Perfect for multi-engine ships."
+		"Mount it on a console."
+	]
+	quest.0ED7474500B6828E.quest_desc: [
+		"Formats text, and can even rewrite package addresses."
+		"The Display Collector gathers text data too."
+		"Powerful for smart routing."
+	]
+	quest.0EE1E333A37D14C8.quest_desc: [
+		"A big nixie display for numbers and text."
+		"The Nixie Board is a flat version. Both work with Display Links."
+		"Great for station and factory signs."
+	]
+	quest.0EF250691C020E3F.quest_desc: [
+		"The 'hand' part used to craft Deployers and Mechanical Arms."
+		"It's a brass-tier part, so you need Brass first."
+		"Craft it, then check JEI for the machines that use it."
+	]
+	quest.0EF5217B6D9AC3A9.quest_desc: [
+		"Checks for breathable air in the block in front of its face, and gives a redstone signal (blue lights) when there is."
+		"The signal comes out of every side except the face."
+		"Use it for airlock doors and alarms."
+	]
+	quest.0F2F70E79306DC5D.quest_desc: [
+		"A Windmill Bearing turns attached sails into a windmill. No water needed, so it works anywhere."
+		"Glue or attach Windmill Sails to the block in front of it, then right-click the bearing to start it."
+		"More sail blocks means more speed. Build big for serious power."
+		"&6Tip:&r Windmills are contraptions, so they need clear space to spin. See the Contraptions chapters."
+	]
+	quest.0F59F7C14BE5508D.quest_desc: [
+		"Programs routes between named Ship Docks, with steps for stops, cargo and refuelling."
+		"It's like a Train Schedule, but for ships."
+		"Automate a supply run between bases."
+	]
+	quest.0F8D1817B6944FE5.quest_desc: [
+		"Some chunks hide Crude Oil deposits deep underground. Right-click the scanner to see how much oil a chunk has."
+		"Different biomes have different amounts."
+		"Find a good chunk before building a Pumpjack."
+	]
+	quest.10366912F5E08D7F.quest_desc: [
+		"Look at the boiler with Goggles. It tells you which is limiting: heat, water or size."
+		"Add Blaze Burners (feed them!), more water flow (more pumps), or more tanks."
+		"Each power level lets one more engine run at full strength."
+	]
+	quest.10366912F5E08D7F.title: "'My Steam Engine Is Weak'"
+	quest.103D3EA286EFD1F9.quest_desc: [
+		"Pumps push fluid through the pipe network in the direction of the arrow."
+		"The rotation direction doesn't matter. Wrench the pump to reverse the arrow."
+		"Faster spin means faster flow and longer reach."
+	]
+	quest.106255C0543B899C.quest_desc: [
+		"Shows how much of the network's stress capacity is being used."
+		"Put one on every important network. When the needle nears the top, add power before it stops."
+		"With Goggles it shows the exact SU numbers. A Comparator can read it too."
+	]
+	quest.109D03E1A17E03AC.quest_desc: [
+		"A bearing that turns its attached structure into a flywheel and can store stress."
+		"Its tooltip shows angular mass and stored stress. Heavier flywheels store more."
+		"Use it to smooth out power from bursty generators."
+	]
+	quest.10A552C7A9B09EE2.quest_desc: [
+		"Adds hot-air balloons to world generation, both intact and broken, in open biomes like plains, meadows, savannas and deserts."
+		"Finding one is a great way to see a working balloon up close and borrow parts early."
+		"Nothing to craft. Just explore."
+	]
+	quest.10A552C7A9B09EE2.title: "Create Aeronautics Structures"
+	quest.1148C11ABBCC46A9.quest_desc: [
+		"Burns liquid fuel to heat the machine above it."
+		"Pipe fuel into it for hands-off operation."
+		"Good for ships that carry fuel tanks anyway."
+	]
+	quest.1162F6F13FB4C880.quest_desc: [
+		"Sends redstone-style on/off logic between gauges."
+		"Build AND/OR conditions on a factory panel."
+		"See its Ponder for an example."
+	]
+	quest.117EB95ABA8996FB.quest_desc: [
+		"A small, ready-made rail vehicle. Place it on a track and ride it, with no train assembly needed."
+		"Use a wrench to pick it up."
+		"Great for track maintenance and quick trips."
+	]
+	quest.11876B02691AC730.quest_desc: [
+		"Items placed on a belt ride to the end and drop off (or go into an inventory with a funnel)."
+		"Machines like Presses, Saws, Deployers and Fans work on items as they pass underneath."
+		"If items pile up, something downstream is full or blocked. Look for the item that stopped first."
+	]
+	quest.11876B02691AC730.title: "Belt Tips"
+	quest.12428947C0D71B6C.quest_desc: [
+		"Marks a floor for an Elevator Pulley. It's created automatically from a Redstone Contact when the elevator assembles."
+		"Pulse it with redstone to call the cabin. It also outputs a signal while the cabin is there."
+		"Put a Display Link on it to show the current floor."
+	]
+	quest.12835737D041BDD9.quest_desc: [
+		"A small light that can be dyed and placed several times in one block."
+		"Perfect for trains, vehicles and ships."
+		"The Lightbulb and Brass Lamp are more lighting options."
+	]
+	quest.12B6B05BE0E875F3.quest_desc: [
+		"Zinc is Create's own metal. You'll need it for Brass, the second tier of Create."
+		"Zinc Ore generates underground like other ores. Smelt the raw zinc into ingots."
+		"Crushing the ore first (see the Processing chapters) gives you extra output per ore."
+	]
+	quest.13480ADBBB9804E0.quest_desc: [
+		"The Kinetic Conversion Bearing turns a physically spinning structure into Create rotation on its rear shaft."
+		"Empty-hand right-click to assemble it. Sneak + right-click to tune Resistance."
+		"It can also act as a damped bearing to smooth rotation."
+	]
+	quest.13C9E6F9DEC4C97E.quest_desc: [
+		"The Linear Bearing slides along Linear Casings when it's given rotational power."
+		"Use it for sliding doors, rails and moving platforms."
+		"Check its Ponder scene for setup."
+	]
+	quest.141374D43B41FCA5.quest_desc: [
+		"The tool that makes rope connections between winches and connectors."
+		"Right-click the two ends to connect them."
+		"Ropes let ships moor to the ground or tow each other."
+	]
+	quest.14545CBD071B3C8F.quest_desc: [
+		"Defines a named destination for ship routes. Link Docking Connectors to give arriving ships a docking point."
+		"Use it with a Shipping Schedule to automate cargo flights."
+		"Think of it as a train station for airships."
+	]
+	quest.147C9E0F5DBABEDF.quest_desc: [
+		"Lets automation reach the inventories on a &emoving&r contraption, without stopping it."
+		"Put one on the contraption and one on the ground, with a 1-2 block gap. When they pass, they connect."
+		"While connected, the ground one acts like every chest on the contraption, ready for funnels and chutes."
+	]
+	quest.148821099715EF52.quest_desc: [
+		"A &econtraption&r is a group of blocks that Create picks up and moves as one object. Examples: drawbridges, drills, elevators, windmills."
+		"A mover block (Bearing, Piston, Gantry, Pulley...) grabs the blocks attached to it, moves them, and usually puts them back as normal blocks when it stops."
+		"Blocks only come along if they're &eattached&r: glued, on a chassis, or stuck to something that is."
+		"&6Tip:&r Aeronautics ships are a special physics version of this. See the Aeronautics group."
+	]
+	quest.148821099715EF52.title: "Moving Structures"
+	quest.14D35A3A701E2029.quest_desc: [
+		"Uses redstone to smoothly scale rotation from fully stopped to full speed."
+		"A simple, smooth throttle."
+		"Good for propeller speed control."
+	]
+	quest.15207B204D8B096D.quest_desc: [
+		"Fills a balloon with steam instead of hot air. Powered by redstone, just like the burner."
+		"It needs a working boiler like a Steam Engine does: heat, water and enough boiler size."
+		"Several vents can share one balloon if the boiler is strong enough."
+		"&6Tip:&r Great for big ships that already carry a boiler for their engines."
+	]
+	quest.154EDE22587F2076.quest_desc: [
+		"Passes rotation within a set range of angles, then springs back to the start when the input stops."
+		"Great for self-centring rudders and flaps. A redstone signal stops it springing back."
+		"Set its angle limit on the value panel."
+	]
+	quest.159682594672737E.quest_desc: [
+		"Flat boards that copy blocks. Several can share one block space."
+		"Boxes and catwalks come pre-assembled."
+		"Great for thin walls."
+	]
+	quest.15A6697C030CA442.quest_desc: [
+		"Select an area to save as a Schematic, for example your disassembled ship."
+		"Upload it at a Schematic Table and a Schematicannon can rebuild it from materials."
+		"A great way to share ship designs with friends."
+	]
+	quest.15B65729CE3AD1C9.quest_desc: [
+		"Turns rotation into electric energy (FE). It needs at least 32 RPM."
+		"More RPM means more energy."
+		"This is how Create power runs FE machines from other mods (and Ion Thrusters)."
+	]
+	quest.1603D092168B384D.quest_desc: [
+		"The easiest way to attach blocks. Glue a box-shaped area and everything inside moves together."
+		"Use it for almost every contraption."
+		"Glue can't reach blocks outside the box, so use more glue or a chassis for odd shapes."
+	]
+	quest.1628F9CAE6C0A595.quest_desc: [
+		"Decorative coins and coin stacks in several metals."
+		"Great for vaults and markets."
+		"Purely decorative."
+	]
+	quest.16372239692821A9.quest_desc: [
+		"A ready-made small propeller. Place it and spin it, no blade-building needed."
+		"Great for small ships and first builds."
+		"Like all propellers, spinning it the other way reverses the thrust."
+	]
+	quest.17010574BCEFF541.quest_desc: [
+		"A structural block that can encase pipes and shafts."
+		"Industrial Grating and panels add a factory look."
+		"There are also lots of tile blocks in Create's stone types."
+	]
+	quest.179553A7490AFEB6.quest_desc: [
+		"Holds SSDs and a minidisk to power an Advanced Control Computer placed on top."
+		"Modules stack into clusters, and a Contraption Network Linker can share one cluster between computers."
+		"Stacks can be up to 5 blocks tall."
+	]
+	quest.17B47EF79A140925.quest_desc: [
+		"Shows live information on a Display Board, Nixie Tube, sign or lectern: stock levels, speeds, train times and more."
+		"Right-click the display first, then place the link on the block you want to read."
+		"Open its screen to choose what's shown."
+	]
+	quest.17C754B84528F92A.quest_desc: [
+		"Upside-down Gyroscopic Propeller Bearings can stabilize top-heavy ships."
+		"Gimbal Sensors wired to opposite burners or propellers level the ship automatically."
+		"Levitite resists slow movement, which makes big ships much calmer."
+	]
+	quest.17C754B84528F92A.title: "Stability Tricks"
+	quest.18071A88CA38BADC.quest_desc: [
+		"Chain Drives pass rotation to other Chain Drives placed in a row. All of them turn the same direction."
+		"Any part of the row can be rotated 90 degrees, so it's a neat way to carry power along a wall or around a corner."
+		"&6Tip:&r Its sibling, the Adjustable Chain Gearshift, is covered in the Gearboxes chapter."
+	]
+	quest.184933A62ED34CB2.quest_desc: [
+		"A lightweight sail block that copies the look of another block. Place it, then apply a block to it."
+		"Wider 8m and 12m versions exist for big wings."
+		"Sails make lift when moving, so these are wings that match your hull."
+	]
+	quest.18D4390365605AD5.quest_desc: [
+		"Lets machines attached to it reach two inventories at once. It adds no storage itself."
+		"Bridges can't be chained, and redstone disables them. The Inventory Access Port is a related block."
+		"Useful for sharing storage between two machines."
+	]
+	quest.19C9D3A557DECE6E.quest_desc: [
+		"Functional doors that copy any block's look."
+		"Folding doors, iron doors and trapdoors too."
+		"Hidden doors in your ship's hull!"
+	]
+	quest.19EC56C548CCCDB2.quest_desc: [
+		"Recolours panels and modules with custom palettes and skins."
+		"Make your cockpit match your ship."
+		"Save palettes to reuse them."
+	]
+	quest.1A4A8717953E6401.quest_desc: [
+		"Turns heat from the block below into rotation. A redstone signal stops it."
+		"Put a Solid Burner or Liquid Burner under it."
+		"It's a compact rotation source for ships."
+	]
+	quest.1AAE2DD910FE6F87.quest_desc: [
+		"Harvests fully grown crops it passes over, and replants them."
+		"Mount a row on a piston or bearing for an automatic farm."
+		"Pair it with storage on the contraption."
+	]
+	quest.1B0874398EE7F48E.quest_desc: [
+		"Disconnects after a set delay when the network overstresses. It's a safety fuse that can be reset."
+		"Keeps one overloaded section from stopping everything."
+		"The Shear Pin is a single-use version that breaks."
+	]
+	quest.1B868FADCB0BE619.quest_desc: [
+		"Lets you pipe liquid fuel straight into Blaze Burners with pumps and pipes."
+		"No more feeding coal by hand."
+		"Works well with Diesel Generators' fuels."
+	]
+	quest.1B868FADCB0BE619.title: "Create: Liquid Fuel"
+	quest.1BD8C8180348E4E8.quest_desc: [
+		"Right-click a redstone input (lever, button, analog lever) with it to attach it. Now that input sends wirelessly."
+		"Receivers hear it within 128 blocks. Set the frequency with two items, and wax it with honeycomb to lock it."
+		"Wireless buttons with no extra blocks."
+	]
+	quest.1BE6C88F3D3E1BBB.quest_desc: [
+		"Smart Glasses show live force, propulsion and assembly info while you wear them."
+		"The Pilot Cap has them built in and protects like a leather helmet."
+		"Very useful while tuning a ship."
+	]
+	quest.1C41E852DE222230.quest_desc: [
+		"Honey Glue is glue made for Simulated Contraptions."
+		"Click two corners to make a glued box, then Ctrl + scroll to grow or shrink it. Hold ALT to place a corner in mid-air."
+		"It &eonly&r sticks to Simulated Contraptions, not to normal Create contraptions. That stops your ship's glue grabbing parts of a crane or drill on board."
+		"&6Tip:&r On complex ships use Honey Glue for the hull and Super Glue for moving parts."
+	]
+	quest.1C5BD0477AA9C9B1.quest_desc: [
+		"Picks items up from one place and puts them somewhere else, within 5 blocks here."
+		"Before placing it, right-click its inputs (blue) and outputs (yellow) while holding the Arm."
+		"It can feed Blaze Burners, move items between depots and load machines. It's the most flexible mover in Create."
+		"&6Tip:&r Brass Funnels used as targets pass their filters on to the arm."
+	]
+	quest.1CE8ED82E766B91A.quest_desc: [
+		"A Basin holds items and fluids for a machine above it to process."
+		"After processing, it pushes results out of its faucet into an inventory, belt or depot below and to the side."
+		"Without a faucet target it keeps the output inside, which is useful for multi-step recipes."
+		"&6Tip:&r If outputs aren't leaving the Basin, check what's next to its faucet."
+	]
+	quest.1D364D0CD068E18B.quest_desc: [
+		"Fly! Jetpacks come in Andesite, Copper, Brass and Netherite versions."
+		"Keep it fuelled. Running dry mid-air hurts."
+		"Hold &eR&r over it in JEI to see the recipe for each tier."
+	]
+	quest.1D38786FA3B5F55C.quest_desc: [
+		"Placed in a line behind a Mechanical Piston. Each pole adds one block of reach."
+		"Without poles, the piston can't move at all."
+		"Up to 64 poles per piston in this pack."
+	]
+	quest.1D407CFB1BB5C691.quest_desc: [
+		"Presses items on a Depot or Belt below it (leave one block of air between). Ingots become Sheets, for example."
+		"It costs 8 SU per RPM here, one of the heavier early machines."
+		"Above a Basin, it &ecompacts&r instead: it does 2x2 and 3x3 crafting recipes, like nuggets into ingots."
+		"&6Tip:&r If two compacting recipes clash, set the Press's filter slot to the one you want."
+	]
+	quest.1D877FE452A89A66.quest_desc: [
+		"Create machines need a spinning shaft to work. A 'generator' is any block that makes shafts spin."
+		"Every generator provides two things: a &bspeed&r (RPM, how fast) and a &bstress capacity&r (SU, how much work it can carry)."
+		"Machines connected to the same spinning network share that capacity. The next chapters explain how."
+		"&6Tip:&r Look at any generator with Engineer's Goggles to see its speed and capacity."
+	]
+	quest.1D877FE452A89A66.title: "What Is Rotational Force?"
+	quest.1D9076E49FF81D01.quest_desc: [
+		"Tilts its top assembly toward a direction set by four redstone signals."
+		"Pair it with the Analogue Joystick for full 2-axis control."
+		"Great for gimbaled engines."
+	]
+	quest.1DC98DB8A24B81D1.quest_desc: [
+		"Turns FE into rotation. A compact, configurable generator."
+		"Scroll on its back panel to set the RPM. Higher RPM uses more energy."
+		"Great when you have spare power from another mod."
+	]
+	quest.1DD84CEF0CD26D76.quest_desc: [
+		"Air blowing through water washes items."
+		"Washing Crushed Ore gives nuggets and bonus by-products. It also turns gravel into flint and more (see JEI 'Bulk Washing')."
+		"Use a water source block (or flowing water) right in front of the fan."
+	]
+	quest.1DD84CEF0CD26D76.title: "Bulk Washing (Water)"
+	quest.1E55B6952D3F8D1D.quest_desc: [
+		"Turns joystick movement into four separate redstone signals from 0 to 15."
+		"Natural controls for pitch and roll."
+		"Wire it to Vector Bearings or thrusters."
+	]
+	quest.1E59427DB38D62B9.quest_desc: [
+		"Electron Tubes are needed for smart blocks: Smart Observers, Display Links, Redstone Links, Mechanical Arms and more."
+		"They're made from Polished Rose Quartz and an Iron Sheet (see JEI)."
+		"Keep a stack around and you'll use them constantly."
+	]
+	quest.1E89665B004A2951.quest_desc: [
+		"A proper elevator. It moves a cabin between floors that you mark with contacts."
+		"Glue one Redstone Contact to the cabin, facing a contact on the wall, then right-click the pulley to assemble."
+		"Each wall contact becomes an Elevator Contact (a floor). A redstone pulse on one calls the elevator there."
+		"&6Tip:&r Contraption Controls in the cabin let riders pick a floor by scrolling."
+	]
+	quest.1EB5D9268D1A1E62.quest_desc: [
+		"A pipe section that opens or closes using rotation. Spin its shaft one way to open it, and reverse the rotation to close it."
+		"Use a Gearshift on its input to open and close it with redstone."
+		"It's simpler than rebuilding pipes when you need to cut off a line."
+	]
+	quest.1EEFB7F3A5341FA7.quest_desc: [
+		"A handheld item that shows entities around you."
+		"Not the same as the Create: Radars blocks!"
+		"Handy for finding mobs in caves."
+	]
+	quest.1F34A94EB889F961.quest_desc: [
+		"A big hand-turned wheel. Hold right-click to turn it, or sneak to turn it the other way."
+		"A Large Crank Wheel exists too."
+		"A nicer-looking Hand Crank."
+	]
+	quest.1F794608D41F32BA.quest_desc: [
+		"Fills gear with water. Medium and Large sizes hold more."
+		"Fueling Tanks do the same for fuel."
+		"Keep one at your base to refill jetpacks."
+	]
+	quest.1F9C0E070096529B.quest_desc: [
+		"Envelope blocks are the walls of a balloon. They enclose a space that fills with hot air or steam."
+		"The balloon must be &eairtight&r. Gaps leak. Blocks inside the balloon take up volume and reduce lift."
+		"Shafts can pass through a balloon if you right-click them with an Envelope (it becomes an airtight encased shaft)."
+		"&6Tip:&r Made from wool and sticks. Right-click with dye to recolour, or wash it in a fan to reset it to white."
+	]
+	quest.205D9A00AF81A1A8.quest_desc: [
+		"Four nozzles, each fired on its own: from its side, through the mounting block, or by Redstone Link."
+		"No fuel or energy needed. Hydrazine boosts it."
+		"The compact way to give a ship full manoeuvring control."
+	]
+	quest.205E5D184607C215.quest_desc: [
+		"If part of a ship gets cut off from the rest (nothing connecting it), it &esplits off&r and becomes its own contraption."
+		"Right-click two Simulated Contraptions with a &eSlime Ball&r to merge them into one."
+		"That's how you repair a ship that broke in half, or join a new section on."
+	]
+	quest.205E5D184607C215.title: "Splitting and Merging Ships"
+	quest.206159048EDBDC47.quest_desc: [
+		"Train Track can curve, slope and S-bend. Place it by clicking a start point, then the end point."
+		"Tracks are cheap. Mass-produce them with a sequenced assembly line."
+		"&6Tip:&r Tracks need clear space for curves. Turn on the placement preview and look before you click."
+	]
+	quest.20D45DE41BC00A2A.quest_desc: [
+		"Fluid Tanks join into big multiblock tanks."
+		"They're also the boiler for Steam Engines."
+		"Wrench them to add or remove windows."
+	]
+	quest.21B3F6D8ACDF49BE.quest_desc: [
+		"Makes the inventory behind a packager visible to a stock network. Signals have unlimited range."
+		"Right-click an existing link before placing a new one to join the same network."
+		"Full redstone power stops it broadcasting. Weaker power lowers its priority."
+	]
+	quest.21F1B7ADC57C43A7.quest_desc: [
+		"Metal windows in Brass, Copper, Andesite Alloy and more, with matching panes."
+		"They match Create's machinery perfectly."
+		"Great for ship cabins."
+	]
+	quest.225EC1CB345CA1D5.quest_desc: [
+		"Grabs all connected blocks within a radius around its sticky sides, on the same layer."
+		"Perfect for windmill sails and rotating platforms."
+		"Wrench it to set the radius."
+	]
+	quest.229F30353FA5AD6C.quest_desc: [
+		"Pushes the blocks in front of it outward while powered. Reverse the rotation to pull back."
+		"It needs Piston Extension Poles behind it. The number of poles sets how far it reaches (up to 64 here)."
+		"Speed and direction come from the rotation input."
+	]
+	quest.22ACF1373B896749.quest_desc: [
+		"Carries fluid and keeps it when picked up. The Oil Barrel stores fluid too, and stands or lies down."
+		"Handy for moving fuel around."
+		"Fill it with a Spout or pipes."
+	]
+	quest.22B1698DE5BFF813.quest_desc: [
+		"Hangs from a rope and grabs nearby Rope Connectors. Redstone strength sets how firmly it holds."
+		"Build a cargo crane under your ship."
+		"Release by lowering the signal."
+	]
+	quest.232FA423A2A1B6F5.quest_desc: [
+		"This pack allows at most 2048 blocks per contraption, 64 piston poles, 384 blocks of rope and a chassis range of 16."
+		"Contraptions can't move through solid blocks. Something in the way stops them."
+		"Some blocks (bedrock, certain modded blocks) can never be moved."
+	]
+	quest.232FA423A2A1B6F5.title: "It Says It's Too Big or Blocked"
+	quest.236AFA319DFCAA6D.quest_desc: [
+		"Casts a ray up to 64 blocks and outputs redstone when it hits something."
+		"Use it for long-range collision warning and landing."
+		"It reaches much further than most sensors."
+	]
+	quest.23809238E03BDB20.quest_desc: [
+		"Large cogwheels can connect to each other at right angles, which is a compact way to turn rotation 90 degrees."
+		"A large cog meshing diagonally with a small cog changes speed: large to small doubles the speed, small to large halves it."
+		"&6Tip:&r Stack large and small cogs in a staircase to step the speed up 2x, 4x, 8x..."
+	]
+	quest.23825DFFAEF2C057.quest_desc: [
+		"Bores out cast cannon blocks. It needs rotation &eand water&r, and uses more water at higher speed."
+		"The drill's speed must match the lathe's speed."
+		"Boring drops scrap you can recycle."
+	]
+	quest.23D83543EF88AD0F.quest_desc: [
+		"A Rope Connector you can throw instead of placing by hand."
+		"Useful for tying up to ships or cliffs you can't reach."
+		"Aeronautics ropes then connect to it as usual."
+	]
+	quest.24D32005D8215583.quest_desc: [
+		"Lets the Portable Engine run on &eliquid fuel&r as well as solid fuel."
+		"Pipe fuel into the engine on your ship for longer flights."
+		"Look at the engine with Goggles to see its fuel and burn time."
+	]
+	quest.24D32005D8215583.title: "Portable Engine Liquid Fuel"
+	quest.256B51288DB40C23.quest_desc: [
+		"Gear from this addon runs on Create-style power. Depending on the tier (andesite, copper or brass), it uses steam, heat or hydraulic power."
+		"That means water and/or fuel. Fill the gear with the Filling and Fueling Tanks."
+		"Check each item's tooltip in game for exactly what it needs."
+	]
+	quest.256B51288DB40C23.title: "How the Gear Is Powered"
+	quest.2595B6BDD4D611C0.quest_desc: [
+		"Placed behind a head (facing into it), it lets redstone set the rod's target length."
+		"It needs shaft rotation. The speed sets how quickly the rod moves, and it stops working if there's no rotation or it's overstressed."
+		"Redstone-controlled landing gear!"
+	]
+	quest.25D04E92C52EF9B6.quest_desc: [
+		"Put this on a vault or other container. Right-click it to put your held item in."
+		"Sneak + right-click to put in everything except your hotbar."
+		"It's the easy way to fill a vault without building funnels."
+	]
+	quest.26340704D0E2CD21.quest_desc: [
+		"Check JEI. Is it the right machine, and does it need heat or superheat?"
+		"If two recipes use the same ingredients, set the machine's filter slot to the one you want."
+		"Make sure all fluids are in the basin too."
+	]
+	quest.26340704D0E2CD21.title: "'Recipe Not Working in the Mixer/Press'"
+	quest.2634DE04A7AE223E.quest_desc: [
+		"The simplest generator: hold right-click on it to turn it yourself."
+		"Sneak + hold right-click turns it the other way."
+		"It's for testing and tiny jobs, since it stops the moment you let go."
+		"&6Tip:&r Great for checking a new machine works before you build real power."
+	]
+	quest.2690157BC367A7C5.quest_desc: [
+		"Air blowing through fire or a lit campfire works like a Smoker. It cooks food."
+		"Never cook food with lava (blasting). It burns to nothing."
+		"Great for automatic kelp drying or cooking meat from a mob farm."
+	]
+	quest.2690157BC367A7C5.title: "Bulk Smoking (Fire)"
+	quest.26C5875A7C69A9C5.quest_desc: [
+		"Loconautics makes Create trains work with Sable physics, so locomotives get real weight, traction and couplings."
+		"It adds driving axles, analog cab controls, boilers, combustion engines and fluid hoses."
+		"It's a beta mod. Its Ponder scenes are the best manual, and there are a lot of them."
+	]
+	quest.26C5875A7C69A9C5.title: "What Loconautics Does"
+	quest.2711A9EAF807E5EC.quest_desc: [
+		"The anchor point at the other end of a rope."
+		"Right-click a winch and a connector with a Rope Coupling to tie them together. Shears cut the rope."
+		"Right-click the rope holding a wrench to slide down it."
+	]
+	quest.27A048A79D8551FD.quest_desc: [
+		"Boosts your physical abilities, like strength or mining speed."
+		"Comes in Andesite, Copper, Brass and Netherite versions."
+		"Needs the right power like the jetpacks."
+	]
+	quest.2801D9502F033174.quest_desc: [
+		"Contraption Controls switch actors on and off while the contraption moves."
+		"Set its filter to target only certain actors (e.g. just the drills)."
+		"If it's powered by redstone when the contraption assembles, the targeted actors start switched off."
+	]
+	quest.2801D9502F033174.title: "Turning Actors Off"
+	quest.282EAED5EE03A21D.quest_desc: [
+		"Links two Universal Joint Heads. The brass rod is a short elastic link that turns red when over-stretched before it snaps."
+		"The andesite rod reaches farther but keeps its rest length, so stretching or squashing it can break it."
+		"Keep linked parts close to the length they were joined at."
+	]
+	quest.284F29CE32817B9C.quest_desc: [
+		"1. Build a few Water Wheels on a shaft."
+		"2. Make a Mechanical Press and turn iron into Iron Sheets."
+		"3. Make a Mixer + Basin and mix your Andesite Alloy."
+		"4. Add belts and depots to move items between them. You've built your first factory!"
+	]
+	quest.284F29CE32817B9C.title: "A Good First Hour"
+	quest.28E41A717E666B70.quest_desc: [
+		"Joins with neighbouring displays into one big screen for graphs, widgets, Display Link data and navigation."
+		"Also comes as block, panel, half-panel and slab versions."
+		"The ultimate cockpit dashboard."
+	]
+	quest.2911788D106D65CB.quest_desc: [
+		"Big cannons must sit on a mount to be assembled and fired."
+		"Power its hammer face with redstone to assemble. Rotation aims it up/down and side to side."
+		"Create Radars can aim mounts automatically."
+	]
+	quest.2995267065E0C037.quest_desc: [
+		"A gearbox with shafts on all 6 sides. Top and bottom spin at half speed."
+		"The Parallel Gearbox turns corners without reversing."
+		"Very compact power distribution."
+	]
+	quest.29A467D941ED506E.quest_desc: [
+		"Train Hull blocks for building train and ship bodies."
+		"They come in all the Create metals."
+		"Make your vehicles look solid."
+	]
+	quest.2A135442D8310050.quest_desc: [
+		"Steam 'n' Rails adds tracks in every wood type, plus monorail, narrow-gauge and wide-gauge tracks with matching bogies."
+		"Many of its blocks have variants. Hold the Cycle Menu key (default &eALT&r) while holding the item to pick one."
+		"Blocks \\& Bogies, also in this pack, adds even more bogie styles."
+	]
+	quest.2A135442D8310050.title: "New Tracks and Bogies"
+	quest.2A7F560F7FA3FA4E.quest_desc: [
+		"A Chute with a filter slot and a stack-size setting. It only pulls or passes matching items."
+		"Redstone power stops it, which makes a handy on/off gate."
+		"It's great for pulling one specific item out of a big storage tower."
+	]
+	quest.2A86D293DC8BE67F.quest_desc: [
+		"Windmill sails in wood styles (and some special ones)."
+		"They work like normal Windmill Sails."
+		"Match your windmill to your build."
+	]
+	quest.2B2C4A6AFDFFD9DB.quest_desc: [
+		"With a Nozzle on its outlet, it fills the sealed room the Nozzle sits in with oxygen, so no suits are needed inside."
+		"It needs Oxygen piped into its side port. Spinning it faster fills bigger rooms, but uses more oxygen."
+		"Any opening to the outside lets all the air escape. Goggles show room size and how long the oxygen lasts."
+	]
+	quest.2B7070E56DC7C34A.quest_desc: [
+		"Gives precise rotation output. Hold right-click to grab it and move the mouse to turn."
+		"Sneak while turning to snap to 45-degree steps. Set the maximum angle on its value panel."
+		"Hook it to a Swivel Bearing or bearing with a rudder or fin to steer. Set bearings &enot&r to disassemble when stopped."
+		"&6Tip:&r A Comparator reads its current angle, and one on its back tells you if someone is steering."
+	]
+	quest.2B9470D3F6B93F34.quest_desc: [
+		"A chassis grabs a line of blocks in front of its sticky faces."
+		"Right-click a face with a Slime Ball to make it sticky. Sneak + right-click with an empty hand removes it."
+		"Wrench it to set how many blocks it grabs (up to 16 here). Chassis next to each other move together."
+	]
+	quest.2BD56166CC1A6305.quest_desc: [
+		"Holds wire for connecting Connectors."
+		"Gold and Electrum spools make other wire types (check their tooltips). An Empty Spool removes wires."
+		"There's even a festive lights spool!"
+	]
+	quest.2CD2E95A1E40B611.quest_desc: [
+		"Lowers and raises the structure below it on a rope. Great for lifts and vertical drills."
+		"The rope can reach down 384 blocks here."
+		"Reverse the rotation to pull it back up."
+	]
+	quest.2CE70BF333A30884.quest_desc: [
+		"A Nozzle on an Encased Fan aboard a Simulated Contraption pushes away from nearby surfaces, including fluids."
+		"Point them down for a hovercraft, or sideways to keep away from walls."
+		"It's a fun alternative to balloons for low-flying vehicles."
+	]
+	quest.2D6D954558E2B743.quest_desc: [
+		"A monstrously large wheel. Monster truck time."
+		"Right-click a Wheel Mount to fit it."
+		"Heavy vehicles need big wheels."
+	]
+	quest.2D81F5C0AB857599.quest_desc: [
+		"A joystick with two tilt axes (left/right, forward/back), each on its own frequencies."
+		"The natural control for pitch and roll."
+		"Mount it on a console."
+	]
+	quest.2E65DA47089C871A.quest_desc: [
+		"A Depot is a one-slot 'belt that doesn't move'. Right-click to place or take items."
+		"Presses, Deployers, Fans and Spouts above or beside it work on its item, just like on a belt."
+		"Mechanical Arms love Depots. They're the easiest place to drop and pick up items."
+	]
+	quest.2E8DDC1E4A210013.quest_desc: [
+		"A Deployer acts like a player's hand. It right-clicks with whatever item it holds: placing blocks, using tools, applying items."
+		"Wrench it to switch to left-click mode, so it can attack or break things."
+		"Over a belt or depot, it 'applies' its held item to the items below. That's how many advanced parts are made."
+		"&6Tip:&r Give it a filter or keep it supplied with a funnel so it always holds the right item."
+	]
+	quest.2E9C179B6A868860.quest_desc: [
+		"Rotates to an angle set by the redstone signal strength. Full signal means the end of its range."
+		"Right-click to set its range. It finishes a move before taking a new one."
+		"Great for flaps and turrets that hold a position."
+	]
+	quest.2EA82F37E185135F.quest_desc: [
+		"Unlike normal drills, Rock Cutting Wheels break blocks in a range around themselves."
+		"They attach to blocks and each other without glue."
+		"The more blocks a borehead tries to break, the slower it goes, so use several boreheads for big holes."
+	]
+	quest.2EF9D1B1C148C8C2.quest_desc: [
+		"Placed on a belt, it splits items evenly onto belts next to it."
+		"It's a simple, cheap way to divide one belt into several lines."
+		"Belts connected side by side through tunnels share items between them."
+	]
+	quest.2F73793683ACAE17.quest_desc: [
+		"A compact block that passes rotation out of all four sides around its axis. It's a cheap way to turn corners."
+		"Shafts coming out around a corner spin mirrored, and the straight-through side is reversed."
+		"&6Tip:&r If a machine on a gearbox runs backwards, try feeding it from a different side."
+	]
+	quest.2F95FA9207CBC198.quest_desc: [
+		"A 3x3 water wheel. It spins at half the speed of the small one (4 RPM) but carries much more load."
+		"Here it's 128 SU per RPM, so 512 SU, twice the small wheel."
+		"Covering more sides with water doesn't make it stronger. One current is enough."
+		"&6Tip:&r Gear its slow output up with cogwheels if your machines need more speed."
+	]
+	quest.30289E7D422454AA.quest_desc: [
+		"Turns your keyboard into ship controls. While active, your movement keys and any keys you bind send Redstone Link signals."
+		"Sneak + right-click opens its setup screen. You can also copy frequencies from a Linked Controller."
+		"Pair it with Redstone Links on your engines, burners and rudders for a real cockpit."
+	]
+	quest.30472316A4CCBFF4.quest_desc: [
+		"Cannons fired from Sable ships now push the ship back (recoil), and shells push what they hit."
+		"Big guns on small ships will shove them around. Brace accordingly."
+		"See the Create Big Cannons chapter for the cannons themselves."
+	]
+	quest.30472316A4CCBFF4.title: "CBC: Equally Opposite"
+	quest.314E7E73FC827A95.quest_desc: [
+		"Feeding a Blaze Cake makes the burner &bsuperheated&r for a while."
+		"Some recipes need superheated, not just heated. JEI shows which."
+		"Make Blaze Cakes from a Blaze Cake Base (see JEI) filled with lava using a Spout."
+	]
+	quest.315004096CF8ED98.quest_desc: [
+		"Catwalk floors in many metals. Railings and stairs to match."
+		"Perfect for factories and ship decks."
+		"Combine them with Supports for walkways."
+	]
+	quest.3205EE8641436599.quest_desc: [
+		"A bogey with a steam boiler built in. Boiler bogeys share a 'steam pool'."
+		"Fit wheels and build a firebox and boiler on top for a real steam locomotive."
+		"Ponder covers sizing, watering and venting the boiler. Watch the 'When a Boiler Lets Go' scene!"
+	]
+	quest.32164663733764A8.quest_desc: [
+		"Smokestacks puff smoke for a real steam-train look. Several styles exist (coal, wood, oil, diesel, streamlined...)."
+		"Some can be dyed or have caps in different metals."
+		"Purely decorative but very satisfying."
+	]
+	quest.32C8444B29DFF7AF.quest_desc: [
+		"The Basic Control Computer maps flight controls to keys, redstone, wireless frequencies or blocks on the ship."
+		"It's a simpler step up from Linked Typewriters."
+		"Check its Ponder for channel setup."
+	]
+	quest.333FE448987B61E7.quest_desc: [
+		"The end point for a pneumatic rod. Place one on each part you want to link."
+		"Connect two heads once the structures have been assembled."
+		"Free mode lets the link slide instead of returning to its target."
+	]
+	quest.335C255B4801C593.quest_desc: [
+		"A Pneumatic Rod links two Pneumatic Connection Heads (after both structures are assembled). It extends and retracts along the line between them."
+		"Right-click a linked head with an empty hand to set its target length, return force and stretch resistance."
+		"Use it for landing gear, suspension and moving arms."
+	]
+	quest.3369665ADD893503.quest_desc: [
+		"A bearing that makes its own power from attached sails (see Rotation Sources)."
+		"Right-click it to start or stop the windmill."
+		"It counts as a contraption, so clear the area around the sails."
+	]
+	quest.336E1C25E920961B.quest_desc: [
+		"This addon makes several Mekanism blocks work on Aeronautics ships: Teleporters, Dimensional Stabilizers, transmitters, Wind Generators, Digital Miners and Lasers."
+		"So a ship can carry a Digital Miner or a wind farm."
+		"It's on by default and there's nothing to craft."
+	]
+	quest.336E1C25E920961B.title: "Mekanism Compatibility"
+	quest.33A00EC01330E9F3.quest_desc: [
+		"An improved chute that moves up to 64 items at a time."
+		"The Item Silo is a vertical Item Vault, and the Fluid Vessel is a horizontal tank."
+		"Better throughput for big factories."
+	]
+	quest.33BB412C0E55FEC0.quest_desc: [
+		"It needs &eflowing&r water touching it, not still water."
+		"Make sure nothing else on the network is forcing a different speed or direction."
+		"Large Water Wheels are 3x3 and need clear space around them."
+	]
+	quest.33BB412C0E55FEC0.title: "'My Water Wheel Won't Spin'"
+	quest.33C2023139315B68.quest_desc: [
+		"An Encased Fan blows (or sucks) air. It pushes items and entities around."
+		"When the airflow passes through certain blocks, items caught in it get processed. Items on belts and depots in the air stream count too."
+		"Fan speed only changes the range, &enot&r how fast items are processed."
+		"&6Tip:&r It costs only 2 SU per RPM, so it's very cheap."
+	]
+	quest.33E80ABA286E2D39.quest_desc: [
+		"Bits 'n' Bobs lets you connect 2 or more cogwheels with a chain, keeping their gear ratios."
+		"Chains can also change axis between cogs."
+		"Use it to carry power across gaps without long shafts."
+	]
+	quest.33E80ABA286E2D39.title: "Chain-Linked Cogwheels"
+	quest.344693D88B812E98.quest_desc: [
+		"Stores an analog signal: signals at the back raise it, signals at the sides lower it, at a rate you set."
+		"Use it as a 'hold' throttle: tap up, tap down."
+		"Delays can be set up to an hour."
+	]
+	quest.35360173C45FC871.quest_desc: [
+		"Separate heavy machines onto their own generator. An overload then only stops that part."
+		"Clutches let you switch off parts of a network you don't always need."
+		"Create: Connected's Overstress Clutch and Kinetic Bridge help too."
+	]
+	quest.35360173C45FC871.title: "Fix 3: Split the Network"
+	quest.358ACD9160376EE2.quest_desc: [
+		"Counts inputs."
+		"Use it to track how many items or events happened."
+		"Pair it with Display Links to show the count."
+	]
+	quest.3618FB39024EFBC3.quest_desc: [
+		"A storage cell that holds &estress&r instead of items. It goes in an ME Drive."
+		"Bigger cells, up to 256M, store far more."
+		"Made from Stress Storage Assemblies."
+	]
+	quest.3671B0B013D88C07.quest_desc: [
+		"Fills items below it with fluid: buckets, bottles, and special recipes like Blaze Cakes."
+		"Put it over a belt or depot and feed it with a pipe."
+		"JEI's 'Spout Filling' category shows everything it can make."
+	]
+	quest.3699D44B0E70A8F7.quest_desc: [
+		"Cardboard peepholes and coloured cardboard blocks."
+		"A fun use for all that packaging cardboard."
+		"Bound versions look tied up."
+	]
+	quest.36F5B4FD0F75ACF4.quest_desc: [
+		"Crushed ore is the big reason to build a crusher. It smelts like normal raw ore."
+		"Washing it with a fan (see the Fans chapter) gives nuggets plus a chance of bonus materials. That means more ingots per ore."
+		"This works for iron, gold, copper and zinc, plus modded ores that have crushed forms."
+	]
+	quest.36F5CB73240E13D5.quest_desc: [
+		"A gearbox that turns a Speed signal into rotation, with a Direction signal to flip it."
+		"It's what drives the Bearing Axles."
+		"Bind it to Redstone Links and control it from the cab."
+	]
+	quest.37436C1CBBB95786.quest_desc: [
+		"Chutes carry items vertically between inventories. Gravity moves items down for free."
+		"Add an Encased Fan at the top or bottom to push items &eup&r."
+		"Placing a chute against the side of another makes it diagonal. Wrench it to add a window."
+		"&6Tip:&r Goggles show which way items are moving in a chute."
+	]
+	quest.3743945350D52EBE.quest_desc: [
+		"A small fixed-thrust nozzle, powered by redstone or a Redstone Link. It needs no fuel and no energy."
+		"Perfect for fine attitude control (rotating and nudging the ship)."
+		"Pumping Hydrazine into its base boosts its thrust."
+	]
+	quest.37E1532E16B23E34.quest_desc: [
+		"Ploughs break blocks without a solid hitbox: torches, flowers, rails, redstone dust and so on."
+		"They can also launch entities, which is fun until it's your friend."
+		"Keep ploughs away from your redstone wiring."
+	]
+	quest.37E1532E16B23E34.title: "Ploughs and Small Blocks"
+	quest.3813DB4A38240FB0.quest_desc: [
+		"Is the balloon airtight? Any gap leaks hot air. Shafts through it must be encased with Envelope."
+		"Is the burner getting a redstone signal, and is its output set high enough?"
+		"Too heavy? Use a Contraption Diagram, then add balloons or burners, or build lighter."
+	]
+	quest.3813DB4A38240FB0.title: "'My Airship Won't Take Off'"
+	quest.3825452A9D22D581.quest_desc: [
+		"Detonates when the shell hits something (not always on glancing hits)."
+		"Timed, proximity, inertia and wired fuzes give other behaviours. Read each tooltip."
+		"No fuze means the shell is just a heavy rock."
+	]
+	quest.382DE29C124BFE1B.quest_desc: [
+		"A compact generator that burns liquid fuel for rotation. A redstone signal stops it."
+		"Upgrades: an Engine Turbocharger makes it faster, and an Engine Silencer makes it quiet."
+		"Pipe fuel in and it just runs."
+	]
+	quest.3835874AA12DF86E.quest_desc: [
+		"A ship rises when its &bLift&r is greater than its &bWeight&r, and settles where they balance."
+		"More lift means a higher cruising height. Turning lift down makes it sink gently."
+		"Lift gets weaker the higher you go, because the air is thinner. That's why every ship has a natural ceiling."
+		"&6Tip:&r This pack runs FlyHigher, which changes the air-pressure curve. Ceilings may differ from what you see in videos."
+	]
+	quest.3835874AA12DF86E.title: "How Lift Works"
+	quest.3840529545CB8723.quest_desc: [
+		"Place it, then right-click it with a block to copy that block's look."
+		"Slopes, vertical slopes and slope layers make smooth hulls and roofs."
+		"Wrench or right-click again with a different block to change it."
+	]
+	quest.385135B44320C14D.quest_desc: [
+		"Grab, drag and pin physics assemblies using air pressure from a Backtank you're wearing."
+		"Handy for moving small ships and parts by hand."
+		"Needs a filled Backtank."
+	]
+	quest.38FD1967EFC791D5.quest_desc: [
+		"A six-cylinder engine that turns a shaft by burning liquid fuel from a bucket or pipe."
+		"Several can be combined into an engine row for more power."
+		"Control it with redstone or from a gauge panel."
+	]
+	quest.390DFEB39618C900.quest_desc: [
+		"Overhead chains that carry packages around your base. They need rotation and pass it on to each other."
+		"Right-click two conveyors with chains to connect them (up to 32 blocks apart here, 4 connections each)."
+		"Frogports load and unload packages onto the chain."
+	]
+	quest.392F9A8637752F71.quest_desc: [
+		"A fermenting tank, part of this addon's fuel production."
+		"Check JEI with &eU&r on it to see exactly what it makes."
+		"Renewable fuels mean you don't depend on oil chunks."
+	]
+	quest.3934C7FE6E425DD4.quest_desc: [
+		"The opposite of a Spout: it empties fluid out of items (buckets, bottles) into its tank."
+		"Items rolled in from the side get drained, and pipes can pull the fluid out."
+		"Handy for turning a pile of lava buckets into a tank of lava."
+	]
+	quest.397170B5F395A67C.quest_desc: [
+		"Outputs a redstone signal based on height. By default, higher means a stronger signal (this can be flipped)."
+		"Set the minimum and maximum altitude in its screen. With Goggles you can read exact altitude and air pressure."
+		"Wire it to your burner and the ship holds a height by itself. That's your first autopilot!"
+	]
+	quest.399D9AD269F15484.quest_desc: [
+		"Runs a programmed list of redstone outputs: output for a time, loop, wait for a signal..."
+		"Like a Sequenced Gearshift, but for redstone."
+		"Great for timed doors and machine cycles."
+	]
+	quest.39A72B2D63EBB65A.quest_desc: [
+		"Create Aeronautics adds &ephysics&r to contraptions. A &eSimulated Contraption&r has weight, falls, floats, tilts and collides."
+		"Unlike normal contraptions, everything on it stays usable while it moves: chests, machines, seats and doors all work."
+		"To fly, a ship needs &bLift&r (balloons, levitite, propellers facing up) and &bPropulsion&r (propellers or thrusters) to move."
+		"&6Tip:&r Build on the ground first and test small. A 5x5 raft with one balloon is a perfect first ship."
+	]
+	quest.39A72B2D63EBB65A.title: "Simulated Contraptions"
+	quest.3A790D7C28B3ABDF.quest_desc: [
+		"A Chain Drive that changes speed when powered by redstone."
+		"When powered, it doubles the speed sent along the chain row. Analog (weaker) signals give ratios between 1x and 2x."
+		"Good for 'fast mode' switches without rebuilding your gearing."
+	]
+	quest.3AED0347A9E7D2F3.quest_desc: [
+		"The Smart Observer gives a redstone signal when an inventory, belt or pipe contains matching items or fluids."
+		"Use it to start a machine when items arrive, or to stop one when storage is full."
+		"Set what it watches with its filter slot."
+	]
+	quest.3B555D93E2B80CA7.quest_desc: [
+		"Placed under a Basin, it heats the recipes inside. Placed under a boiler, it powers Steam Engines."
+		"Feed it burnable items (coal, logs...) to make it &6heated&r."
+		"A Deployer or Mechanical Arm can keep it fed automatically."
+	]
+	quest.3BC428D4BEAB4EC3.quest_desc: [
+		"Lowers a hose into a body of fluid to drain it (or fill it)."
+		"In a large enough lake or ocean (10,000+ blocks of fluid here), it never runs dry. You get infinite water or lava."
+		"That makes it great for lava-powered setups. Find a big Nether lava lake."
+	]
+	quest.3BF98CF240FCDF6D.quest_desc: [
+		"The basic way to carry rotation in a straight line."
+		"Shafts can be as long as you like and use no stress on their own."
+		"&6Tip:&r Right-click a shaft with Andesite or Brass Casing to encase it. It looks tidy and stops you walking into it."
+	]
+	quest.3C15FBAA81BF6C3A.quest_desc: [
+		"Turns a glued group of blocks into a Simulated Contraption."
+		"Glue your ship (Super Glue or Honey Glue), then hold right-click on the assembler and pull its lever."
+		"Blocks touching diagonally are included too. After assembly the original assembler isn't needed, and any Physics Assembler can disassemble it."
+		"&6Tip:&r Disassembling turns the ship back into normal blocks, which is handy for repairs and parking."
+	]
+	quest.3C62A63692BA4C72.quest_desc: [
+		"Drills, Saws, Ploughs and Rollers on a moving contraption break whatever they touch, &eby default, always&r."
+		"That includes your own walls, floor and chests."
+		"Plan the path before you power it, and test with a short move first."
+	]
+	quest.3C62A63692BA4C72.title: "Actors Are Always On"
+	quest.3C68F92CD01F99AD.quest_desc: [
+		"Magnets attract or repel other Redstone Magnets. Opposite poles attract, same poles repel."
+		"Attracting magnets try to line up with each other."
+		"Great for automatic docking and cargo grabbing."
+	]
+	quest.3C8E4C0959A2D9B6.quest_desc: [
+		"A List Filter holds a list of items. Put it in any filter slot and that slot accepts &eany&r item on the list."
+		"Right-click it to edit the list. It can whitelist or blacklist."
+		"Works in Brass Funnels, Brass Tunnels, Smart Chutes, Deployers, Arms' brass-funnel targets and more."
+	]
+	quest.3CBD6BB2E58623DA.quest_desc: [
+		"1. Melt metal in a heated Basin with a Basin Foundry Lid."
+		"2. Pour it into a cast built from a Cannon Mould. It solidifies into an unbored cannon block."
+		"3. Bore it out with a Cannon Drill (it needs water and rotation)."
+		"4. Line up the parts on a Cannon Mount and power its hammer face with redstone to assemble."
+		"&6Tip:&r Ponder has a scene for every step. Start with a small cast-iron cannon."
+	]
+	quest.3CBD6BB2E58623DA.title: "How a Big Cannon Is Made"
+	quest.3CEA7E82CCF0DCB9.quest_desc: [
+		"Drives a train by sending throttle and steering over Redstone Link frequencies."
+		"Bind it to the same frequencies as your Bearing Axles and Transmissions."
+		"It's the driver's seat controls for a Loconautics loco."
+	]
+	quest.3D20C693561FFC16.quest_desc: [
+		"The most famous sequenced-assembly item. Many brass-tier and addon machines need it."
+		"It's made from a Golden Sheet: Deployers add a Cogwheel, a Large Cogwheel and an Iron Nugget, repeated for 5 loops. A small share comes out as scrap."
+		"Building an automatic Precision Mechanism line is the first big milestone in Create."
+	]
+	quest.3D3E827EF889043A.quest_desc: [
+		"A &eworking&r cogwheel that copies a block's look. Large and shaft versions too."
+		"Hide your machinery inside your walls."
+		"It still meshes like a normal cogwheel."
+	]
+	quest.3DBFB091D5D580C4.quest_desc: [
+		"Air blowing through lava works like a Blast Furnace or Furnace. It smelts ores and other smeltable items."
+		"Food caught in it gets &cincinerated&r, so keep it away from food lines."
+		"A lit Blaze Burner works as a heat source too."
+	]
+	quest.3DBFB091D5D580C4.title: "Bulk Blasting (Lava)"
+	quest.3E2E4C47BF741D2B.quest_desc: [
+		"The dish of a radar. Radar Plates work the same way."
+		"Add more to extend range."
+		"Build them in front of the Radar Receiver on the bearing."
+	]
+	quest.3E50118376F8B512.quest_desc: [
+		"Metal floor tiles in many styles."
+		"Industrial, iron, brass, copper and more."
+		"Hangar floors, done."
+	]
+	quest.3EB6A1EEEB3F594A.quest_desc: [
+		"Links FE energy between ships."
+		"Charge a ship's batteries from the base."
+		"Right-click two connectors to link them."
+	]
+	quest.3F07F403733BCDFF.quest_desc: [
+		"Some machines only work above a certain speed. For example, the Crafts \\& Additions Alternator needs 32+ RPM, and Item Hose Connectors need 32+ RPM."
+		"Others work at any speed, just slower."
+		"If something 'should' work but doesn't, check its speed with Goggles."
+	]
+	quest.3F07F403733BCDFF.title: "Machines That Need Minimum Speed"
+	quest.3F7BE98A8C0B0C9D.quest_desc: [
+		"A gearbox where you can wrench each of the four sides to set its rotation direction independently."
+		"Vertical version included."
+		"No more 'add a cog to flip it'."
+	]
+	quest.3F9B16D4FD7624B3.quest_desc: [
+		"Links &erotational power&r between ships."
+		"Power a ship's machines from a ground generator while docked."
+		"Right-click two connectors to link them."
+	]
+	quest.3FBAD028EECFAD1D.quest_desc: [
+		"Turns the actors on a moving contraption on and off while it moves."
+		"Its filter can target only certain actors (just the drills, for example)."
+		"It's especially handy on trains and airships."
+	]
+	quest.3FCBADFCC6A2D756.quest_desc: [
+		"An ingredient for Levitite Blend."
+		"Levitite Blend is mixed in a &6heated&r Basin from End Stone Powder, zinc nuggets and more (check JEI)."
+		"You'll need access to the End for the End Stone."
+	]
+	quest.3FF63F200B10FC57.quest_desc: [
+		"This addon adds rocket pods, heavy and twin autocannons, muzzle brakes, suppressors and advanced ammo like APDS rounds."
+		"The parts are cast and bored the same way as normal cannon parts. New moulds exist for each."
+		"Browse its items in JEI to see what's possible."
+	]
+	quest.3FF63F200B10FC57.title: "CBC: Advanced Technologies"
+	quest.402059CA3F6E4035.quest_desc: [
+		"The same idea for items. It needs rotation (32+ RPM) to work."
+		"Load and unload cargo without docking hard."
+		"Right-click two connectors to link them."
+	]
+	quest.40D5C20D4A3ECB77.quest_desc: [
+		"Turns a glued group of blocks into its own Simulated Contraption that it can rotate: rudders, turrets, swing-wings."
+		"Rotation on its shaft passes straight through, even while it turns."
+		"A redstone signal unlocks it so it swings freely (configurable)."
+	]
+	quest.40DF1CD6962FD74F.quest_desc: [
+		"Reels a rope in and out using rotation."
+		"Attach a rope to a Rope Connector with a Rope Coupling. Two winches can't connect to each other."
+		"Use it to lower cargo, tow things, or tie your ship down."
+	]
+	quest.41272D932C844C7A.quest_desc: [
+		"Spins anything standing on top of it, including players and mobs."
+		"It doesn't move blocks. It's for fun, displays and trolling friends."
+		"Speed depends on the input RPM."
+	]
+	quest.419B6C27EE04A31E.quest_desc: [
+		"Docking Connectors lock two contraptions (or a ship and a dock) together in pairs."
+		"Extended connectors line up and lock once close enough. Items and fluids can then pass both ways."
+		"Retract either side to undock. A Comparator can read docking progress."
+	]
+	quest.41AB261D0182A03A.quest_desc: [
+		"Stores enchantments to apply later with a Blaze Forger."
+		"Super Enchanting Templates go beyond vanilla limits (they need Super Experience)."
+		"Mix and match templates for exactly the tool you want."
+	]
+	quest.41D9C3AE92D0390F.quest_desc: [
+		"The Advanced Control Computer (ACC) is a programmable flight computer built from a node graph: inputs, logic, data and outputs."
+		"It needs hardware: put it on a Compute Module and fill that with CPUs, RAM and SSDs."
+		"This is the deep end, for autopilots and full ship automation."
+	]
+	quest.42011F72E344DA2D.quest_desc: [
+		"Andesite Alloy is the first real Create material. Almost every early machine needs it."
+		"It's made from andesite plus iron or zinc nuggets. Check JEI (&eR&r), since there's both a crafting recipe and a Mixer recipe."
+		"Later on, a Mechanical Mixer makes it far faster than crafting by hand."
+		"&6Tip:&r Andesite is everywhere underground. Mine a few stacks before you start."
+	]
+	quest.420843D4E555C435.quest_desc: [
+		"A light that shows a signal on your panel."
+		"Seven Segment displays and the Navball show numbers and orientation."
+		"Great for 'engine on' and 'fuel low' lights."
+	]
+	quest.420FB7576ED72732.quest_desc: [
+		"Turns a mounted assembly to redirect its Thrusters, with no need to rebuild the ship."
+		"Use it for tilt-rotors and steerable engines."
+		"Control it with redstone."
+	]
+	quest.422DF3FA800C7BEC.quest_desc: [
+		"Like a Redstone Link with a built-in lever. It connects to gauges and updates them instantly."
+		"A Linked Button version exists."
+		"Redstone Ports (on/off) and Rose Quartz Ports (0-15) connect real redstone to gauges."
+	]
+	quest.424FEC0D1AEDD54D.quest_desc: [
+		"A thruster powered by redstone and &eFE&r (electric energy) instead of fuel."
+		"Use it with an energy source like the Alternator from Crafts \\& Additions."
+		"It's clean, quiet propulsion if you have power."
+	]
+	quest.42559420854A5DA8.quest_desc: [
+		"Give a Blaze Burner a Straw and it accepts &eliquid fuel&r by bucket or by pipe."
+		"Good fuels include this addon's Seed Oil and Biofuel."
+		"No more shovelling coal into burners."
+	]
+	quest.42ECD75CB318B340.quest_desc: [
+		"Moves a set amount of stress capacity from one network to another while keeping them separate."
+		"If the target overstresses, the source isn't affected. Set the amount on its panel."
+		"An Overstress Clutch in front frees up capacity if the bridge itself overstresses."
+	]
+	quest.4314C8CFC77E0EEE.quest_desc: [
+		"A crafting part for gyroscope-based blocks like the Gyroscopic Propeller Bearing."
+		"Check JEI with &eU&r to see everything that uses it."
+		"Addons in this pack use it too."
+	]
+	quest.438B63DF29572470.quest_desc: [
+		"Write a route: 'go to Mine, wait until cargo is loaded, go to Base, wait until empty...'."
+		"Give the schedule to a train's conductor (a seated mob or player) to automate the train."
+		"Trains will run their schedule forever."
+	]
+	quest.43FD870A0DFA682D.quest_desc: [
+		"Some items need several steps done in a set order, repeated a few times. For example: 'add a cog, add a large cog, add a nugget', five times over."
+		"JEI shows these as 'Sequenced Assembly'. Build a belt loop with Deployers, Presses or Saws above it in the right order."
+		"The half-finished item rides around the loop until all steps are done."
+		"&6Tip:&r Start with a single loop and add steps one at a time. Watch which step each item is on."
+	]
+	quest.43FD870A0DFA682D.title: "Sequenced Assembly"
+	quest.440E4342983387BB.quest_desc: [
+		"Converts the XP you carry into Liquid Experience."
+		"The fastest way to bank your levels into a tank."
+		"Pipe the tank to your enchanting machines."
+	]
+	quest.4411765969654619.quest_desc: [
+		"Emits a laser beam when powered. Blocks stop it."
+		"A Laser Sensor that sees the beam outputs a signal. Filters make sensors react to certain laser colours only."
+		"Good for docking guides and secret doors."
+	]
+	quest.4437935BD8649372.quest_desc: [
+		"On the Moon and in Deep Space there is no air, even indoors."
+		"Wear a full Brass Space Suit outside, or fill sealed rooms with oxygen using an Oxygen Fan."
+		"Plan your oxygen supply &ebefore&r you launch."
+	]
+	quest.4437935BD8649372.title: "Space Is Not Breathable"
+	quest.4512F86C3B09BD02.quest_desc: [
+		"Spreads 1000 mB of diluted bonemeal over a 5x5 area."
+		"Automatic crop growth for farms."
+		"Pipe the fluid in."
+	]
+	quest.452BCAB0BD1649FA.quest_desc: [
+		"If machines on a network need more SU than the generators provide, the whole network &cstops&r. That's 'overstressed'."
+		"Goggles show the network as overstressed, and Stressometers show the bar maxed out."
+		"Fix it by adding generators, lowering the speed, or splitting machines onto separate networks. See Troubleshooting."
+	]
+	quest.452BCAB0BD1649FA.title: "What Overstressed Means"
+	quest.45BB12C1C16CB0A3.quest_desc: [
+		"Stores stress for later. Unpowered, it charges from the network in front. Powered by redstone, it discharges and provides capacity."
+		"It only drains as much as the network actually uses, and won't discharge if other sources are enough."
+		"Comparators, Threshold Switches and Display Links can read its charge."
+	]
+	quest.46113A8C489BC126.quest_desc: [
+		"The heart of a Pumpjack. Build the body, a Pumpjack Head and a second bearing, glue it, and power it with a Pumpjack Crank."
+		"Dig a straight vertical pipe down to bedrock under the head and add a Pumpjack Hole."
+		"A Mechanical Pump then pulls Crude Oil out."
+	]
+	quest.46281E7359439C7F.quest_desc: [
+		"A special fluid tank variant (see its Ponder). A Levitite version exists too."
+		"Check its Ponder scene before relying on it."
+		"Used by other addons in this pack."
+	]
+	quest.4630613F56146398.quest_desc: [
+		"A thruster that can also yaw and pitch, so it aims its own thrust (vectored thrust)."
+		"That lets one thruster steer as well as push."
+		"Check its Ponder for how to power it."
+	]
+	quest.464723D871D52BA5.quest_desc: [
+		"Put one on every important network. It shows how close you are to the limit."
+		"Add power when the needle nears the top, not after things stop."
+		"A Comparator next to it can trigger a warning light."
+	]
+	quest.464DDAA1AA4BA5C0.quest_desc: [
+		"This addon turns experience into a fluid, Liquid Experience, which you can pipe and store in tanks."
+		"An Experience Hatch takes XP straight from you. An Item Drain pours it out of items. A Mechanical Grindstone grinds Experience Nuggets into it."
+		"Crushing Wheels and Deployers drop small Experience Nuggets when they kill mobs."
+		"&6Tip:&r Liquid experience leaking from pipes turns back into XP orbs."
+	]
+	quest.464DDAA1AA4BA5C0.title: "Liquid Experience"
+	quest.466669F05ACB6256.quest_desc: [
+		"Flattens terrain as it moves. With no material set, it clears blocks like a drill."
+		"Set a paving block (from attached storage), and it replaces the layer below it too. Perfect for roads and track beds."
+		"Blocks it destroys may not drop items."
+	]
+	quest.46D9E31CBF6AEA6B.quest_desc: [
+		"A Redstone Link receiver that measures &edirection&r. A transmitter straight ahead gives full signal, and weaker at an angle."
+		"It can't hear transmitters behind it."
+		"Put a transmitter at home and you have a homing beacon."
+	]
+	quest.479E5A391DE743E9.quest_desc: [
+		"A ship tips toward its heavy side. Keep weight balanced around its centre, and keep lift above the weight."
+		"Burners and balloons spread across the ship hold it level better than one big balloon at one end."
+		"Use a Contraption Diagram to see where the forces are."
+	]
+	quest.479E5A391DE743E9.title: "Balance and Centre of Mass"
+	quest.481BD1D1B644F9A9.quest_desc: [
+		"Helps optimise automated recipes on factory panels."
+		"The Filter Gauge simplifies recipes."
+		"See their Ponder scenes."
+	]
+	quest.4896F9E8A3F9CBCA.quest_desc: [
+		"Detects Laser Pointer beams and outputs a signal based on laser power."
+		"Add a filter to match only certain colours."
+		"Wrench the front or back to invert it."
+	]
+	quest.48ADFB653E181D15.quest_desc: [
+		"A block version of the launcher that you can mount on a ship."
+		"Use it for automated mooring or towing lines."
+		"Check its tooltip in game for how it's triggered."
+	]
+	quest.48B10A029450B96B.quest_desc: [
+		"Mounts on a Gantry Shaft and carries the blocks attached to it along the shaft."
+		"Gantry shafts attached to a carriage come along without glue. That lets you stack gantries for X/Y/Z movement, like a crane or 3D printer."
+		"&6Tip:&r Mount a drill or deployer on a gantry for an automatic quarry or builder."
+	]
+	quest.48C8B2F9A636BEB5.quest_desc: [
+		"Sit at the Train Controls to drive manually with your movement keys."
+		"The front of the controls sets the train's forward direction."
+		"A train without controls can't be assembled."
+	]
+	quest.494663DFBFD8F0A8.quest_desc: [
+		"More water wheels, a bigger windmill, or a Steam Engine adds capacity."
+		"Generators on the same network add their capacity together."
+		"If generators turn at different speeds, the network runs at the fastest one's speed, so gear them to match."
+	]
+	quest.494663DFBFD8F0A8.title: "Fix 2: Add Generators"
+	quest.496C1A29F9D38B16.quest_desc: [
+		"Filters by &eproperties&r instead of exact items: 'is smeltable', 'is food', 'has enchantments', 'is in tag'..."
+		"Perfect for sorting systems: 'send all ores this way'."
+		"Right-click it with an item in your offhand to see the attributes that item has."
+	]
+	quest.4A4EACBB24A2643D.quest_desc: [
+		"Fires a grappling hook that pulls entities toward you, or pulls you toward what you hook."
+		"Fun for boarding and quick travel."
+		"Mind the fall damage."
+	]
+	quest.4A6D1680CCB74A56.quest_desc: [
+		"A launch pad. Jump like a rabbit!"
+		"A Brass version exists."
+		"Sticky Boots let you sneak-jump very high too."
+	]
+	quest.4A70B1E9F4E07AC7.quest_desc: [
+		"A propeller that &epitches&r along one axis to try to face upward."
+		"Useful for VTOL-style lifting rotors. Wrench it to reverse its thrust."
+		"Its tooltip and Ponder show the exact behaviour."
+	]
+	quest.4A780BDE2F4F81AA.quest_desc: [
+		"The track segment that goes on a Track Mount. Small and Large versions exist."
+		"Track Drive Wheels power the track."
+		"Build a long chain of mounts for a full tank tread."
+	]
+	quest.4A81B5219E93C2BF.quest_desc: [
+		"Signals split track into blocks so trains don't crash into each other."
+		"Place them where tracks join or cross, facing the direction trains travel."
+		"Only one train is allowed in a signal block at a time."
+		"&6Tip:&r Steam 'n' Rails (Addons) adds even more train parts."
+	]
+	quest.4AA6318E5A4D992C.quest_desc: [
+		"The base of a rotating radar. Place it, add a Radar Receiver, then Radar Dishes (or Plates)."
+		"More dishes or plates means longer range. Power the bearing with rotation to spin it."
+		"Link it to a network to see what it finds."
+	]
+	quest.4B276CF3BBA687C9.quest_desc: [
+		"Item Vaults join into big multiblocks, up to 3x3 across and up to 3x their width long."
+		"Each vault block holds 20 stacks here, so a big vault holds a lot."
+		"You &ccan't&r open them by hand. Use funnels, chutes, arms or Item Hatches to put items in and take them out."
+		"&6Tip:&r Vaults are the usual 'main storage' for a Create factory or ship."
+	]
+	quest.4B2E4DF81FBE8544.quest_desc: [
+		"Runs a little program: 'turn 90 degrees, wait, turn back, move 5 blocks...'. It starts each time it gets a redstone signal."
+		"Right-click it to edit the steps."
+		"Perfect for doors, drawbridges, elevators and anything that needs to move an exact amount."
+		"&6Tip:&r A Comparator can read how far through its program it is."
+	]
+	quest.4B5FF8BFA9B6B461.quest_desc: [
+		"Milled or crushed wheat. Mix it with water to make Dough."
+		"Dough can be baked into bread, so it's an easy automated food line."
+		"A nice first project for a Millstone."
+	]
+	quest.4BCA4B50C9F81A2A.quest_desc: [
+		"A standard all-terrain wheel. Right-click a Wheel Mount with it to fit it."
+		"Good all-rounder for cars and trucks."
+		"Try other sizes for different vehicles."
+	]
+	quest.4C03537D71871C90.quest_desc: [
+		"Right-click a Simulated Contraption with this to see the forces acting on it: lift, thrust and weight."
+		"Use it when a ship tilts, sinks or won't take off. It shows you where the problem is."
+		"Think of it as an X-ray for your ship's physics."
+	]
+	quest.4C06F62F002076A4.quest_desc: [
+		"A 3x3 grid of buttons. A 2x2 Button Panel and single Button modules exist too."
+		"Bind each button to its own frequency for lights, doors, cannons..."
+		"Copper styles are available. Right-click a module with a style material to restyle it."
+	]
+	quest.4C0DECF3E129B47D.quest_desc: [
+		"Oxidizes supported fuels so Thrusters keep full thrust at any air pressure."
+		"Without it, thrusters weaken as you climb."
+		"Needed for very high-altitude flight."
+	]
+	quest.4CFC80433D9AADFC.quest_desc: [
+		"Standard big cannon propellant. Load it behind the shell."
+		"More charges shoot further, but too many can burst a weak barrel."
+		"Big Cartridges are a compact, refillable alternative."
+	]
+	quest.4D0A0B7987CF74E1.quest_desc: [
+		"Train Casing turns a block of track into a bogie (wheels) when right-clicked on the track at a station."
+		"Build the train body on top of the bogies, then assemble at the station."
+		"Every train needs Train Controls and at least one bogie."
+	]
+	quest.4D0AFF7152651E64.quest_desc: [
+		"Every block has a weight. Some are Light, some Super Heavy, and some are Slippery or Fragile."
+		"Look at a block's tooltip (with Goggles on and/or Shift held, depending on settings) to see its physics properties."
+		"Build hulls from light materials. Put heavy cargo low and in the middle."
+	]
+	quest.4D0AFF7152651E64.title: "Weight and Block Properties"
+	quest.4D3409D80138066F.quest_desc: [
+		"Cuts trees and processes wood. Placed facing up with a belt or depot under it, it saws logs into planks and more."
+		"Facing sideways and moving on a contraption, it fells whole trees. That's the classic automatic tree farm."
+		"&6Tip:&r Saw outputs depend on its filter. Check JEI for stonecutting-style recipes it can do."
+	]
+	quest.4D447A02F2F1FA21.quest_desc: [
+		"Burns solid fuel to heat the machine above it, like a Stirling Engine or a Basin."
+		"Feed it coal, charcoal or other burnables."
+		"It's the simple heat source."
+	]
+	quest.4D52A2DF6EEE8605.quest_desc: [
+		"Cheap autocannon ammo that works well against mobs."
+		"Autocannons fire small rounds rapidly. Feed them from an Autocannon Ammo Container."
+		"Wrench an autocannon breech to add handles for manual control."
+	]
+	quest.4D61F6EFD629F97F.quest_desc: [
+		"A toggle switch module for your panel."
+		"Momentary Switches, Push Buttons, Key Switches, Knobs and Control Levers are other input modules."
+		"Mix them to build a real cockpit."
+	]
+	quest.4D7BEEF6573BF31A.quest_desc: [
+		"Carries FE power &eand&r redstone signal together through connected relays, with no loss."
+		"Handy for running power and signals across a big ship."
+		"One cable instead of two."
+	]
+	quest.4DE3005B8F3DCBB1.quest_desc: [
+		"Create: Connected adds extra copycat shapes: slabs, beams, boards, fences, walls and more."
+		"Apply any full block to copy its look."
+		"See also the Copycats+ chapter."
+	]
+	quest.4DE7DAA389B90033.quest_desc: [
+		"A rail for Gantry Carriages. When the shaft spins, carriages on it slide along."
+		"The move direction depends on the shaft's facing and its spin direction."
+		"A redstone-powered gantry shaft stops moving carriages and passes its rotation to the carriage's output shaft instead."
+	]
+	quest.4E21C24BD6B1DB07.quest_desc: [
+		"Attach it to an inventory. On a redstone signal, it packs items into a package."
+		"Put a package into it and it unpacks the contents back into the inventory."
+		"A sign on it sets the address written on new packages."
+	]
+	quest.4EC578E1311C30DE.quest_desc: [
+		"A powered trolley that rides along ropes. Ride it, or carry a platform underneath."
+		"Great for moving between a ship and the ground."
+		"Uses Aeronautics ropes."
+	]
+	quest.4EC853E75729F2D5.quest_desc: [
+		"A kinetic block that uses rotation (and stress) to push a Simulated Contraption back toward upright."
+		"Look at it with Goggles to see its speed and stabilizing output."
+		"Place it on your ship and power it like any other machine."
+		"&6Tip:&r Bigger, heavier ships need more power to stay level."
+	]
+	quest.4EF913CFC616EEE7.quest_desc: [
+		"Iron Sheets are needed for tons of Create recipes."
+		"Make them by pressing iron ingots with a Mechanical Press (see Pressing)."
+		"Early on, put a Press over a Depot and drop ingots on it by hand."
+	]
+	quest.4F1EC3D36DB61E87.quest_desc: [
+		"Normal sails make &blift&r when moving, like a wing. Symmetric Sails only make &bdrag&r."
+		"Edge-on to the wind they do nothing. Angled, they push back, which makes them perfect for rudders, fins and stabilizers."
+		"They stick to each other without glue, so they're also great for windmills."
+	]
+	quest.4F35E24CE1CF7C32.quest_desc: [
+		"A panel you mount control modules on. Wall and Ceiling versions exist too."
+		"Dashpanels has its own in-game wiki. Hover over its items and hold the key shown in the tooltip."
+		"Use a Panel Link to connect panel controls to your machines."
+	]
+	quest.4F9AEFDBB47C0262.quest_desc: [
+		"Lowers a shaft's output speed based on redstone, in Direct or Incremental mode."
+		"Use it as a throttle for engines and propellers."
+		"Ponder shows both modes."
+	]
+	quest.4FD90A4B8FA3F0A9.quest_desc: [
+		"Air blowing through soul fire or a soul campfire 'haunts' items. It changes them into spooky versions."
+		"For example, it can turn certain blocks and items into their Nether variants. Check JEI for the 'Bulk Haunting' category."
+		"Some addons in this pack add more fan processing types, so check JEI."
+	]
+	quest.4FD90A4B8FA3F0A9.title: "Bulk Haunting (Soul Fire)"
+	quest.4FE9D1F880CE0D59.quest_desc: [
+		"A launcher that fires rope connectors further than you can throw."
+		"Great for grappling another ship."
+		"Check its tooltip in game for ammo and controls."
+	]
+	quest.4FF0C642BCF10476.quest_desc: [
+		"The first cannon metal. Bronze, Steel and Nethersteel come later and are stronger."
+		"Stronger metals handle more powder charges before bursting."
+		"Check JEI for each metal's recipe."
+	]
+	quest.501531B52576B4C1.quest_desc: [
+		"A compact thruster that burns solid fuel items from its back. Redstone only turns it on or off."
+		"Wrench it to open its hatch so it can pull fuel from containers behind it."
+		"It's the simplest thruster to keep fuelled."
+	]
+	quest.506EBB33325F4368.quest_desc: [
+		"Repairs Mending-enchanted items in your off-hand or armour slots, using XP from your bar."
+		"A way to use your levels for repairs on the go."
+		"Check its tooltip for details."
+	]
+	quest.50714CF47FFEC0B5.quest_desc: [
+		"An Item Vault that stands up instead of lying down."
+		"Coloured versions exist in every dye colour."
+		"Fits tall, narrow spaces."
+	]
+	quest.509E140DFA01DB8F.quest_desc: [
+		"If two sources try to spin the same network in &eopposite directions&r, Create breaks a block to resolve it. Usually a cogwheel or shaft pops off."
+		"If they spin the same way at different speeds, the faster one takes over the network."
+		"Make sure all generators feeding one network agree on direction and are geared to the same speed."
+	]
+	quest.509E140DFA01DB8F.title: "Speed Conflicts Break Things"
+	quest.50D1318229336130.quest_desc: [
+		"Rotates a structure to match the in-game time, like an hour hand."
+		"Add a second, &eunglued&r structure in front of the first to make a minute hand."
+		"Right-click to start or stop it. Perfect for clock towers."
+	]
+	quest.50D4FFA2D0EBD8A6.quest_desc: [
+		"A girder that spans a gap between two anchor points, at an angle."
+		"Struts move in 2 axes at once, so they can't bend."
+		"Perfect for bridges, cranes and towers."
+	]
+	quest.5163B22347A15B3A.quest_desc: [
+		"Lets you aim connected cannons by hand at what you look at."
+		"Link them to the paired Network Controller."
+		"Great for manual artillery."
+	]
+	quest.51D8BDFF70A7AD3E.quest_desc: [
+		"A Basin needs somewhere to output: an inventory, belt or depot beside or below its faucet."
+		"Without one, outputs stay inside the basin (useful for multi-step recipes, confusing otherwise)."
+		"Heated recipes need a lit Blaze Burner under the basin."
+	]
+	quest.51D8BDFF70A7AD3E.title: "'The Basin Won't Output'"
+	quest.51F0DFF4AF45A6D4.quest_desc: [
+		"Andesite Casing is a building block for machines, and you use it to encase shafts and belts."
+		"Applied to a shaft, it becomes an Encased Shaft. Applied to a cogwheel, it becomes an Encased Cogwheel."
+		"Many andesite-tier machines are crafted from it."
+	]
+	quest.523E7A06B9DD56C6.quest_desc: [
+		"Pattern Providers made from Create materials, in Andesite and Brass tiers (plus an upgrade)."
+		"Check their tooltips for how they differ from AE2's own Pattern Provider."
+		"Useful when mixing Create automation with AE2 autocrafting."
+	]
+	quest.5272EDAC445E02B7.quest_desc: [
+		"Outputs redstone based on how the ship is tilted. By default the signal comes out of the 'downhill' side."
+		"Each axis works on its own, and you can set the angle that gives full signal or invert it."
+		"Wire it to propellers or burners on each side and the ship levels itself."
+	]
+	quest.52842677E8E91025.quest_desc: [
+		"Signs for railways: stop signs, speed limit signs and more."
+		"Purely decorative."
+		"Use them along your Create tracks."
+	]
+	quest.52B0047ADEB731DF.quest_desc: [
+		"Pressed copper ingot. Needed for fluid parts, backtanks and more."
+		"Same setup as iron: Press over a Depot or Belt."
+		"Copper is common, so make plenty."
+	]
+	quest.52BFBF9FD4135E78.quest_desc: [
+		"Factory Gauges watch stock levels and automatically order ingredients to keep an item stocked."
+		"Place them in a group to build a full 'recipe board' that runs a whole production chain."
+		"Hold right-click on a gauge to set the target amount."
+		"&6Tip:&r This is advanced. Get basic packages working first."
+	]
+	quest.538090808E96BC17.quest_desc: [
+		"Pumps fluids using FE power instead of rotation, at an adjustable speed."
+		"Useful where shafts are awkward to route."
+		"Needs an FE power source."
+	]
+	quest.53A6B68D74F6C273.quest_desc: [
+		"Grabs the structure in front of it and rotates it while powered."
+		"When it stops, it places the structure back as blocks at the nearest straight angle."
+		"Its settings let it never turn back into blocks, or only near its starting angle."
+		"&6Tip:&r 4 SU per RPM here. Big rotating builds need a strong network."
+	]
+	quest.53EA8A97B6FFC912.quest_desc: [
+		"Small cogwheels mesh with other cogwheels next to them on the same axis plane."
+		"Use them to move rotation sideways or to feed machines that take input from the side."
+		"Meshing cogs reverse direction, so if a machine runs backwards, add or remove one cog."
+	]
+	quest.53F26214F747D4A7.quest_desc: [
+		"A handheld drill for fast mining."
+		"The Flamethrower, Copper Magnet and Grapplin Whisk are other gadgets in this addon."
+		"Check JEI for each recipe."
+	]
+	quest.54011395A50BFA30.quest_desc: [
+		"A tool for picking up blocks. Check its tooltip for how it works."
+		"Handy when rearranging builds."
+		"One of several utility tools in this addon."
+	]
+	quest.543BEA1509496A46.quest_desc: [
+		"Create 6's Factory Gauges can be linked into panels. This addon adds gauges that do logic and maths with those links."
+		"Read the Packages \\& Stock Keeping chapter first."
+		"Each gauge has a Ponder scene showing a working example."
+	]
+	quest.543BEA1509496A46.title: "What Are Extra Gauges?"
+	quest.544885FBA9D8398D.quest_desc: [
+		"Pipes carry fluids, but they need a Mechanical Pump to move anything."
+		"Pipes auto-connect to tanks, basins and other fluid blocks next to them."
+		"&6Tip:&r Wrench a pipe to toggle its connection on a side, or to add a see-through window."
+	]
+	quest.5508D185E92DFE69.quest_desc: [
+		"Super Glue tells Create which blocks belong together."
+		"Click two corners to glue a whole box-shaped area at once. Blocks inside it move together."
+		"Glue is invisible once placed. Hold Super Glue to see glued areas, and left-click an area to remove it."
+		"&6Tip:&r Forgetting glue is the #1 reason contraptions leave blocks behind."
+	]
+	quest.568055FE8B009CC2.quest_desc: [
+		"Loads big cannons like a Mechanical Piston, using Piston Extension Poles."
+		"Give it a Ram Head (normal loading) or a Worm Head (unjamming)."
+		"Loader, munitions and cannon must be lined up, and the cannon disassembled to reload."
+	]
+	quest.56F2BE35AE1AB53D.quest_desc: [
+		"A Water Wheel spins when water flows past it. Free, endless power with no fuel."
+		"In this pack it gives 8 RPM with 32 SU per RPM, so 256 SU of capacity."
+		"The water must actually flow (a current), not sit still. Put several wheels on one shaft to add their capacity together."
+		"&6Tip:&r Right-click a wheel with wood planks to change its look."
+	]
+	quest.56F3E280E6093734.quest_desc: [
+		"A vault-style storage block that looks like a shipping container."
+		"Basic and vertical versions exist, in many colours."
+		"Perfect cargo for ships and trains."
+	]
+	quest.56F4222A4BB3FF4F.quest_desc: [
+		"A small wheel for small vehicles and trailers."
+		"Right-click a Wheel Mount to fit it."
+		"Small wheels handle bumps worse than big ones."
+	]
+	quest.572ADB75B3EB1410.quest_desc: [
+		"A foot pedal: press and lift on separate frequencies."
+		"Use it for rudder or brakes."
+		"Mount it on a console."
+	]
+	quest.57315AA7FEF8541C.quest_desc: [
+		"Modular Diesel Engines stack together. More engines in the stack means more power."
+		"The Huge Diesel Engine is the biggest option."
+		"Great for big factories and ships."
+	]
+	quest.574172D514A2BCF9.quest_desc: [
+		"Like the Portable Storage Interface, but for FE. It moves energy to and from moving contraptions."
+		"Redstone controls when it connects."
+		"Charge your contraption's batteries as it passes."
+	]
+	quest.57CDF095FD9AC107.quest_desc: [
+		"Right-click an Item Drain with it to make a Grindstone Drain, then put another Mechanical Grindstone on top."
+		"It pulverizes items, for example turning Experience Nuggets into Liquid Experience."
+		"It can also sand items."
+	]
+	quest.582DE25B746FC1EF.quest_desc: [
+		"Engineer's Goggles show hidden numbers when you look at kinetic blocks: speed, stress capacity and stress impact."
+		"They also reveal tank and storage contents, and boiler status on steam engines."
+		"Wear them in your helmet slot. You can't debug a Create machine without them."
+		"&6Tip:&r If a machine 'does nothing', put the Goggles on and look at it. It usually tells you why."
+	]
+	quest.585E0076B1DD95B8.quest_desc: [
+		"A simpler shipping container style."
+		"Comes in colours and a vertical form."
+		"Stack them at your docks."
+	]
+	quest.58FBB8C3CB05957D.quest_desc: [
+		"Passes numbers between gauges, and can memorize them."
+		"Combine it with the Comparator and Expression gauges for calculations."
+		"Great for 'make more when below X' logic."
+	]
+	quest.591BC8DBCEBFC468.quest_desc: [
+		"A classic semaphore arm. Put it on a pole near a Train Signal and it shows the signal's state."
+		"It's purely visual, but it makes stations look great."
+		"Stack two for a two-light signal look."
+	]
+	quest.5957F55267E9E825.quest_desc: [
+		"Placed next to a Chain Conveyor, a Frogport sends and catches packages."
+		"Give it an address. It grabs packages for that address and passes others along the chain."
+		"It can also drop packages straight into an inventory or packager below it."
+	]
+	quest.596CF59CBB1933BD.quest_desc: [
+		"Protects against gas clouds when worn."
+		"It doesn't block lingering potions or dragon's breath."
+		"Useful around chemical shells."
+	]
+	quest.5A4AF0604E2D7CEA.quest_desc: [
+		"Works like a Create Fluid Tank, but holds twice as much per block."
+		"Great for fuel tanks on ships, where space and weight matter."
+		"A horizontal Platinum Fluid Vessel version exists too."
+	]
+	quest.5A71B9DEFDBDFFF7.quest_desc: [
+		"Set an exact output speed with the panel on its side. It drives a Large Cogwheel placed on top of it."
+		"Use it whenever a machine needs a precise RPM, or to slow a fast network down for cheap machines."
+		"It's a brass-tier block, so you'll need Brass first."
+		"&6Tip:&r Remember the output still costs stress at the speed you set."
+	]
+	quest.5B1432E183E7A791.quest_desc: [
+		"The Hot Air Burner fills the balloon above it with hot air when it gets a redstone signal."
+		"The panel on it sets its maximum output. A weaker redstone signal scales that down, so a Throttle Lever gives smooth altitude control."
+		"Lift is limited by the balloon's size, and several burners can share one balloon."
+		"&6Tip:&r Hot air fills balloons from the top down. Be patient on first launch."
+	]
+	quest.5BD99A9821EE5C0F.quest_desc: [
+		"Turns thruster exhaust into a smelter. Items on Depots in the blast get smelted."
+		"Smoking and Haunting versions exist too, with four tiers each (faster, wider)."
+		"A fun alternative to fan processing."
+	]
+	quest.5C3B227A5C83B293.quest_desc: [
+		"Lattice trusses in many metals."
+		"Great for cranes, towers and bridges."
+		"Strut versions span gaps at angles."
+	]
+	quest.5CB1CFA65E66EEC2.quest_desc: [
+		"Turns on auto-targeting and sets how targets are chosen. Put it in the Network Controller."
+		"The Detection Filter hides mob types, and the Identification Filter protects players and ships you name."
+		"Always set up the Identification Filter so you don't shoot friends!"
+	]
+	quest.5CEA9F9A98070C0A.quest_desc: [
+		"Thin layers that copy any block, from 1/8 of a block upward."
+		"Half layers, vertical layers and stacked layers too."
+		"Ideal for fine detail."
+	]
+	quest.5D7CD4B6FACFC203.quest_desc: [
+		"The powered wheel that drives a track."
+		"Small and Large versions match the track sizes."
+		"Give it rotation to make the vehicle move."
+	]
+	quest.5D906D29A4C776CE.quest_desc: [
+		"Apply it to a Fluid Tank at least 3 blocks tall to make a Distillation Tower."
+		"Pump the input in at the bottom and give it heat. It splits crude oil into fuels."
+		"Distillation Towers can have windows."
+	]
+	quest.5DFB58324CFACE64.quest_desc: [
+		"Placed two blocks above a Basin, it mixes the contents. It's used for alloys, doughs, concrete and many more."
+		"It also does any 'shapeless' crafting recipe automatically."
+		"Here it costs 4 SU per RPM. Faster spin means faster mixing."
+		"&6Tip:&r Put a Blaze Burner under the Basin for heated recipes like Brass."
+	]
+	quest.5E09034F7709AD64.quest_desc: [
+		"Used to call a train to where you are."
+		"Check its tooltip in game for how to bind it to a train."
+		"Handy for summoning a train to a remote stop."
+	]
+	quest.5E1161527214D987.quest_desc: [
+		"Planks used for this mod's furniture."
+		"Check JEI to see what they make."
+		"Furnish everything."
+	]
+	quest.5E6B6F714BE38672.quest_desc: [
+		"Links fluid transport between two ships, or a ship and the ground. Right-click two connectors to link them."
+		"Pipes on each side then work as if they were connected."
+		"Use it to refuel a ship at a dock."
+	]
+	quest.5EE6867E94A2584A.quest_desc: [
+		"Wireless redstone. A transmitter sends a signal to every receiver with the same two-item 'frequency', up to 256 blocks away."
+		"Sneak + right-click (or wrench) to switch between sending and receiving."
+		"Set the frequency by putting items in its two slots, e.g. 'stone + wheat'."
+		"&6Tip:&r This is how almost every airship and remote control in this pack talks to its machines."
+	]
+	quest.5F06A34F1880C9F8.quest_desc: [
+		"On a moving contraption, it breaks every block it touches. This is the heart of tunnel borers and quarries."
+		"Glue a chest or vault to the contraption so drops are collected."
+		"Watch out: it'll break &eanything&r in its path."
+	]
+	quest.5F3A15F8EC8BA873.quest_desc: [
+		"A highly customizable decoration light, available in many metals."
+		"Great for vehicles and machinery."
+		"Check its options by placing and interacting."
+	]
+	quest.5F64E8A3442D2D35.quest_desc: [
+		"1. Build a small wooden deck. Put a Hot Air Burner on it, with a closed box of Envelope blocks above it (the balloon)."
+		"2. Add a Propeller Bearing with a propeller on the back, powered by a Portable Engine or a shaft."
+		"3. Glue the whole thing (Super Glue or Honey Glue), place a Physics Assembler and pull its lever."
+		"4. Power the burner with redstone (a lever) and watch it rise. Less redstone means it sinks."
+	]
+	quest.5F64E8A3442D2D35.title: "Your First Flight, Step by Step"
+	quest.5F6DD41E80C93EC3.quest_desc: [
+		"A compact analog lever. Right-click and drag to set its strength from 0 to 15."
+		"Perfect for burner output (altitude) or engine speed. Wrench it to invert the signal."
+		"Every helm should have one or two."
+	]
+	quest.5F870C9918073FDF.quest_desc: [
+		"This book is a reference, not a quest line. Nothing is locked: open any chapter, in any order."
+		"Item quests tick themselves off when the item is in your inventory. Info quests have a checkmark you can click once you've read them."
+		"There are no rewards. The point is to learn, not to farm loot."
+		"&6Tip:&r Each chapter reads top to bottom, simple to advanced. The first icon in a chapter is its overview."
+	]
+	quest.5F870C9918073FDF.title: "Welcome to the Field Guide"
+	quest.5FA4E72A21FA6860.quest_desc: [
+		"Bearings and pistons can be set to 'never turn back into blocks'. Check the mover's settings."
+		"Use a Gearshift to reverse, and a Clutch to stop exactly where you want."
+		"A Sequenced Gearshift is best for moves that need to repeat exactly."
+	]
+	quest.5FA4E72A21FA6860.title: "It Moved, But Now It Won't Stop/Return"
+	quest.5FC2DC445C65615B.quest_desc: [
+		"Adds Create processing recipes (mixing, washing, compacting, crushing, haunting and more) for vanilla stones like Diorite, Tuff, Deepslate, Netherrack, End Stone and Soul Sand."
+		"Infinite renewable building stone with a Create factory."
+		"Search JEI for a stone and look for Create recipe types."
+	]
+	quest.5FC2DC445C65615B.title: "Create: Stones"
+	quest.5FE92967D9BB894F.quest_desc: [
+		"A compact, fuel-free reaction-control thruster with four nozzles you can control separately."
+		"Use it for precise turning and docking."
+		"No fuel lines needed."
+	]
+	quest.60AB2B1003CF66BF.quest_desc: [
+		"Rose Quartz is crafted from one Nether Quartz and eight Redstone Dust."
+		"Polish it with Sand Paper to get Polished Rose Quartz."
+		"Its main use is Electron Tubes, Create's 'electronics'."
+	]
+	quest.60B61821D292670F.quest_desc: [
+		"Shows contacts found by connected radars. You can click contacts to select targets."
+		"Connect it to a Network Controller with a Data Link."
+		"Build several into a big screen."
+	]
+	quest.60C7CF32D9F4EE33.quest_desc: [
+		"Is the mover actually spinning? Check it with Goggles. No rotation, no movement."
+		"Is the network overstressed? Then everything on it stops."
+		"Is there a block directly in front of the bearing or piston head? It needs something to grab."
+	]
+	quest.60C7CF32D9F4EE33.title: "Nothing Happens at All"
+	quest.610584EB15FA93CF.quest_desc: [
+		"Give your ship a name! Right-click to edit the text and use dye to change its colour."
+		"Honeycomb locks the name so nobody changes it."
+		"Every nameplate on the same ship shares and sets the ship's name."
+	]
+	quest.6120640CA7ABD680.quest_desc: [
+		"Unpowered, it passes no rotation. Power the 'straight' side to pass rotation, or the 'reverse' side to reverse it."
+		"Both sides powered means stopped."
+		"Ideal for forward/reverse/stop throttle controls on engines."
+	]
+	quest.612E4688536F872D.quest_desc: [
+		"Throws items (or players!) to a target spot, up to 32 blocks away here."
+		"While holding it, right-click the target block before placing the ejector."
+		"It can send items across gaps without belts, and it makes great launch pads."
+		"&6Tip:&r It needs rotation to wind up between throws."
+	]
+	quest.61559F2747F5CF82.quest_desc: [
+		"Right-click two shafts with a Mechanical Belt to connect them. Sneak + right-click cancels a wrong selection."
+		"Belts can run flat, diagonal, or straight up and down. Here they can be 2 to 20 blocks long."
+		"Every shaft on the belt turns at the same speed and direction, so belts carry power as well as items."
+		"&6Tip:&r Right-click a belt with Andesite or Brass Casing to encase it, or with dye to colour it."
+	]
+	quest.61C0E883DEEB7656.quest_desc: [
+		"Connects FE blocks with wires. Use a Pull connector on producers and a Push connector on consumers."
+		"Wrench it to cycle Pull / Push / None mode."
+		"Right-click two connectors with a Copper Spool to run a wire between them."
+	]
+	quest.621C3B87883EDD6E.quest_desc: [
+		"A plane-style yoke for your cockpit."
+		"Mount it on a console and bind it like any other module."
+		"Some modules have a small socket of their own for stacking a small module on top."
+	]
+	quest.62799311D8682B41.quest_desc: [
+		"Warning decals: fire, radioactive, no entry, arrows and more."
+		"Stick them on walls and machines."
+		"Mark dangerous machinery clearly."
+	]
+	quest.62B1DC1460ED3255.quest_desc: [
+		"Magnet versions connect automatically to another connector in front of them, with no clicking."
+		"A redstone signal disables the connection."
+		"There are magnet versions for fluids, items, energy and chains."
+	]
+	quest.63194B285AFA6009.quest_desc: [
+		"A connected item multiblock that stores more than a standard Item Vault. Its tablet display shows the shared inventory."
+		"Smart Tank (fluids) and Smart Battery (FE) versions exist too."
+		"Ideal cargo holds."
+	]
+	quest.631E299CFB9AFFCB.quest_desc: [
+		"Two Crushing Wheels side by side, spinning &einto each other&r, crush anything dropped between them."
+		"Crushing is faster than milling and often gives extra by-products. Raw ore becomes Crushed Ore plus bonus experience nuggets."
+		"They're heavy: 8 SU per RPM each."
+		"&6Tip:&r If items just sit on top, the wheels are spinning the wrong way. Reverse one input."
+	]
+	quest.6398869CE18D8577.quest_desc: [
+		"Turns any signal at its back into one fixed strength. Hold right-click on its top to pick 0 to 15."
+		"Nothing powering its back means no output."
+		"Handy for feeding exact signals to burners and thrusters."
+	]
+	quest.63B6A66D90907CDC.quest_desc: [
+		"Create is roughly split into tiers. The first is the &eAndesite Age&r: everything made from Andesite Alloy and Andesite Casing."
+		"The goal is to automate basics (sheets, alloy, ore processing) so you can reach Brass, the next tier."
+		"Don't over-plan. Build small machines and improve them later."
+	]
+	quest.63B6A66D90907CDC.title: "The Andesite Age"
+	quest.643A29CBFF301977.quest_desc: [
+		"Aims a cannon mount up and down automatically."
+		"Pair it with Auto Yaw for a fully automatic turret."
+		"The Fire Controller gives a signal when the cannon is lined up."
+	]
+	quest.64926F3CF853F4DD.quest_desc: [
+		"The cable of the radar system. It connects radars, monitors, cannon mounts and warning receivers to the network."
+		"Select the Network Controller, then the Cannon Mount, then Auto Pitch to link a weapon."
+		"See the Ponder scenes for exact click order."
+	]
+	quest.64D95D579F47C6FF.quest_desc: [
+		"A Redstone Link receiver that measures &edistance&r. Full signal inside the minimum range, nothing beyond the maximum, and a gradient between."
+		"Set both ranges in its screen."
+		"Use it to slow a ship as it nears a beacon."
+	]
+	quest.650F7B16A806BC11.quest_desc: [
+		"Like the Mechanical Piston, but it also &epulls&r its attached blocks back when retracting."
+		"Use it for doors, sliding floors and moving platforms."
+		"Glue the structure to the piston head so everything comes along."
+	]
+	quest.6529A2A62C7CDC27.quest_desc: [
+		"A minecart with a crafting table on it. Craft on the move!"
+		"Steam 'n' Rails also adds a jukebox minecart."
+		"Just for fun."
+	]
+	quest.65BA79FE7772B80E.quest_desc: [
+		"A High Explosive shell. It needs a fuze to go off."
+		"AP shells pierce blocks first. Shrapnel, smoke and fluid shells do other things."
+		"Fuzes go on the front of the shell."
+	]
+	quest.65FE6AAB3FDA910F.quest_desc: [
+		"The symmetric (drag-only) version of the copycat wing."
+		"Use it for fins, rudders and stabilizers that match your build."
+		"Comes in wider 8m and 12m versions too."
+	]
+	quest.6610E2B9FB737F14.quest_desc: [
+		"Girders in brass, andesite, iron, copper and copycat versions."
+		"They work like Create's Metal Girder."
+		"Mix metals for variety."
+	]
+	quest.6624310C9086FE7F.quest_desc: [
+		"Pressed brass ingot. Needed for many brass-tier machines."
+		"You'll need Brass first. See the Brass chapter."
+		"Same setup as the other sheets."
+	]
+	quest.6627F0F35641EE17.quest_desc: [
+		"Uses access cards for redstone locks. The first card you use becomes the reference card."
+		"The Card Inscriber makes unique cards that other players can't copy."
+		"A Magnifying Glass with a card in your other hand shows its script."
+	]
+	quest.6631B8132B25A0F2.quest_desc: [
+		"Controls separate assemblies from its cyan top head and orange bottom head."
+		"Made for ailerons and control surfaces."
+		"Check its Ponder for setup."
+	]
+	quest.66B24E7DFA6A7A4E.quest_desc: [
+		"A compact, non-rotating radar for ships. It scans a 45-degree cone up to 256 blocks."
+		"Its range can't be extended, and tilting the ship doesn't change its view."
+		"Perfect nose radar for an airship."
+	]
+	quest.6743477E366B2ED4.quest_desc: [
+		"A vector thruster that burns liquid fuel instead of energy."
+		"It aims (yaw/pitch) while powered by redstone."
+		"A good choice when your ship already carries fuel tanks."
+	]
+	quest.679EDCC043394AB6.quest_desc: [
+		"Turns a Create Big Cannons mount left and right automatically toward targets."
+		"Use it with Auto Pitch for full automatic aiming."
+		"Requires Create Big Cannons, which is in this pack."
+	]
+	quest.67A5363350E82B8E.quest_desc: [
+		"Sand Paper polishes items. Hold it and right-click, or give it to a Deployer."
+		"Its main job is turning Rose Quartz into Polished Rose Quartz for Electron Tubes."
+		"It wears out with use, so make spares."
+	]
+	quest.67BED6897FB01C4C.quest_desc: [
+		"Unpowered, it acts like an Encased Cogwheel. An analog redstone signal changes the gear ratio between shaft and cog."
+		"At full signal the two disconnect and spin freely."
+		"Use it for smooth, redstone-controlled engine speed."
+	]
+	quest.680626DDE8A93F90.quest_desc: [
+		"Placed on track, it detects passing trains and can couple or decouple carriages with redstone."
+		"Use it to split a long train into parts at a station."
+		"Check its screen for detection options."
+	]
+	quest.682478F6D1CA1F88.quest_desc: [
+		"A gyroscopic mechanism locked inside a brass casing. It is designed to resist the rotation of the structure it's on."
+		"Useful on moving or spinning builds that need a part to stay steady."
+		"Test it on a small build first."
+	]
+	quest.68549A2DCADCDF04.quest_desc: [
+		"Symptoms: every machine on a network stops at once, and Goggles show the network as overstressed."
+		"Cause: the machines need more stress (SU) than the generators provide."
+		"Remember: stress use = base cost x RPM. Speeding things up raises the cost of &eevery&r machine on that network."
+	]
+	quest.68549A2DCADCDF04.title: "Spotting an Overstressed Network"
+	quest.686E3C45D06D804E.quest_desc: [
+		"This addon adds Bulk Coloring (with liquid dye), Bulk Freezing, Bulk Sanding, Bulk Ending and Bulk Enchanting."
+		"Each one is a fan blowing through a different catalyst. Check the Ponder scenes and JEI."
+		"Fans on Aeronautics ships can process items too!"
+	]
+	quest.686E3C45D06D804E.title: "New Fan Processing Types"
+	quest.68BD629F815C45E6.quest_desc: [
+		"A head that also lets the end swing around a pin axis. The rod still only controls distance."
+		"Brass and Andesite versions exist."
+		"Use it for folding legs and swinging arms."
+	]
+	quest.690708E52228003C.quest_desc: [
+		"Mounts a wheel on a Simulated Contraption so it can drive on the ground."
+		"Redstone from the top brakes the wheel. Redstone from a side steers toward that side."
+		"Spin the wheel with rotation to drive."
+	]
+	quest.69269B00E90AD15E.quest_desc: [
+		"Pushes whatever physics structure it's built into."
+		"Fuel is &ebuilt on&r, not put in: stack Blocks of Coal on its intake (up to 3 wide and 4 high). A redstone signal lights it, and it lights any booster touching it."
+		"The fuel burns away from the top. Exhaust turns nearby ground into magma, but bars and grates let it pass."
+	]
+	quest.697379DFB94063E9.quest_desc: [
+		"Heats a Basin with flammable liquid instead of solid fuel."
+		"A valve on it controls how fast it burns."
+		"A Blaze Burner alternative with no blaze needed."
+	]
+	quest.69D2F66934588FD9.quest_desc: [
+		"The driving wheel of a carriage. It's steered by Left and Right signals."
+		"Power it through a Transmission to make the locomotive move."
+		"Its Ponder shows how to set the front of the locomotive and bind its frequencies."
+	]
+	quest.69F4E06D0AF583A7.quest_desc: [
+		"Its output slowly changes over time to match its input, with a delay you set (up to an hour)."
+		"It smooths sudden changes, so a ship ramps power instead of jerking."
+		"Great between a sensor and a burner."
+	]
+	quest.6A2F7012C1F2D423.quest_desc: [
+		"The guide rail for a Linear Bearing. Lay it out where the bearing should travel."
+		"The bearing slides along connected casings."
+		"Plan the full path before you build."
+	]
+	quest.6B41FAE59326D9D9.quest_desc: [
+		"Charges items with FE. It's also dangerous to stand near!"
+		"Use it to recharge electric tools and gadgets."
+		"Ponder shows both uses."
+	]
+	quest.6BB868FA5D099A0E.quest_desc: [
+		"A table that mounts on walls."
+		"Great for ship cabins and stations."
+		"Combine it with chairs for a cosy cockpit."
+	]
+	quest.6BBDEDC95720C143.quest_desc: [
+		"A large all-terrain wheel."
+		"Right-click a Wheel Mount to fit it."
+		"Bigger wheels roll over rough ground more easily."
+	]
+	quest.6CD5C600CF8CCC4A.quest_desc: [
+		"The pilot's version of Engineer's Goggles. They show stress, speed, tank contents and other block info on your HUD."
+		"Wear them while building ships to see what every component is doing."
+		"Propeller thrust and airflow show up when you look at a propeller."
+	]
+	quest.6D3977E4058005B7.quest_desc: [
+		"Decorative containers in many colours, including solid versions."
+		"Stack them for port and dock builds."
+		"They pair well with Vibrant Vaults' shipping containers."
+	]
+	quest.6DF7F96A980BB540.quest_desc: [
+		"Covered in detail in the Brass chapter. It's the most flexible item mover."
+		"Pairs perfectly with Depots: arm in, process on the depot, arm out."
+		"A redstone signal stops it after its current move, so a short 'off' pulse triggers exactly one move."
+	]
+	quest.6E039E9CC04CC255.quest_desc: [
+		"Rotates by steps. A stronger signal means more steps. Right-click to set the step angle."
+		"A signal on one side turns one way, the other side turns the other way, and both sides powered means hold."
+		"Good for precise, repeatable positioning."
+	]
+	quest.6E3A2F1039F92016.quest_desc: [
+		"Hover over almost any Create item (in your inventory or in JEI) and hold &eW&r to open Ponder."
+		"Ponder plays a small 3D animation showing exactly how the block works. Most addons in this pack have Ponder scenes too."
+		"If this book and Ponder ever disagree, trust Ponder. It's written by the mod authors."
+		"&6Tip:&r Inside Ponder you can click the tags at the bottom to jump to related blocks."
+	]
+	quest.6E3A2F1039F92016.title: "Ponder: Create's Built-in Tutorials"
+	quest.6F097773F6E1B8C2.quest_desc: [
+		"Disassemble your ship with any Physics Assembler to turn it back into normal blocks. It won't drift away or get pushed around."
+		"Re-assemble when you want to fly again."
+		"A Schematic of the disassembled ship lets you rebuild it anywhere with a Schematicannon."
+	]
+	quest.6F097773F6E1B8C2.title: "Parking and Storing a Ship"
+	quest.6F2FFC700D0AA67D.quest_desc: [
+		"A normal Thruster's output packed into a smaller body."
+		"Use it where space is tight."
+		"Same fuel rules as the full-size thruster."
+	]
+	quest.6F5F413481144D0F.quest_desc: [
+		"Platinum is this addon's metal, needed for advanced parts."
+		"Mine Platinum Ore and smelt it, or crush the ore first for more output."
+		"Press it into Platinum Sheets with a Mechanical Press."
+	]
+	quest.6F790DA656530CA6.quest_desc: [
+		"Pressed iron ingot. Used everywhere."
+		"A press over a belt makes sheets non-stop as ingots ride past."
+		"Set up a small sheet line early and you'll never run out."
+	]
+	quest.70915A23AB796B25.quest_desc: [
+		"The easiest fix. Halving the speed halves what every machine costs."
+		"Use a smaller cog ratio, or a Rotation Speed Controller to set an exact speed."
+		"Most machines work fine slowly. They just take longer."
+	]
+	quest.70915A23AB796B25.title: "Fix 1: Lower the Speed"
+	quest.70A5B7F5BC3CE822.quest_desc: [
+		"The core of a drill rig. It attaches to the block in front and spins it at 0.25x the input speed, in the opposite direction."
+		"Add a storage container and Rock Cutting Wheels and it becomes a drill. Drops go straight into its storage."
+		"When storage is full it stops. You can pull items straight out of the bearing."
+	]
+	quest.70C20CF8DB90F67C.quest_desc: [
+		"Put in a navigation item and it outputs redstone pointing toward the destination. The signal is weaker when you're not facing it."
+		"Different navigation items give different targets (check its Ponder)."
+		"Wire it to your steering and the ship can find its own way."
+	]
+	quest.718491CB781C5144.quest_desc: [
+		"Steam Engines are the big generator of Create. They are built from a boiler, made of Fluid Tanks, that is heated and filled with water."
+		"Place the engine on the side of the tank, right-click it with a Shaft, and give the boiler heat, water and enough tank space."
+		"The minimum boiler is 4 Fluid Tanks. Blaze Burners under the tanks raise the power level, and each level lets one more engine run at full strength."
+		"&6Tip:&r Goggles on the boiler tell you exactly what's missing: heat, water or size."
+	]
+	quest.71B02B7DC43EF0B7.quest_desc: [
+		"Doubles a thruster's thrust, but it uses more fuel."
+		"Higher tiers go up to x4, x8 and x16, using much more fuel."
+		"Upgrade only the thrusters that need it."
+	]
+	quest.71CC6047EAD91A0F.quest_desc: [
+		"Passes rotation straight through, until it gets a redstone signal. Then it disconnects."
+		"Use it as an on/off switch for part of a network."
+		"&6Tip:&r Disconnected parts don't use any stress, so a clutch can save capacity for machines you only need sometimes."
+	]
+	quest.723F35E8A0CDB74E.quest_desc: [
+		"Brackets in more metals, to decorate shafts and pipes."
+		"Apply them to shafts and pipes like Create's brackets."
+		"Pure decoration."
+	]
+	quest.7249E2E0D1EFDED8.quest_desc: [
+		"Adds extra train bogie styles, including large bogies."
+		"Look for them wherever you pick bogie styles for a train."
+		"Purely visual: your trains, your way."
+	]
+	quest.7249E2E0D1EFDED8.title: "Create: Blocks \\& Bogies"
+	quest.7299D2255435EEF8.quest_desc: [
+		"Coupler-style decorations for the ends of carriages. Headstocks and buffers come in many styles."
+		"Wrench or right-click with dye or planks to change them (see tooltips)."
+		"Make your trains look the part."
+	]
+	quest.72A1A987424BD985.quest_desc: [
+		"Aim and look through a camera, or show its feed on an ACC Display."
+		"Great for landing on big ships where you can't see the ground."
+		"Mount one under your hull."
+	]
+	quest.72BD1CD1C71A3815.quest_desc: [
+		"A &ePackager&r wraps items from an inventory into a Package. A sign on the packager sets the package's &eaddress&r."
+		"Packages travel by belt, chute, chain conveyor or Frogport, and are routed by address."
+		"&eStock Links&r connect storage to a network, and a &eStock Ticker&r lets you browse and order items from it."
+		"&6Tip:&r Start small: one vault, one packager, one stock link, one ticker."
+	]
+	quest.72BD1CD1C71A3815.title: "How Package Logistics Work"
+	quest.72EFEAF98B446A3D.quest_desc: [
+		"An Armor Piercing Discarding Sabot autocannon round. It's very good at penetrating armour."
+		"A fin-stabilized APDSFS version exists, plus heavy-autocannon versions."
+		"Use it against armoured targets."
+	]
+	quest.73A4755B1C456859.quest_desc: [
+		"Stores liquid fuel on a train."
+		"The Portable Fuel Interface refuels trains at a station without stopping to do it by hand."
+		"Useful if fuel is enabled on the server."
+	]
+	quest.73FDB04AE6F90F22.quest_desc: [
+		"The Wrench is your most-used Create tool."
+		"Right-click a Create block to rotate it. Sneak + right-click to pick it up instantly, without a pickaxe."
+		"Many blocks also have extra settings that change when you wrench them, like funnels flipping direction."
+		"&6Tip:&r Keep it in your hotbar at all times. Most fixes start with 'wrench it'."
+	]
+	quest.741F31FC96164703.quest_desc: [
+		"Fill it with any fluid using a Spout and spray it. Water, lava, potions... try things!"
+		"The Chemical Sprayer with Lighter sets fuel on fire. The Chemical Turret is a block version that can be automated."
+		"Don't spray your friends. Or do."
+	]
+	quest.74403E15C0D15DAD.quest_desc: [
+		"A filter that matches packages by their address."
+		"Use it in funnels, tunnels and chutes to route packages."
+		"One filter can send all 'Factory' packages one way and all 'Warehouse' packages another."
+	]
+	quest.74737ADF87690BE6.quest_desc: [
+		"Pressed gold ingot. Used in some brass-tier parts and in addon recipes."
+		"Same setup as the other sheets."
+		"Check JEI with &eU&r to see what needs it before making a big batch."
+	]
+	quest.74844C10B17AB640.quest_desc: [
+		"Put it on a heated Basin to melt metals for casting."
+		"It needs heat, so a Blaze Burner goes underneath."
+		"Pour the molten metal into a cannon cast. A Comparator on the cast reads how full it is (15 means finished)."
+	]
+	quest.74F3DCAC7E37AC75.quest_desc: [
+		"A console with sockets for Control Modules. Right-click a socket with a module to mount it, and wrench to remove it (it keeps its settings)."
+		"Right-click with an empty hand to take control. Keyboard and mouse then move the mounted controls. Press Esc to let go."
+		"Each direction of a control sends on its own Redstone Link frequency, with strength matching how far it's moved."
+		"&6Tip:&r Touching consoles form a 'deck' that one player controls together."
+	]
+	quest.74F67F50EEECD77B.quest_desc: [
+		"When powered, it produces immense stress, which deliberately overstresses and halts its network."
+		"A big emergency stop button."
+		"Put a clutch between it and anything you don't want stopped."
+	]
+	quest.75257D7A138F704E.quest_desc: [
+		"Accepts kinetic power into your AE2 setup, with a configurable Stress Multiplier."
+		"See its tooltip and screen for the conversion."
+		"Power your ME network from Create."
+	]
+	quest.752BDE1C5661E4AC.quest_desc: [
+		"&bSpeed&r (RPM) is how fast a network spins. Faster networks make machines work faster."
+		"&bStress&r (SU) is how much load a network can carry. Generators add capacity; machines use some up."
+		"A machine's stress use = its base cost x the RPM it runs at. Here a Mechanical Press costs 8 SU per RPM, so at 16 RPM it uses 128 SU."
+		"&6Tip:&r Think of capacity as a budget. Every machine you add spends some of it."
+	]
+	quest.752BDE1C5661E4AC.title: "Speed (RPM) and Stress (SU)"
+	quest.757E91464493813D.quest_desc: [
+		"Placed beside a track, a Station is where trains are built and where they stop."
+		"Right-click it to enter Assembly Mode. Build your train with Train Casing on bogies, then assemble."
+		"Give each station a name so schedules can use it."
+	]
+	quest.7590E342BD63017A.quest_desc: [
+		"Weight isn't balanced around the centre. Move heavy parts, or add lift on the low side."
+		"Off-centre thrust spins the ship. Mirror your propellers, or use a Vector Core on Propulsion thrusters."
+		"Gimbal Sensors and gyroscopes can auto-level it."
+	]
+	quest.7590E342BD63017A.title: "'My Airship Tips Over or Spins'"
+	quest.7596513814E9D8F1.quest_desc: [
+		"Breaks the block in front of it while spinning."
+		"Point one at a cobblestone generator and you have infinite cobble. On a contraption, it becomes a tunnel borer or quarry."
+		"Drills cost 4 SU per RPM here, so they're cheap to run."
+	]
+	quest.75D4693C1CD852EA.quest_desc: [
+		"Places the same order every time it gets a redstone pulse."
+		"Great for 'refill this chest' or 'send fuel to the airship dock' buttons."
+		"Link it to a Stock Link before placing it, then set the order in its screen."
+	]
+	quest.7617F2BCAAD1807E.quest_desc: [
+		"Tunes track and wheel suspension across connected mounts."
+		"Stiffer suspension for heavy vehicles, softer for a smooth ride."
+		"Use it on a mount and adjust."
+	]
+	quest.7655F7DED553E180.quest_desc: [
+		"Makes a thruster push from the structure's &ecentre of mass&r, so its thrust never twists the ship."
+		"Use it when a thruster can't be placed in the middle of your ship."
+		"It turns 'my ship spins in circles' into 'my ship goes straight'."
+	]
+	quest.76BF293949412742.quest_desc: [
+		"Framed and Tiled Glass in every dye colour, plus horizontal and vertical frames."
+		"Panes included."
+		"Colour-code your factory floors."
+	]
+	quest.770EE9E9F932D857.quest_desc: [
+		"An empty cage for capturing a Blaze."
+		"Right-click a Blaze (or a Blaze spawner) with it to trap one inside. It becomes a Blaze Burner."
+		"&6Tip:&r Nether fortresses have Blaze spawners. Bring several Empty Blaze Burners in one trip."
+	]
+	quest.775E385CABED001A.quest_desc: [
+		"A smarter tunnel with a filter and distribution modes: Split, Forced Split, Round Robin, Prefer Nearest, Randomize, Synchronize Inputs."
+		"Use it to sort items to specific lines or to balance machines exactly."
+		"'Synchronize Inputs' only lets items through when every belt has one ready. Perfect for recipes needing equal amounts."
+	]
+	quest.77E7DBCD1B94FA6D.quest_desc: [
+		"Put it on a tank. Right-click with a fluid container to pour in or fill it."
+		"Sneak + right-click to fill your container first."
+		"The fluid version of Create's Item Hatch."
+	]
+	quest.78152FDC9C3FF6D9.quest_desc: [
+		"This pack includes FlyHigher, which changes Aeronautics' air-pressure curve in every dimension, including Altitude Sensor readouts."
+		"That means ships may climb higher (or lower) than in other packs or videos."
+		"Trust your Altitude Sensor and Goggles over numbers from the internet."
+	]
+	quest.78152FDC9C3FF6D9.title: "FlyHigher"
+	quest.782761330018719F.quest_desc: [
+		"Turns whatever is in front of it into a propeller. Build the blades out of sail-like blocks such as Windmill Sails."
+		"Any shape works if it has at least 2 sail-like blocks. More sails push more efficiently."
+		"Spin it with rotation from an engine or shaft."
+	]
+	quest.78587ECDA82CA3CB.quest_desc: [
+		"A grid of Mechanical Crafters can automate any crafting recipe, including big 5x5+ recipes that won't fit a crafting table."
+		"Wrench their arrows so every path leads to a single exit. Each crafter holds one ingredient."
+		"Once every slot of a recipe is filled, they craft. A redstone pulse forces partial recipes to start."
+		"&6Tip:&r Slot Covers make a crafter act as an empty slot in the pattern."
+	]
+	quest.79AADCFF4391F024.quest_desc: [
+		"Some blocks work &ewhile moving&r on a contraption. These are called actors."
+		"Drills break blocks, Saws cut trees, Harvesters pick crops, Ploughs till soil, Rollers pave roads."
+		"Drops go into chests or vaults on the same contraption. Without storage, they fall on the ground."
+	]
+	quest.79AADCFF4391F024.title: "What Is an Actor?"
+	quest.79D074341200A55B.quest_desc: [
+		"Some machines care which way they spin: Crushing Wheels must spin into each other, Pistons and Gantries change direction, Fans blow or suck."
+		"Flip direction with a Gearshift, an extra cogwheel, or by feeding from the other side of a gearbox."
+		"Pumps don't care about rotation direction. Wrench them to flip the arrow instead."
+	]
+	quest.79D074341200A55B.title: "Running Backwards"
+	quest.7A02863956BAC766.quest_desc: [
+		"A mould for casting muzzle brakes, which reduce recoil."
+		"Suppressor moulds cast silencers."
+		"Remember CBC: Equally Opposite adds real recoil to ships, so muzzle brakes matter there."
+	]
+	quest.7A47213ACE51B654.quest_desc: [
+		"A pipe with a filter. Only the fluid you set can pass through."
+		"Use it to keep fluids separated when several share a network."
+		"Set the filter by right-clicking with a bucket or container of the fluid."
+	]
+	quest.7B35CC4CDB765814.quest_desc: [
+		"A lantern that works with Liquid Experience. See its Ponder scene for what it does."
+		"Experience blocks can also act as a beacon base."
+		"Check the 'Things you might want to know' Ponder for more XP tricks."
+	]
+	quest.7B67F1BA1FD6A97D.quest_desc: [
+		"Mounts track-like items so a vehicle drives on tracks instead of wheels, like a tank or bulldozer."
+		"It works like Offroad's Wheel Mount, but for tracks."
+		"Tracks grip rough terrain better than tyres."
+	]
+	quest.7BB548E663357B93.quest_desc: [
+		"A generator's capacity doesn't change when you gear its speed up or down."
+		"So doubling the speed doubles what every machine on that network costs, and you can run half as many."
+		"Run each machine only as fast as it needs to be. Slow networks are cheap networks."
+		"&6Tip:&r Example: a Water Wheel gives 256 SU. Two presses at 16 RPM (2 x 128) use it all. At 8 RPM it can run four."
+	]
+	quest.7BB548E663357B93.title: "Gearing Up Isn't Free"
+	quest.7C694E9072DCF75A.quest_desc: [
+		"Only connects when the input RPM reaches a threshold you set."
+		"The Freewheel Clutch only connects when the input spins in the chosen direction."
+		"Inverted Clutches and Gearshifts flip normal redstone behaviour."
+	]
+	quest.7C81589C28921423.quest_desc: [
+		"Moves rotation between Create and your ME network. Import mode stores kinetic power in ME, and Export mode takes it back out."
+		"Its screen shows the transfer rate in SU per tick."
+		"Store windmill power at night, use it in the day."
+	]
+	quest.7C85336467FB55E9.quest_desc: [
+		"The casing for all andesite-tier machines: Encased Fans, Gearboxes, Mechanical Mixers and more."
+		"It's made by applying Andesite Alloy to stripped logs or wood."
+		"&6Tip:&r A Deployer holding Andesite Alloy can make casings automatically."
+	]
+	quest.7C8F196817BA46B3.quest_desc: [
+		"Copies things. Set the item to print in its filter, then pass in the right fluid."
+		"It can copy written books and enchanted books, rename items, copy train schedules and clipboards, and change package addresses."
+		"Check JEI for the full list of printing recipes."
+	]
+	quest.7D68B22E140B7A6C.quest_desc: [
+		"Hand-loads a cannon by pushing munitions in. It costs hunger, more for every block pushed."
+		"The Worm pulls munitions back out."
+		"Fine for small cannons. Use a Cannon Loader for big ones."
+	]
+	quest.7E05E4ADB8EE2F5A.quest_desc: [
+		"Turn the burner signal down slowly. The ship sinks as lift drops. Don't cut it to zero high up."
+		"An Optical Sensor pointing down, or an Altitude Sensor, can automate a soft landing."
+		"Levitite and wide landing legs make touchdowns gentle."
+	]
+	quest.7E05E4ADB8EE2F5A.title: "Landing Safely"
+	quest.7E869A00E54D40C2.quest_desc: [
+		"Works like an anvil, powered by Liquid Experience, with &eno repair cost&r."
+		"It can merge enchantments, apply Enchanting Templates to items, and strip enchantments onto a blank template."
+		"Mechanical Arms can automate it."
+	]
+	quest.7E96FD2C02A4AA8F.quest_desc: [
+		"Connects two blocks with a bouncy spring, even between two ships."
+		"Wrench it to change the strength. Right-click with a Spring to lengthen it, or sneak-click to shorten it."
+		"Use it for suspension, trailers and towing."
+	]
+	quest.7EAE55D4BFFB20BA.quest_desc: [
+		"Tools and armour in Brass, Copper, Zinc and Blazing variants."
+		"Experience tools also exist."
+		"An alternative to vanilla gear using Create metals."
+	]
+	quest.7F1C74D62359E13C.quest_desc: [
+		"Levitite is a crystal that keeps a ship &eafloat&r. Enough of it makes the ship weightless."
+		"It can't make a ship climb, so you still need other forces. At low speeds it strongly resists motion, which makes ships very steady."
+		"It's made by pouring Levitite Blend (a heated-mixer fluid) into a mould and heating it so it crystallizes. Blocks used as the mould may be destroyed."
+		"&6Tip:&r Once the blend crystallizes it can't be scooped back up. Plan the shape first."
+	]
+	quest.7F1C74D62359E13C.title: "Levitite"
+	quest.7F56D368DE1489B8.quest_desc: [
+		"Fires a laser and gives a signal when a block is in the way. Closer means a stronger signal."
+		"Set the max distance and a filter for specific blocks."
+		"Point one down for landing assist, or forward for collision warning."
+	]
+	quest.7F73DDD04DBA514A.quest_desc: [
+		"Crushing Spruce Logs has a chance to give Pine Resin."
+		"Mix it with water in a Basin to make Turpentine, the Thruster fuel."
+		"Hold ALT over a Turpentine bucket to see its thrust and burn rate."
+	]
+	quest.7FB3453F07AE4E7D.quest_desc: [
+		"A pulley that uses chain. See its tooltip and Ponder for how it differs from Create's rope pulleys."
+		"Use it for lifts and hanging platforms."
+		"Check the Bits 'n' Bobs Ponder tag for all its kinetic blocks."
+	]
+	quest.7FD8F4022473DB4E.quest_desc: [
+		"A chair that anchors you onto a moving contraption, like a Create Seat but nicer."
+		"Comes in all dye colours plus kelp. Floor chairs and cushions too."
+		"Cushions are bouncy!"
+	]
+	task.023C21E052550B6B.title: "Mark as read"
+	task.0290D91A06E2331D.title: "Mark as read"
+	task.05DF3B925A5E2FDD.title: "Mark as read"
+	task.072F6E2529B20D6F.title: "Mark as read"
+	task.076EF5032F14762D.title: "Mark as read"
+	task.0C1A18E6813C992A.title: "Mark as read"
+	task.0D74B5D84A765CF0.title: "Mark as read"
+	task.11137CD305A7F8C3.title: "Mark as read"
+	task.16FA9E29C41853B4.title: "Mark as read"
+	task.17A2E31E93502334.title: "Mark as read"
+	task.193ED8B9CEAD812B.title: "Mark as read"
+	task.19493D70E560A4D3.title: "Mark as read"
+	task.1A1BA593548F4C0F.title: "Mark as read"
+	task.1BCB8E5B224281C3.title: "Mark as read"
+	task.1D5F204118F22270.title: "Mark as read"
+	task.20F575C19A6538D6.title: "Mark as read"
+	task.22106692D3139891.title: "Mark as read"
+	task.22D26162E7200B87.title: "Mark as read"
+	task.24B5FD55B8575D3D.title: "Mark as read"
+	task.25B80EDAA3A93823.title: "Mark as read"
+	task.260A50B1A564F0F1.title: "Mark as read"
+	task.295E0E3FE3BF9BF8.title: "Mark as read"
+	task.2CA9F7B1ED1BD9E6.title: "Mark as read"
+	task.2DDB2DB68685BC37.title: "Mark as read"
+	task.2F6A64C975942686.title: "Mark as read"
+	task.32130A2FCB811BAB.title: "Mark as read"
+	task.32E8A68644BE9408.title: "Mark as read"
+	task.341E327FBFFB02CB.title: "Mark as read"
+	task.34E87D73B5951817.title: "Mark as read"
+	task.364CEF20C4F9E368.title: "Mark as read"
+	task.38500CFD8D52A1A1.title: "Mark as read"
+	task.38923C0D67C6C38C.title: "Mark as read"
+	task.3AA528B575D01BD2.title: "Mark as read"
+	task.3CAD3429203CD432.title: "Mark as read"
+	task.3D3C978D27C32C3F.title: "Mark as read"
+	task.3E66C002519BDCF0.title: "Mark as read"
+	task.4042EADCBADA51CF.title: "Mark as read"
+	task.436DEC70A0C6C5B8.title: "Mark as read"
+	task.49B0BD81759B23C6.title: "Mark as read"
+	task.4D662315C9CD6DCC.title: "Mark as read"
+	task.4DD7D3C514E9F7AD.title: "Mark as read"
+	task.527E9CE4FD35F371.title: "Mark as read"
+	task.5285BEAA958BC5FE.title: "Mark as read"
+	task.54531B92F7AAF0D8.title: "Mark as read"
+	task.545B20698E9D4001.title: "Mark as read"
+	task.553247E9FA74013C.title: "Mark as read"
+	task.56727B3E6D0C9B62.title: "Mark as read"
+	task.56BBD66622A87C6C.title: "Mark as read"
+	task.570D1FF09E4480A2.title: "Mark as read"
+	task.576E05C690324890.title: "Mark as read"
+	task.591621504EBF5BF6.title: "Mark as read"
+	task.5A42570BD69AC90A.title: "Mark as read"
+	task.5B46FB003D5BFAD2.title: "Mark as read"
+	task.5C259D77F07E44CA.title: "Mark as read"
+	task.5F08634E0C95A73E.title: "Mark as read"
+	task.622A7E5018322A3B.title: "Mark as read"
+	task.658CF0413F6FF91F.title: "Mark as read"
+	task.6817F1A1C279D322.title: "Mark as read"
+	task.68F2911A48ECEA78.title: "Mark as read"
+	task.6919931DDDD57978.title: "Mark as read"
+	task.6B23A5C2B4949144.title: "Mark as read"
+	task.6CB977D8E76A5AD7.title: "Mark as read"
+	task.6E02299912C32679.title: "Mark as read"
+	task.70AF000C520F663B.title: "Mark as read"
+	task.736BF1064FC70BA9.title: "Mark as read"
+	task.7652D7D857C878CC.title: "Mark as read"
+	task.76AFF9B71C597F13.title: "Mark as read"
+	task.78A8907205616781.title: "Mark as read"
+	task.7A8B59023270385B.title: "Mark as read"
+	task.7B0D3D4E52EDC458.title: "Mark as read"
+	task.7C014A09DCBB472C.title: "Mark as read"
+	task.7D98F04C8547DD65.title: "Mark as read"
+	task.7FB0DDEC1E717A5A.title: "Mark as read"
+}

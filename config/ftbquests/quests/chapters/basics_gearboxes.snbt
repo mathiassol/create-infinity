@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "basics_gearboxes"
+	group: "4C4D05D6062CA5CA"
+	icon: {
+		id: "create:gearbox"
+	}
+	id: "49A50C90DD480434"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2F73793683ACAE17"
+			tasks: [{
+				id: "35A635EE8DD1440F"
+				item: { count: 1, id: "create:gearbox" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "0A895AD88D4F71E1"
+			tasks: [{
+				id: "408DE905135C7718"
+				item: { count: 1, id: "create:vertical_gearbox" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "71CC6047EAD91A0F"
+			tasks: [{
+				id: "7DB5EA1A85C56E53"
+				item: { count: 1, id: "create:clutch" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "072102EDC68AE83B"
+			tasks: [{
+				id: "1CBC262B10E2A3C2"
+				item: { count: 1, id: "create:gearshift" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "3A790D7C28B3ABDF"
+			tasks: [{
+				id: "20EAC79869C7BBAC"
+				item: { count: 1, id: "create:adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "5A71B9DEFDBDFFF7"
+			tasks: [{
+				id: "541D7BB00CD38EC4"
+				item: { count: 1, id: "create:rotation_speed_controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "4B2E4DF81FBE8544"
+			tasks: [{
+				id: "65F097D9CE340F6F"
+				item: { count: 1, id: "create:sequenced_gearshift" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

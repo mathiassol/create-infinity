@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trouble_beginner_mistakes"
+	group: "5DC9735D2CCB2A5F"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "5F8C88433DBECABD"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:goggles"
+			}
+			id: "0121C461B28E736E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "591621504EBF5BF6"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:andesite_funnel"
+			}
+			id: "024E5645A9AC8BF5"
+			shape: "diamond"
+			tasks: [{
+				id: "5B46FB003D5BFAD2"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:basin"
+			}
+			id: "51D8BDFF70A7AD3E"
+			shape: "diamond"
+			tasks: [{
+				id: "2F6A64C975942686"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "33BB412C0E55FEC0"
+			shape: "diamond"
+			tasks: [{
+				id: "32130A2FCB811BAB"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "10366912F5E08D7F"
+			shape: "diamond"
+			tasks: [{
+				id: "4DD7D3C514E9F7AD"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "26340704D0E2CD21"
+			shape: "diamond"
+			tasks: [{
+				id: "17A2E31E93502334"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "3813DB4A38240FB0"
+			shape: "diamond"
+			tasks: [{
+				id: "658CF0413F6FF91F"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "simulated:contraption_diagram"
+			}
+			id: "7590E342BD63017A"
+			shape: "diamond"
+			tasks: [{
+				id: "2CA9F7B1ED1BD9E6"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+	]
+}

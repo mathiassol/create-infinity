@@ -881,6 +881,21 @@
       "server": "required"
     },
     {
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "title": "Curios API",
+      "slug": "curios",
+      "projectId": "vvuO3ImH",
+      "versionId": "8lywiRts",
+      "version": "9.6.1+1.21.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+      "size": 411934,
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+      "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/dashpanels-2.1+neoforge1.21.1.jar",
       "title": "Dashpanels",
       "slug": "dashpanels",
@@ -1741,6 +1756,21 @@
       "server": "required"
     },
     {
+      "path": "mods/ragdoll_corpse-1.21.1-0.4.0.jar",
+      "title": "Sable: Ragdoll Corpse",
+      "slug": "sable-ragdoll-corpse",
+      "projectId": "uetGbPKW",
+      "versionId": "7o7DeIN5",
+      "version": "0.4.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/uetGbPKW/versions/7o7DeIN5/ragdoll_corpse-1.21.1-0.4.0.jar",
+      "size": 886046,
+      "sha1": "0bcdfc1a2b78df7767ae6371042651bb780ad901",
+      "sha512": "611493182032dbdad646ca61df53dfd8dfe0b5a536fe713de48cc71ce4c4c8d07ed24e27634371bed2f309e3df09336ae36f310caa29526e6e814f8c19a2d904",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/railways-0.2.1+neoforge-mc1.21.1.jar",
       "title": "Steam 'n' Rails Neoforge",
       "slug": "create-steam-n-rails-1.21.1",
@@ -1782,6 +1812,36 @@
       "size": 76369,
       "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
       "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/sable_player_ragdoll_patch-1.21.1-1.9.2.jar",
+      "title": "Sable: Ragdoll - Patch",
+      "slug": "sableragdoll-patch",
+      "projectId": "4q2Q9rk1",
+      "versionId": "xooVwSQi",
+      "version": "1.9.2",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/4q2Q9rk1/versions/xooVwSQi/sable_player_ragdoll_patch-1.21.1-1.9.2.jar",
+      "size": 143316,
+      "sha1": "a4e40cc644dcf5ffa39063993b65a51183f9663b",
+      "sha512": "1815dd6d514e1f93f1d78b1a885e4c9246fffdae842d5bdb3132355480bc208261459c4f2cd526dc775afec6bdfb6cd2d6068ff7c27106ce138a6879045919ad",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/sable_player_ragdoll-1.21.1-0.8.1.jar",
+      "title": "Sable: Ragdolls",
+      "slug": "sable-ragdolls",
+      "projectId": "I3mWDgfy",
+      "versionId": "7VQ9pGev",
+      "version": "0.8.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/I3mWDgfy/versions/7VQ9pGev/sable_player_ragdoll-1.21.1-0.8.1.jar",
+      "size": 1529122,
+      "sha1": "bfb37d0d38b7a1fab249dd4c7b044f80c8aee802",
+      "sha512": "3cb14194cd5fac318cd0933a059442463a6a620926bdccb04d44d81e7c9fb0578f7a95f494f37f9b70ee32fac1e2f18e81203a2acc52f4d264897f1a691f8b85",
       "client": "required",
       "server": "required"
     },

@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_interiors"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "interiors:kelp_chair"
+	}
+	id: "5B9158E2DF22825F"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7FD8F4022473DB4E"
+			tasks: [{
+				id: "05852A5039397CF3"
+				item: { count: 1, id: "interiors:kelp_chair" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "6BB868FA5D099A0E"
+			tasks: [{
+				id: "2913216D49F9551F"
+				item: { count: 1, id: "interiors:wall_mounted_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5E1161527214D987"
+			tasks: [{
+				id: "7C9D8F92F50FC1AD"
+				item: { count: 1, id: "interiors:seatwood_planks" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

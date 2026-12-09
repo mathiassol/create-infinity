@@ -1,0 +1,275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_gadgets_gizmos"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "createthrusters:thruster"
+	}
+	id: "6CC6F2A410F238C5"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0AA90B4F96D74174"
+			tasks: [{
+				id: "55F1A8BBEC602EBC"
+				item: { count: 1, id: "createthrusters:thruster" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			id: "6F2FFC700D0AA67D"
+			tasks: [{
+				id: "65DDC54E2044FD8F"
+				item: { count: 1, id: "createthrusters:small_thruster" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "4C0DECF3E129B47D"
+			tasks: [{
+				id: "7265FA73A299B803"
+				item: { count: 1, id: "createthrusters:fuel_oxidizer" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "71B02B7DC43EF0B7"
+			tasks: [{
+				id: "35C296566176637D"
+				item: { count: 1, id: "createthrusters:propulsion_upgrade_t1" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "5BD99A9821EE5C0F"
+			tasks: [{
+				id: "27EFC41070220899"
+				item: { count: 1, id: "createthrusters:processing_upgrade_smelting_t1" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "5FE92967D9BB894F"
+			tasks: [{
+				id: "60DB56A534F5A780"
+				item: { count: 1, id: "createthrusters:rcs_thruster" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			id: "420FB7576ED72732"
+			tasks: [{
+				id: "6EA37EB1E1A8747A"
+				item: { count: 1, id: "createthrusters:thruster_bearing" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 2.5d
+		}
+		{
+			id: "6631B8132B25A0F2"
+			tasks: [{
+				id: "371F1BE08677AAB3"
+				item: { count: 1, id: "createthrusters:aileron_bearing" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "1D9076E49FF81D01"
+			tasks: [{
+				id: "2E22542D64B1425E"
+				item: { count: 1, id: "createthrusters:vector_bearing" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "1E55B6952D3F8D1D"
+			tasks: [{
+				id: "41C5D1FF6FDD81CE"
+				item: { count: 1, id: "createthrusters:analogue_joystick" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "32C8444B29DFF7AF"
+			tasks: [{
+				id: "3797A3434E11C19A"
+				item: { count: 1, id: "createthrusters:analogue_contraption_controller" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "41D9C3AE92D0390F"
+			tasks: [{
+				id: "1C7A296602BBB81B"
+				item: { count: 1, id: "createthrusters:advanced_contraption_controller" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			id: "179553A7490AFEB6"
+			tasks: [{
+				id: "2268D914C2EEAE7B"
+				item: { count: 1, id: "createthrusters:compute_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "28E41A717E666B70"
+			tasks: [{
+				id: "3504160A1ACCF394"
+				item: { count: 1, id: "createthrusters:acc_display" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "72A1A987424BD985"
+			tasks: [{
+				id: "7C35BB9326B3C585"
+				item: { count: 1, id: "createthrusters:camera" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "1BE6C88F3D3E1BBB"
+			tasks: [{
+				id: "48724876CF90F767"
+				item: { count: 1, id: "createthrusters:physics_goggles" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			id: "385135B44320C14D"
+			tasks: [{
+				id: "4C122696C453C1BC"
+				item: { count: 1, id: "createthrusters:physics_staff" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "14545CBD071B3C8F"
+			tasks: [{
+				id: "0CCF9F0E92223F7F"
+				item: { count: 1, id: "createthrusters:ship_dock" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 7.5d
+		}
+		{
+			id: "0F59F7C14BE5508D"
+			tasks: [{
+				id: "574ED340B54C39DD"
+				item: { count: 1, id: "createthrusters:shipping_schedule" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 7.5d
+		}
+		{
+			id: "63194B285AFA6009"
+			tasks: [{
+				id: "709AA9B15913911F"
+				item: { count: 1, id: "createthrusters:smart_vault" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 7.5d
+		}
+		{
+			id: "03CCDE3A3EBCA26F"
+			tasks: [{
+				id: "4A4240102E8676C3"
+				item: { count: 1, id: "createthrusters:alternator" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 7.5d
+		}
+		{
+			id: "4A4EACBB24A2643D"
+			tasks: [{
+				id: "58CDBD3BC628F299"
+				item: { count: 1, id: "createthrusters:entity_launcher" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			id: "4EC578E1311C30DE"
+			tasks: [{
+				id: "73FADF9B6B91D02D"
+				item: { count: 1, id: "createthrusters:powered_zipline" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.0d
+		}
+		{
+			id: "22B1698DE5BFF813"
+			tasks: [{
+				id: "7890452433179309"
+				item: { count: 1, id: "createthrusters:claw" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "002AFABE6D60B2CE"
+			tasks: [{
+				id: "641DE5D0BD48B240"
+				item: { count: 1, id: "createthrusters:ratchet_cogwheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			id: "14D35A3A701E2029"
+			tasks: [{
+				id: "392451AD7269A71E"
+				item: { count: 1, id: "createthrusters:variable_transmission" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+	]
+}

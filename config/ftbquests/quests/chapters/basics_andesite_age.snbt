@@ -1,0 +1,82 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "basics_andesite_age"
+	group: "4C4D05D6062CA5CA"
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "21292CD284A02A4F"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "63B6A66D90907CDC"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3CAD3429203CD432"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "284F29CE32817B9C"
+			shape: "diamond"
+			tasks: [{
+				id: "3AA528B575D01BD2"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "7C85336467FB55E9"
+			tasks: [{
+				id: "61B07F79B1E715B1"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "4EF913CFC616EEE7"
+			tasks: [{
+				id: "1125FE88E0AF3C8E"
+				item: { count: 1, id: "create:iron_sheet" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "4D3409D80138066F"
+			tasks: [{
+				id: "7B80079E69D4FB97"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "7596513814E9D8F1"
+			tasks: [{
+				id: "241EFAE03A7BC88B"
+				item: { count: 1, id: "create:mechanical_drill" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+	]
+}

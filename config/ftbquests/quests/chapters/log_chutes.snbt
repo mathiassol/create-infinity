@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_chutes"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:chute"
+	}
+	id: "45A734ABB568273C"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "37436C1CBBB95786"
+			tasks: [{
+				id: "5E85F5CB174A8731"
+				item: { count: 1, id: "create:chute" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "2A7F560F7FA3FA4E"
+			tasks: [{
+				id: "61B26D4F49E234DD"
+				item: { count: 1, id: "create:smart_chute" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trouble_speed_limits"
+	group: "5DC9735D2CCB2A5F"
+	icon: {
+		id: "create:speedometer"
+	}
+	id: "11898A33A156D721"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:speedometer"
+			}
+			id: "0AE00E90CF5B8248"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "49B0BD81759B23C6"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "509E140DFA01DB8F"
+			shape: "diamond"
+			tasks: [{
+				id: "622A7E5018322A3B"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "createaddition:alternator"
+			}
+			id: "3F07F403733BCDFF"
+			shape: "diamond"
+			tasks: [{
+				id: "24B5FD55B8575D3D"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:gearshift"
+			}
+			id: "79D074341200A55B"
+			shape: "diamond"
+			tasks: [{
+				id: "023C21E052550B6B"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

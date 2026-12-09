@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_filters"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:filter"
+	}
+	id: "4E681BC65C0550E8"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3C8E4C0959A2D9B6"
+			tasks: [{
+				id: "3049B18E95D1E8C9"
+				item: { count: 1, id: "create:filter" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "496C1A29F9D38B16"
+			tasks: [{
+				id: "15240319DCA4ADDB"
+				item: { count: 1, id: "create:attribute_filter" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "3AED0347A9E7D2F3"
+			tasks: [{
+				id: "5473D10CDB53EFCD"
+				item: { count: 1, id: "create:content_observer" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "091CB115691BE289"
+			tasks: [{
+				id: "674E31758B961366"
+				item: { count: 1, id: "create:stockpile_switch" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "5EE6867E94A2584A"
+			tasks: [{
+				id: "0307D63FA0959E62"
+				item: { count: 1, id: "create:redstone_link" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "17B47EF79A140925"
+			tasks: [{
+				id: "152FC31E473BE102"
+				item: { count: 1, id: "create:display_link" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "075D0E5CC8069813"
+			tasks: [{
+				id: "1D15226B453515E0"
+				item: { count: 1, id: "create:display_board" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_milling_crushing"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:crushing_wheel"
+	}
+	id: "6AF487EB8EB451E2"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0729FBAB9C8FDF6D"
+			tasks: [{
+				id: "6734F2525E4D43F6"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "631E299CFB9AFFCB"
+			tasks: [{
+				id: "241222F8D107BCA0"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "36F5B4FD0F75ACF4"
+			tasks: [{
+				id: "1DE86CC7D205AC13"
+				item: { count: 1, id: "create:crushed_raw_iron" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "4B5FF8BFA9B6B461"
+			tasks: [{
+				id: "2E437B09F14A9CBE"
+				item: { count: 1, id: "create:wheat_flour" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

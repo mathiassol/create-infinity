@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_steering"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "simulated:steering_wheel"
+	}
+	id: "0512D7F6F082B1EB"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B7070E56DC7C34A"
+			tasks: [{
+				id: "1F58CCA2E1730FAA"
+				item: { count: 1, id: "simulated:steering_wheel" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "40D5C20D4A3ECB77"
+			tasks: [{
+				id: "202027E0E2B1A5E4"
+				item: { count: 1, id: "simulated:swivel_bearing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "5F6DD41E80C93EC3"
+			tasks: [{
+				id: "50C860CE14C7A436"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "30289E7D422454AA"
+			tasks: [{
+				id: "5D17CF5EDD4422D3"
+				item: { count: 1, id: "simulated:linked_typewriter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "0C2EFBB077FB3D27"
+			tasks: [{
+				id: "7B57ADA664B5A8D3"
+				item: { count: 1, id: "create:linked_controller" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "154EDE22587F2076"
+			tasks: [{
+				id: "7AD63009A05F7ACE"
+				item: { count: 1, id: "simulated:torsion_spring" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "6120640CA7ABD680"
+			tasks: [{
+				id: "3AFFC5A3C0951BEE"
+				item: { count: 1, id: "simulated:directional_gearshift" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "67BED6897FB01C4C"
+			tasks: [{
+				id: "55B807F7F73DFAEF"
+				item: { count: 1, id: "simulated:analog_transmission" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_heat"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:blaze_burner"
+	}
+	id: "03211D753837CABA"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "770EE9E9F932D857"
+			tasks: [{
+				id: "779AB8CD5203CBAC"
+				item: { count: 1, id: "create:empty_blaze_burner" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "3B555D93E2B80CA7"
+			tasks: [{
+				id: "32236D6A612F8FAD"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "314E7E73FC827A95"
+			tasks: [{
+				id: "40EBC64B8685BC2A"
+				item: { count: 1, id: "create:blaze_cake" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

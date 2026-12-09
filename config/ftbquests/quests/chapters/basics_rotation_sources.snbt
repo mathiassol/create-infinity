@@ -1,0 +1,89 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "basics_rotation_sources"
+	group: "4C4D05D6062CA5CA"
+	icon: {
+		id: "create:water_wheel"
+	}
+	id: "523634983806B53E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:shaft"
+			}
+			id: "1D877FE452A89A66"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1D5F204118F22270"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2634DE04A7AE223E"
+			tasks: [{
+				id: "3DFB07F2C284ED06"
+				item: { count: 1, id: "create:hand_crank" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 2.5d
+		}
+		{
+			id: "56F2BE35AE1AB53D"
+			tasks: [{
+				id: "362E7BF570D42C51"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "2F95FA9207CBC198"
+			tasks: [{
+				id: "35BD931241C23069"
+				item: { count: 1, id: "create:large_water_wheel" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "0F2F70E79306DC5D"
+			tasks: [{
+				id: "21391F801240760E"
+				item: { count: 1, id: "create:windmill_bearing" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "00A17EA66662D7CD"
+			tasks: [{
+				id: "628E440C48E852CF"
+				item: { count: 1, id: "create:white_sail" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "718491CB781C5144"
+			tasks: [{
+				id: "210E3217B0853266"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_deployers"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:deployer"
+	}
+	id: "243C71F773BBDD8C"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2E8DDC1E4A210013"
+			tasks: [{
+				id: "3016535DE556E15D"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "0EF250691C020E3F"
+			tasks: [{
+				id: "03701D952F3E86BC"
+				item: { count: 1, id: "create:brass_hand" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "43FD870A0DFA682D"
+			shape: "diamond"
+			tasks: [{
+				id: "553247E9FA74013C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "3D20C693561FFC16"
+			tasks: [{
+				id: "54DA4A8668125CA8"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "67A5363350E82B8E"
+			tasks: [{
+				id: "5757FAD6A138F51F"
+				item: { count: 1, id: "create:sand_paper" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

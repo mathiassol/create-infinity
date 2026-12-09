@@ -1,0 +1,58 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_dragons_plus"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "create_dragons_plus:fluid_hatch"
+	}
+	id: "429264ACD93F6F7A"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "77E7DBCD1B94FA6D"
+			tasks: [{
+				id: "58E8BB4DDF6A409C"
+				item: { count: 1, id: "create_dragons_plus:fluid_hatch" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "46281E7359439C7F"
+			tasks: [{
+				id: "6E43AB53C3CBB13E"
+				item: { count: 1, id: "create_dragons_plus:fragile_fluid_tank" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "686E3C45D06D804E"
+			shape: "diamond"
+			tasks: [{
+				id: "7D98F04C8547DD65"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "0581CA353DCD6916"
+			tasks: [{
+				id: "0405FE6545771420"
+				item: { count: 1, id: "create_dragons_plus:blaze_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

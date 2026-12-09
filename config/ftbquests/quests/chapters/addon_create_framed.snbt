@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_create_framed"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "createframed:brass_window"
+	}
+	id: "2EF3EEECDD9B3D96"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21F1B7ADC57C43A7"
+			tasks: [{
+				id: "41B4F488E1C34765"
+				item: { count: 1, id: "createframed:brass_window" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "76BF293949412742"
+			tasks: [{
+				id: "280FF5E712E5B1D3"
+				item: { count: 1, id: "createframed:horizontal_white_stained_framed_glass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3699D44B0E70A8F7"
+			tasks: [{
+				id: "161B6234D92BBBFA"
+				item: { count: 1, id: "createframed:cardboard_window" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

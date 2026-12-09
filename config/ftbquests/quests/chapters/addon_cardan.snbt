@@ -1,0 +1,23 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_cardan"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "sable_kardanwelle:cardan_connector"
+	}
+	id: "1D710555B7EE4F32"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [{
+		id: "05C5D7408583FC82"
+		tasks: [{
+			id: "5CE908BAA52381C6"
+			item: { count: 1, id: "sable_kardanwelle:cardan_connector" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

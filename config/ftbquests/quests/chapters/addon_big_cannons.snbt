@@ -1,0 +1,172 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_big_cannons"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "createbigcannons:cannon_mount"
+	}
+	id: "1710322A70DEA82C"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "3CBD6BB2E58623DA"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "436DEC70A0C6C5B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "74844C10B17AB640"
+			tasks: [{
+				id: "54341D9AA534DF74"
+				item: { count: 1, id: "createbigcannons:basin_foundry_lid" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "23825DFFAEF2C057"
+			tasks: [{
+				id: "5842AFACE0621F8F"
+				item: { count: 1, id: "createbigcannons:cannon_drill" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "2911788D106D65CB"
+			tasks: [{
+				id: "0B726407F0A4A5A5"
+				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "568055FE8B009CC2"
+			tasks: [{
+				id: "025E622A76E09022"
+				item: { count: 1, id: "createbigcannons:cannon_loader" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "4FF0C642BCF10476"
+			tasks: [{
+				id: "5A4A4CA405A64F17"
+				item: { count: 1, id: "createbigcannons:cast_iron_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "4CFC80433D9AADFC"
+			tasks: [{
+				id: "01D5CBF29C948F9C"
+				item: { count: 1, id: "createbigcannons:powder_charge" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 5.0d
+		}
+		{
+			id: "65BA79FE7772B80E"
+			tasks: [{
+				id: "40F4116141A0F356"
+				item: { count: 1, id: "createbigcannons:he_shell" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			id: "3825452A9D22D581"
+			tasks: [{
+				id: "4C1348E71B0C42D0"
+				item: { count: 1, id: "createbigcannons:impact_fuze" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "7D68B22E140B7A6C"
+			tasks: [{
+				id: "171B2F4502594E7D"
+				item: { count: 1, id: "createbigcannons:ram_rod" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+		{
+			id: "4D52A2DF6EEE8605"
+			tasks: [{
+				id: "78274F7FAC73D1F9"
+				item: { count: 1, id: "createbigcannons:machine_gun_round" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.0d
+		}
+		{
+			id: "596CF59CBB1933BD"
+			tasks: [{
+				id: "77A5676281FB9AD4"
+				item: { count: 1, id: "createbigcannons:gas_mask" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "cbc_at:apds_item"
+			}
+			id: "3FF63F200B10FC57"
+			shape: "diamond"
+			tasks: [{
+				id: "2DDB2DB68685BC37"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			id: "72EFEAF98B446A3D"
+			tasks: [{
+				id: "0675976428CE7676"
+				item: { count: 1, id: "cbc_at:apds_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "7A02863956BAC766"
+			tasks: [{
+				id: "3494882EA5786297"
+				item: { count: 1, id: "cbc_at:muzzle_brake_cast_mould" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+	]
+}

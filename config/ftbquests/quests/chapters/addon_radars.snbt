@@ -1,0 +1,115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_radars"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "create_radar:radar_bearing"
+	}
+	id: "1DFA6189D7C8DA75"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4AA6318E5A4D992C"
+			tasks: [{
+				id: "694554E0446FA9E0"
+				item: { count: 1, id: "create_radar:radar_bearing" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "3E2E4C47BF741D2B"
+			tasks: [{
+				id: "25BF2ADCB6ED237D"
+				item: { count: 1, id: "create_radar:radar_dish_block" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "60B61821D292670F"
+			tasks: [{
+				id: "033E590FAFF0092E"
+				item: { count: 1, id: "create_radar:monitor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "07B0203ED1ACE36F"
+			tasks: [{
+				id: "3195A36297BDE3B9"
+				item: { count: 1, id: "create_radar:network_filterer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "64926F3CF853F4DD"
+			tasks: [{
+				id: "27BEC44B28C530B7"
+				item: { count: 1, id: "create_radar:data_link" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "679EDCC043394AB6"
+			tasks: [{
+				id: "547E9F2FD7EB547A"
+				item: { count: 1, id: "create_radar:auto_yaw_controller" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "643A29CBFF301977"
+			tasks: [{
+				id: "074639309C11CE4B"
+				item: { count: 1, id: "create_radar:auto_pitch_controller" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "66B24E7DFA6A7A4E"
+			tasks: [{
+				id: "60A4678E46976DAE"
+				item: { count: 1, id: "create_radar:plane_radar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "5CB1CFA65E66EEC2"
+			tasks: [{
+				id: "15993A86A1E1DBA0"
+				item: { count: 1, id: "create_radar:target_filter_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "5163B22347A15B3A"
+			tasks: [{
+				id: "0E4508F40E82E6FF"
+				item: { count: 1, id: "create_radar:binoculars" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

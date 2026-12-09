@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_first_airship"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "simulated:physics_assembler"
+	}
+	id: "447DB9200EC4593C"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "39A72B2D63EBB65A"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "341E327FBFFB02CB"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "5F64E8A3442D2D35"
+			shape: "diamond"
+			tasks: [{
+				id: "193ED8B9CEAD812B"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "3C15FBAA81BF6C3A"
+			tasks: [{
+				id: "215BBCA347FA5541"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "1C41E852DE222230"
+			tasks: [{
+				id: "37AA6FBEC1FE41BC"
+				item: { count: 1, id: "simulated:honey_glue" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "6CD5C600CF8CCC4A"
+			tasks: [{
+				id: "421B71C31C37BAB0"
+				item: { count: 1, id: "aeronautics:aviators_goggles" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "4C03537D71871C90"
+			tasks: [{
+				id: "3C76B8FB8688E90E"
+				item: { count: 1, id: "simulated:contraption_diagram" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "610584EB15FA93CF"
+			tasks: [{
+				id: "7D33C49281AEA1A1"
+				item: { count: 1, id: "simulated:white_nameplate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "205E5D184607C215"
+			shape: "diamond"
+			tasks: [{
+				id: "3D3C978D27C32C3F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+	]
+}

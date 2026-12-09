@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_brass"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:brass_ingot"
+	}
+	id: "15C3F7CEEBBD1FAB"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0A4E226339811A6F"
+			tasks: [{
+				id: "5E59C5DC209B2F6B"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "00CB53E05A2E4ED5"
+			tasks: [{
+				id: "4250156C049E321D"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "60AB2B1003CF66BF"
+			tasks: [{
+				id: "3678BA3F764B721D"
+				item: { count: 1, id: "create:rose_quartz" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "1E59427DB38D62B9"
+			tasks: [{
+				id: "1E7E685326C933CF"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "78587ECDA82CA3CB"
+			tasks: [{
+				id: "155C6AC117D780D9"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "1C5BD0477AA9C9B1"
+			tasks: [{
+				id: "55C4502F36B969BA"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+	]
+}

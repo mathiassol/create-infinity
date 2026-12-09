@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_linear_bearing"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "linearbearing:linear_bearing"
+	}
+	id: "2BDAE12CD32A5C82"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "13C9E6F9DEC4C97E"
+			tasks: [{
+				id: "5989FDDD2A446CCE"
+				item: { count: 1, id: "linearbearing:linear_bearing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "6A2F7012C1F2D423"
+			tasks: [{
+				id: "1AB86450F64D66A2"
+				item: { count: 1, id: "linearbearing:linear_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "682478F6D1CA1F88"
+			tasks: [{
+				id: "65E50B1B46A7C05F"
+				item: { count: 1, id: "linearbearing:gyroscopic_gearbox" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

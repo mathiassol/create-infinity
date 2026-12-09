@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_larger_ships"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "simulated:gyroscopic_mechanism"
+	}
+	id: "5DBFEE74D271038D"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "4D0AFF7152651E64"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7652D7D857C878CC"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simulated:contraption_diagram"
+			}
+			id: "479E5A391DE743E9"
+			shape: "diamond"
+			tasks: [{
+				id: "7B0D3D4E52EDC458"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "aeronautics:gyroscopic_propeller_bearing"
+			}
+			id: "17C754B84528F92A"
+			shape: "diamond"
+			tasks: [{
+				id: "19493D70E560A4D3"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "0236B76B8B595494"
+			tasks: [{
+				id: "0C257663A142AC5F"
+				item: { count: 1, id: "simulated:engine_assembly" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "4314C8CFC77E0EEE"
+			tasks: [{
+				id: "7633E7B5A139BAF8"
+				item: { count: 1, id: "simulated:gyroscopic_mechanism" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "08C9DDC935952E0C"
+			tasks: [{
+				id: "5B612905C03E8C38"
+				item: { count: 1, id: "simulated:auger_shaft" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "7E96FD2C02A4AA8F"
+			tasks: [{
+				id: "140C78C4B453DBE5"
+				item: { count: 1, id: "simulated:spring" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "3C68F92CD01F99AD"
+			tasks: [{
+				id: "2ED2A1BCE2ABC098"
+				item: { count: 1, id: "simulated:redstone_magnet" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

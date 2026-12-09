@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "con_bearings"
+	group: "07D4BF4904F08BAD"
+	icon: {
+		id: "create:mechanical_bearing"
+	}
+	id: "5FF74F87B7F52B8B"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "53A6B68D74F6C273"
+			tasks: [{
+				id: "3BBD0D7F43BEAA81"
+				item: { count: 1, id: "create:mechanical_bearing" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "3369665ADD893503"
+			tasks: [{
+				id: "3503DF923B65BA5C"
+				item: { count: 1, id: "create:windmill_bearing" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "50D1318229336130"
+			tasks: [{
+				id: "0E3560A744282CB6"
+				item: { count: 1, id: "create:clockwork_bearing" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "41272D932C844C7A"
+			tasks: [{
+				id: "47C68B81457C82AB"
+				item: { count: 1, id: "create:turntable" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

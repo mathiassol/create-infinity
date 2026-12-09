@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_applied_create"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "appliedcreate:me_gearbox"
+	}
+	id: "0230A7327DBF224A"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7C81589C28921423"
+			tasks: [{
+				id: "398256F2F318D012"
+				item: { count: 1, id: "appliedcreate:me_gearbox" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "3618FB39024EFBC3"
+			tasks: [{
+				id: "2A74B23A3AF009A3"
+				item: { count: 1, id: "appliedcreate:stress_storage_cell_1k" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "75257D7A138F704E"
+			tasks: [{
+				id: "65B4044B1475D377"
+				item: { count: 1, id: "appliedcreate:kinetic_energy_acceptor" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "523E7A06B9DD56C6"
+			tasks: [{
+				id: "57A35FC8B59A215B"
+				item: { count: 1, id: "appliedcreate:andesite_pattern_provider" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

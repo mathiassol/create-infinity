@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trouble_contraptions_breaking"
+	group: "5DC9735D2CCB2A5F"
+	icon: {
+		id: "create:mechanical_drill"
+	}
+	id: "2BC223332A0AEF7E"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:mechanical_drill"
+			}
+			id: "3C62A63692BA4C72"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6919931DDDD57978"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:contraption_controls"
+			}
+			id: "2801D9502F033174"
+			shape: "diamond"
+			tasks: [{
+				id: "3E66C002519BDCF0"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:mechanical_plough"
+			}
+			id: "37E1532E16B23E34"
+			shape: "diamond"
+			tasks: [{
+				id: "32E8A68644BE9408"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:mechanical_roller"
+			}
+			id: "0DFB74557F6B2E6A"
+			shape: "diamond"
+			tasks: [{
+				id: "5A42570BD69AC90A"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_misc_aero"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "aeronautics:levitite"
+	}
+	id: "71E93B7C3B19FA5F"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "simulated:altitude_sensor"
+			}
+			id: "78152FDC9C3FF6D9"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0D74B5D84A765CF0"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simulated:red_portable_engine"
+			}
+			id: "24D32005D8215583"
+			shape: "diamond"
+			tasks: [{
+				id: "20F575C19A6538D6"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "336E1C25E920961B"
+			shape: "diamond"
+			tasks: [{
+				id: "7C014A09DCBB472C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "10A552C7A9B09EE2"
+			shape: "diamond"
+			tasks: [{
+				id: "56BBD66622A87C6C"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "createbigcannons:cannon_mount"
+			}
+			id: "30472316A4CCBFF4"
+			shape: "diamond"
+			tasks: [{
+				id: "736BF1064FC70BA9"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_stuff_additions"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "create_sa:brass_jetpack_chestplate"
+	}
+	id: "37C6E8CB0A9ADDF5"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_sa:small_filling_tank"
+			}
+			id: "256B51288DB40C23"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "076EF5032F14762D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1D364D0CD068E18B"
+			tasks: [{
+				id: "67A23454EAF5FE8E"
+				item: { count: 1, id: "create_sa:brass_jetpack_chestplate" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "27A048A79D8551FD"
+			tasks: [{
+				id: "570F2BB5B913917A"
+				item: { count: 1, id: "create_sa:brass_exoskeleton_chestplate" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "00396C1F26896A62"
+			tasks: [{
+				id: "25275E1ADF764619"
+				item: { count: 1, id: "create_sa:brass_drone_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "53F26214F747D4A7"
+			tasks: [{
+				id: "7B93E0E2C1E65461"
+				item: { count: 1, id: "create_sa:portable_drill" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "54011395A50BFA30"
+			tasks: [{
+				id: "6D16C6CC65796326"
+				item: { count: 1, id: "create_sa:block_picker" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "7EAE55D4BFFB20BA"
+			tasks: [{
+				id: "14CE6483595C3CF9"
+				item: { count: 1, id: "create_sa:brass_pickaxe" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "1F794608D41F32BA"
+			tasks: [{
+				id: "5A82BA1749D4111F"
+				item: { count: 1, id: "create_sa:small_filling_tank" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+	]
+}

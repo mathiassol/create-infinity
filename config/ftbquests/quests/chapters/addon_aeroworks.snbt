@@ -1,0 +1,115 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_aeroworks"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "aeroworks:control_desk"
+	}
+	id: "5016A7CBB87453BE"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "74F3DCAC7E37AC75"
+			tasks: [{
+				id: "59A1B30D125FE6BF"
+				item: { count: 1, id: "aeroworks:control_desk" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			id: "064D621DDA440037"
+			tasks: [{
+				id: "194FA945F9DE2568"
+				item: { count: 1, id: "aeroworks:control_stand" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "2D81F5C0AB857599"
+			tasks: [{
+				id: "45DC1E0BB9C3DB87"
+				item: { count: 1, id: "aeroworks:joystick_module" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "621C3B87883EDD6E"
+			tasks: [{
+				id: "1B0A2778E0C88DAB"
+				item: { count: 1, id: "aeroworks:yoke_module" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "0E27C6799EC1CE13"
+			tasks: [{
+				id: "2835B18FA982728F"
+				item: { count: 1, id: "aeroworks:throttle_quadrant_module" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "572ADB75B3EB1410"
+			tasks: [{
+				id: "5A82E456F5C57A70"
+				item: { count: 1, id: "aeroworks:pedal_module" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			id: "4C06F62F002076A4"
+			tasks: [{
+				id: "3ED379BD20FD0CBF"
+				item: { count: 1, id: "aeroworks:button_keypad_module" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "2E9C179B6A868860"
+			tasks: [{
+				id: "062C6C348D7EEFF4"
+				item: { count: 1, id: "aeroworks:mechanical_servo" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "6E039E9CC04CC255"
+			tasks: [{
+				id: "359C1213EBCFFC7D"
+				item: { count: 1, id: "aeroworks:stepper_servo" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "0BAF43D6AE81DE99"
+			tasks: [{
+				id: "1D6CA908B7186A70"
+				item: { count: 1, id: "aeroworks:gyroscope" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+	]
+}

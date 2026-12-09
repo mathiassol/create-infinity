@@ -1,0 +1,109 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_astronautics"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "createastronautics:solid_rocket_booster"
+	}
+	id: "6A21F513E283473D"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createastronautics:brass_space_suit_helmet"
+			}
+			id: "4437935BD8649372"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "38500CFD8D52A1A1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "69269B00E90AD15E"
+			tasks: [{
+				id: "78799933FFC0FDE7"
+				item: { count: 1, id: "createastronautics:solid_rocket_booster" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "088B7AAF7C3E387B"
+			tasks: [{
+				id: "1FD0877C8AF8B726"
+				item: { count: 1, id: "createastronautics:brass_space_suit_helmet" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "2B2C4A6AFDFFD9DB"
+			tasks: [{
+				id: "3D9E136E11F4BA5F"
+				item: { count: 1, id: "createastronautics:oxygen_fan" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "0EF5217B6D9AC3A9"
+			tasks: [{
+				id: "26177EA814A367E8"
+				item: { count: 1, id: "createastronautics:oxygen_detector" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "0659C3417F46C003"
+			tasks: [{
+				id: "05A9CB8DE614EA77"
+				item: { count: 1, id: "createastronautics:titanium_vent" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			id: "0C468FE1B3922683"
+			tasks: [{
+				id: "345D1E235BB9B7D6"
+				item: { count: 1, id: "createastronautics:docking_packager" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "6398869CE18D8577"
+			tasks: [{
+				id: "43D158709B07DBC4"
+				item: { count: 1, id: "createastronautics:redstone_regulator" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+		{
+			id: "0B5728434D70B006"
+			tasks: [{
+				id: "4EE055574DC256D7"
+				item: { count: 1, id: "createastronautics:titanium_ingot" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.0d
+		}
+	]
+}

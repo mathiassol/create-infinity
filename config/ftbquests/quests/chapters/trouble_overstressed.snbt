@@ -1,0 +1,78 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trouble_overstressed"
+	group: "5DC9735D2CCB2A5F"
+	icon: {
+		id: "create:stressometer"
+	}
+	id: "0ADC79F44A391FDC"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:goggles"
+			}
+			id: "68549A2DCADCDF04"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "70AF000C520F663B"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:rotation_speed_controller"
+			}
+			id: "70915A23AB796B25"
+			shape: "diamond"
+			tasks: [{
+				id: "072F6E2529B20D6F"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "494663DFBFD8F0A8"
+			shape: "diamond"
+			tasks: [{
+				id: "34E87D73B5951817"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:clutch"
+			}
+			id: "35360173C45FC871"
+			shape: "diamond"
+			tasks: [{
+				id: "545B20698E9D4001"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "464723D871D52BA5"
+			tasks: [{
+				id: "3109025E6C03A1A6"
+				item: { count: 1, id: "create:stressometer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

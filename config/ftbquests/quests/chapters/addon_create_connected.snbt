@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_create_connected"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "create_connected:kinetic_battery"
+	}
+	id: "107AFBD9E673ED6D"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "45BB12C1C16CB0A3"
+			tasks: [{
+				id: "29D7B159551C4B18"
+				item: { count: 1, id: "create_connected:kinetic_battery" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "42ECD75CB318B340"
+			tasks: [{
+				id: "6E3BC4ACBD7EF021"
+				item: { count: 1, id: "create_connected:kinetic_bridge" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "1B0874398EE7F48E"
+			tasks: [{
+				id: "4F48B950B078B5B8"
+				item: { count: 1, id: "create_connected:overstress_clutch" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "74F67F50EEECD77B"
+			tasks: [{
+				id: "3E0891ACD2B176D2"
+				item: { count: 1, id: "create_connected:brake" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "3F7BE98A8C0B0C9D"
+			tasks: [{
+				id: "3A80D2425ED835CF"
+				item: { count: 1, id: "create_connected:brass_gearbox" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "2995267065E0C037"
+			tasks: [{
+				id: "146B31B6EAAAC4A3"
+				item: { count: 1, id: "create_connected:six_way_gearbox" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "7C694E9072DCF75A"
+			tasks: [{
+				id: "4563D9DE000EBDB7"
+				item: { count: 1, id: "create_connected:centrifugal_clutch" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "1F34A94EB889F961"
+			tasks: [{
+				id: "50E6A4815A09119A"
+				item: { count: 1, id: "create_connected:crank_wheel" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "33A00EC01330E9F3"
+			tasks: [{
+				id: "6C079FACD1FF285D"
+				item: { count: 1, id: "create_connected:brass_chute" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "18D4390365605AD5"
+			tasks: [{
+				id: "3F189BBF83434B41"
+				item: { count: 1, id: "create_connected:inventory_bridge" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "1BD8C8180348E4E8"
+			tasks: [{
+				id: "5FF67BFDC8A380C8"
+				item: { count: 1, id: "create_connected:linked_transmitter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "399D9AD269F15484"
+			tasks: [{
+				id: "2E3666FCB6797A3B"
+				item: { count: 1, id: "create_connected:sequenced_pulse_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			id: "4DE3005B8F3DCBB1"
+			tasks: [{
+				id: "789D980E1F4E9565"
+				item: { count: 1, id: "create_connected:copycat_slab" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+	]
+}

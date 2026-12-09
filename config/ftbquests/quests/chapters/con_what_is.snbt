@@ -1,0 +1,39 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "con_what_is"
+	group: "07D4BF4904F08BAD"
+	icon: {
+		id: "create:super_glue"
+	}
+	id: "44C95225F51EB82E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:mechanical_piston"
+			}
+			id: "148821099715EF52"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0290D91A06E2331D"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "5508D185E92DFE69"
+			tasks: [{
+				id: "34A76118F462870F"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+	]
+}

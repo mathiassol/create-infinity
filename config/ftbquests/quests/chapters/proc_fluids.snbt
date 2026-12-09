@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "proc_fluids"
+	group: "61631636C2DF57D7"
+	icon: {
+		id: "create:fluid_pipe"
+	}
+	id: "05B46EE64E59FFA5"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "544885FBA9D8398D"
+			tasks: [{
+				id: "01CC990F98DCE3D1"
+				item: { count: 1, id: "create:fluid_pipe" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "103D3EA286EFD1F9"
+			tasks: [{
+				id: "3D285D5C45C4E107"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "20D45DE41BC00A2A"
+			tasks: [{
+				id: "7CBE993C56CEBD5F"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3671B0B013D88C07"
+			tasks: [{
+				id: "47E087D899F6CF81"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3934C7FE6E425DD4"
+			tasks: [{
+				id: "58D68E46976C3217"
+				item: { count: 1, id: "create:item_drain" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "3BC428D4BEAB4EC3"
+			tasks: [{
+				id: "2236A64482DEBEB6"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "7A47213ACE51B654"
+			tasks: [{
+				id: "49F445B024161CE1"
+				item: { count: 1, id: "create:smart_fluid_pipe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "1EB5D9268D1A1E62"
+			tasks: [{
+				id: "3B0B5176F7C563CD"
+				item: { count: 1, id: "create:fluid_valve" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

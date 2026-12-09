@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_landing_storage"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "simulated:docking_connector"
+	}
+	id: "627324F6572CCC5C"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "7E05E4ADB8EE2F5A"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "54531B92F7AAF0D8"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "6F097773F6E1B8C2"
+			shape: "diamond"
+			tasks: [{
+				id: "6CB977D8E76A5AD7"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "419B6C27EE04A31E"
+			tasks: [{
+				id: "35372D06BAEDF0BB"
+				item: { count: 1, id: "simulated:docking_connector" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "40DF1CD6962FD74F"
+			tasks: [{
+				id: "16C3391EACBD9EB0"
+				item: { count: 1, id: "simulated:rope_winch" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "2711A9EAF807E5EC"
+			tasks: [{
+				id: "74A16792681686FB"
+				item: { count: 1, id: "simulated:rope_connector" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "141374D43B41FCA5"
+			tasks: [{
+				id: "6E64D1C7DC3EAE9B"
+				item: { count: 1, id: "simulated:rope_coupling" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "0C2A3FA3AB2312D8"
+			tasks: [{
+				id: "3D9B9BD7D945A2F8"
+				item: { count: 1, id: "simulated:iron_handle" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "0C8FCB9AC1BE3F4F"
+			tasks: [{
+				id: "315170F4FE496A1F"
+				item: { count: 1, id: "simulated:plunger_launcher" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "15A6697C030CA442"
+			tasks: [{
+				id: "3CB9373FC05AD1E7"
+				item: { count: 1, id: "create:schematic_and_quill" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+	]
+}

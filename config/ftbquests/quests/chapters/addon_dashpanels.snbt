@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_dashpanels"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "dashpanels:control_panel"
+	}
+	id: "4542AB6514F97921"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4F35E24CE1CF7C32"
+			tasks: [{
+				id: "07FBB21528BDD37A"
+				item: { count: 1, id: "dashpanels:control_panel" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "4D61F6EFD629F97F"
+			tasks: [{
+				id: "2FCAA6776998E4A9"
+				item: { count: 1, id: "dashpanels:switch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "420843D4E555C435"
+			tasks: [{
+				id: "57288E9B8734F6CA"
+				item: { count: 1, id: "dashpanels:indicator_bulb" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "00A72E6CB0F63BB6"
+			tasks: [{
+				id: "0D7B73A58501665A"
+				item: { count: 1, id: "dashpanels:panel_link" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "19EC56C548CCCDB2"
+			tasks: [{
+				id: "2E1BAD8D74A438A9"
+				item: { count: 1, id: "dashpanels:paint_brush" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

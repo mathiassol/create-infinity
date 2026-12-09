@@ -1,0 +1,109 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_loconautics"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "loconautics:bearing_axle"
+	}
+	id: "6D3A10D00AA0B7E7"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:controls"
+			}
+			id: "26C5875A7C69A9C5"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6E02299912C32679"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "69D2F66934588FD9"
+			tasks: [{
+				id: "0BF695C6377E7197"
+				item: { count: 1, id: "loconautics:bearing_axle" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "3CEA7E82CCF0DCB9"
+			tasks: [{
+				id: "6B9700831FF2D481"
+				item: { count: 1, id: "loconautics:red_analog_controller" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "0C99DB8A838C7284"
+			tasks: [{
+				id: "06F268FD95205E45"
+				item: { count: 1, id: "loconautics:knuckle" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "38FD1967EFC791D5"
+			tasks: [{
+				id: "3E0DE0B65F6ED2E3"
+				item: { count: 1, id: "loconautics:red_small_combustion_engine" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "3205EE8641436599"
+			tasks: [{
+				id: "1CE939E2AB194F4B"
+				item: { count: 1, id: "loconautics:boiler_bogey" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "0207E8DA7CC33873"
+			tasks: [{
+				id: "3607C23B3A39B7E6"
+				item: { count: 1, id: "loconautics:locomotive_gauge" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "044F8C3617C9FA12"
+			tasks: [{
+				id: "7D2F5E6471769324"
+				item: { count: 1, id: "loconautics:hose_winch" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "36F5CB73240E13D5"
+			tasks: [{
+				id: "682E8D18D95B9954"
+				item: { count: 1, id: "loconautics:transmission" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

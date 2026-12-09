@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_enchantment_industry"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "74E4C5323EAF4232"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "464DDAA1AA4BA5C0"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6B23A5C2B4949144"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "440E4342983387BB"
+			tasks: [{
+				id: "7DEF14EF07BCB5F8"
+				item: { count: 1, id: "create_enchantment_industry:experience_hatch" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "57CDF095FD9AC107"
+			tasks: [{
+				id: "50C2AD48AC3D738D"
+				item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "02418D197272F44C"
+			tasks: [{
+				id: "4F7FA868AEEF3886"
+				item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "7E869A00E54D40C2"
+			tasks: [{
+				id: "6DF9976F3DBC1476"
+				item: { count: 1, id: "create_enchantment_industry:blaze_forger" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "7C8F196817BA46B3"
+			tasks: [{
+				id: "0DAAF0CAE647D3D2"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "41AB261D0182A03A"
+			tasks: [{
+				id: "7E93D90EBA2F6013"
+				item: { count: 1, id: "create_enchantment_industry:enchanting_template" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "7B35CC4CDB765814"
+			tasks: [{
+				id: "251B57174655866E"
+				item: { count: 1, id: "create_enchantment_industry:experience_lantern" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+	]
+}

@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_design_n_decor"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "dndecor:industrial_boiler"
+	}
+	id: "1B0F478ADD2292E1"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "03C7D53E8D94F09F"
+			tasks: [{
+				id: "5EE0D191CC43B103"
+				item: { count: 1, id: "dndecor:industrial_boiler" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "5F3A15F8EC8BA873"
+			tasks: [{
+				id: "58905DFAF0417026"
+				item: { count: 1, id: "dndecor:andesite_frontlight" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "0A2C66C5C9B68866"
+			tasks: [{
+				id: "3B0E0C2B69F828A9"
+				item: { count: 1, id: "dndecor:large_metal_girder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6D3977E4058005B7"
+			tasks: [{
+				id: "660DCA07952B4C76"
+				item: { count: 1, id: "dndecor:container" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3E50118376F8B512"
+			tasks: [{
+				id: "0076DFDAD75836FE"
+				item: { count: 1, id: "dndecor:industrial_floor" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_things_misc"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "create_things_and_misc:spout_gun"
+	}
+	id: "09C5FB1E4A14393E"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0E14F00C7103A3E5"
+			tasks: [{
+				id: "1C197386F9B561F7"
+				item: { count: 1, id: "create_things_and_misc:spout_gun" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "4512F86C3B09BD02"
+			tasks: [{
+				id: "61A265FAE85C29BE"
+				item: { count: 1, id: "create_things_and_misc:sprinkler" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "4A6D1680CCB74A56"
+			tasks: [{
+				id: "4E8C393A7CD01A02"
+				item: { count: 1, id: "create_things_and_misc:sticky_launcher" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "6627F0F35641EE17"
+			tasks: [{
+				id: "31E0DB25F239A366"
+				item: { count: 1, id: "create_things_and_misc:card_reader" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "506EBB33325F4368"
+			tasks: [{
+				id: "0AF1D974E9503F47"
+				item: { count: 1, id: "create_things_and_misc:mending_rune" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "1EEFB7F3A5341FA7"
+			tasks: [{
+				id: "17697F09DEBCC37E"
+				item: { count: 1, id: "create_things_and_misc:radar" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "52842677E8E91025"
+			tasks: [{
+				id: "1B7B04E982FCC2E9"
+				item: { count: 1, id: "create_things_and_misc:train_stop" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "2A86D293DC8BE67F"
+			tasks: [{
+				id: "3326F8C4936D66B7"
+				item: { count: 1, id: "create_things_and_misc:oak_sail" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+	]
+}

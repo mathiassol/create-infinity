@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_rope_launcher"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "create_aeronautics_throwable_rope_connector:throwable_rope_connector"
+	}
+	id: "5090BDCFE279FD28"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "23D83543EF88AD0F"
+			tasks: [{
+				id: "0C31F9A45FC38180"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:throwable_rope_connector" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "4FE9D1F880CE0D59"
+			tasks: [{
+				id: "61454605E4DC7C7F"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:rope_connector_launcher" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "48ADFB653E181D15"
+			tasks: [{
+				id: "09890DDED68BCD9C"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:mounted_rope_launcher" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

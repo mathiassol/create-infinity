@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_depots"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:depot"
+	}
+	id: "14F64A4CECFDF7B2"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2E65DA47089C871A"
+			tasks: [{
+				id: "141EE2D006F7B3DE"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "612E4688536F872D"
+			tasks: [{
+				id: "59E3806F977B6F12"
+				item: { count: 1, id: "create:weighted_ejector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6DF7F96A980BB540"
+			tasks: [{
+				id: "5A66163BD73C8356"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_propulsion"
+	group: "0F50466A5940501F"
+	icon: {
+		id: "createpropulsion:thruster"
+	}
+	id: "418F538B05B1A118"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "061912E285D9F3F8"
+			tasks: [{
+				id: "1612400173FAFB36"
+				item: { count: 1, id: "createpropulsion:thruster" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "7F73DDD04DBA514A"
+			tasks: [{
+				id: "544B5689D1DBE4F2"
+				item: { count: 1, id: "createpropulsion:pine_resin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "501531B52576B4C1"
+			tasks: [{
+				id: "67EA8CCCE5414675"
+				item: { count: 1, id: "createpropulsion:solid_fuel_thruster" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3743945350D52EBE"
+			tasks: [{
+				id: "1ECB5A3F80DBDC65"
+				item: { count: 1, id: "createpropulsion:single_rcs_thruster" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "205D9A00AF81A1A8"
+			tasks: [{
+				id: "4A3C210490614D02"
+				item: { count: 1, id: "createpropulsion:rcs_thruster" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "424FEC0D1AEDD54D"
+			tasks: [{
+				id: "1E754D034A071E6C"
+				item: { count: 1, id: "createpropulsion:ion_thruster" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "4630613F56146398"
+			tasks: [{
+				id: "27F0AF6952FDAB36"
+				item: { count: 1, id: "createpropulsion:vector_thruster" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "6743477E366B2ED4"
+			tasks: [{
+				id: "7DC0F53F696E0CE3"
+				item: { count: 1, id: "createpropulsion:liquid_vector_thruster" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "7655F7DED553E180"
+			tasks: [{
+				id: "62D125FA8C82F1C6"
+				item: { count: 1, id: "createpropulsion:vector_core" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "05EBDCA850C63A56"
+			tasks: [{
+				id: "288F9F524619D61F"
+				item: { count: 1, id: "createpropulsion:hush_kit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "184933A62ED34CB2"
+			tasks: [{
+				id: "0B75498195A4D516"
+				item: { count: 1, id: "createpropulsion:copycat_wing" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "65FE6AAB3FDA910F"
+			tasks: [{
+				id: "521796CABF662A32"
+				item: { count: 1, id: "createpropulsion:symmetric_copycat_wing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "1A4A8717953E6401"
+			tasks: [{
+				id: "751CA5861C0E2DF2"
+				item: { count: 1, id: "createpropulsion:stirling_engine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "4D447A02F2F1FA21"
+			tasks: [{
+				id: "1C4BF5773E783C99"
+				item: { count: 1, id: "createpropulsion:solid_burner" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			id: "1148C11ABBCC46A9"
+			tasks: [{
+				id: "33EF6B3EA9FFDF03"
+				item: { count: 1, id: "createpropulsion:liquid_burner" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "6F5F413481144D0F"
+			tasks: [{
+				id: "497EC75982FB072B"
+				item: { count: 1, id: "createpropulsion:platinum_ingot" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 7.5d
+		}
+		{
+			id: "5A4AF0604E2D7CEA"
+			tasks: [{
+				id: "5C2857611E8D99FD"
+				item: { count: 1, id: "createpropulsion:platinum_fluid_tank" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 7.5d
+		}
+		{
+			id: "4F9AEFDBB47C0262"
+			tasks: [{
+				id: "72D270BFE192FED4"
+				item: { count: 1, id: "createpropulsion:redstone_transmission" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 7.5d
+		}
+		{
+			id: "236AFA319DFCAA6D"
+			tasks: [{
+				id: "022E6C74763F4888"
+				item: { count: 1, id: "createpropulsion:lidar" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 7.5d
+		}
+		{
+			id: "4D7BEEF6573BF31A"
+			tasks: [{
+				id: "7D52F101DC36E050"
+				item: { count: 1, id: "createpropulsion:cable_relay" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 7.5d
+		}
+		{
+			id: "538090808E96BC17"
+			tasks: [{
+				id: "74C47D94DB579DD3"
+				item: { count: 1, id: "createpropulsion:hydropump" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 7.5d
+		}
+	]
+}

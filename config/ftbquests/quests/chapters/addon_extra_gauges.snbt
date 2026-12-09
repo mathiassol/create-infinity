@@ -1,0 +1,89 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_extra_gauges"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "extra_gauges:logic_gauge"
+	}
+	id: "394E6909B4500601"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:factory_gauge"
+			}
+			id: "543BEA1509496A46"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "76AFF9B71C597F13"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			id: "1162F6F13FB4C880"
+			tasks: [{
+				id: "1CCFCB3134210EC1"
+				item: { count: 1, id: "extra_gauges:logic_gauge" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "58FBB8C3CB05957D"
+			tasks: [{
+				id: "3FB41EFE0B734AD9"
+				item: { count: 1, id: "extra_gauges:integer_gauge" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "358ACD9160376EE2"
+			tasks: [{
+				id: "3F364459D7120C35"
+				item: { count: 1, id: "extra_gauges:counter_gauge" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "481BD1D1B644F9A9"
+			tasks: [{
+				id: "189EF317FEA82BB1"
+				item: { count: 1, id: "extra_gauges:passive_gauge" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "0ED7474500B6828E"
+			tasks: [{
+				id: "20C0B5B69B0A1813"
+				item: { count: 1, id: "extra_gauges:string_gauge" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "422DF3FA800C7BEC"
+			tasks: [{
+				id: "2C784B71221D9DDC"
+				item: { count: 1, id: "extra_gauges:linked_lever" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

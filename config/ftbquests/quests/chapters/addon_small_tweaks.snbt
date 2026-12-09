@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_small_tweaks"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "create:basin"
+	}
+	id: "1C70A4E36C92FEF1"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:tuff"
+			}
+			id: "5FC2DC445C65615B"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "295E0E3FE3BF9BF8"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "1B868FADCB0BE619"
+			shape: "diamond"
+			tasks: [{
+				id: "5F08634E0C95A73E"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:track"
+			}
+			id: "0168AEFAD5F0107C"
+			shape: "diamond"
+			tasks: [{
+				id: "570D1FF09E4480A2"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:railway_casing"
+			}
+			id: "7249E2E0D1EFDED8"
+			shape: "diamond"
+			tasks: [{
+				id: "5285BEAA958BC5FE"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_lift"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "aeronautics:adjustable_burner"
+	}
+	id: "745C837E17ADE94A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "3835874AA12DF86E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "38923C0D67C6C38C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F9C0E070096529B"
+			tasks: [{
+				id: "626E1CD4C923D137"
+				item: { count: 1, id: "aeronautics:white_envelope" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "5B1432E183E7A791"
+			tasks: [{
+				id: "266237E0FC110C36"
+				item: { count: 1, id: "aeronautics:adjustable_burner" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "15207B204D8B096D"
+			tasks: [{
+				id: "4D1283E9465510B0"
+				item: { count: 1, id: "aeronautics:steam_vent" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "397170B5F395A67C"
+			tasks: [{
+				id: "6C912761948F83DB"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "aeronautics:levitite"
+			}
+			id: "7F1C74D62359E13C"
+			shape: "diamond"
+			tasks: [{
+				id: "16FA9E29C41853B4"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "3FCBADFCC6A2D756"
+			tasks: [{
+				id: "6CFBDEA58FD87068"
+				item: { count: 1, id: "aeronautics:end_stone_powder" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+	]
+}

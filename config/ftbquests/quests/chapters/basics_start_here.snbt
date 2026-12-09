@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "basics_start_here"
+	group: "4C4D05D6062CA5CA"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "1F41EB7EBD5761A9"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "5F870C9918073FDF"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7A8B59023270385B"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:goggles"
+			}
+			id: "6E3A2F1039F92016"
+			shape: "diamond"
+			tasks: [{
+				id: "260A50B1A564F0F1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "01BBBAF619CE93B4"
+			shape: "diamond"
+			tasks: [{
+				id: "7FB0DDEC1E717A5A"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "73FDB04AE6F90F22"
+			tasks: [{
+				id: "3C500BABF79FDBF1"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "582DE25B746FC1EF"
+			tasks: [{
+				id: "6EF2EA37794BD5D2"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "42011F72E344DA2D"
+			tasks: [{
+				id: "41F7DCC4252B2695"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "12B6B05BE0E875F3"
+			tasks: [{
+				id: "155457F70C16CC56"
+				item: { count: 1, id: "create:zinc_ingot" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+	]
+}

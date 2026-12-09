@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_vaults"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:item_vault"
+	}
+	id: "363671B085D4D3B4"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4B276CF3BBA687C9"
+			tasks: [{
+				id: "73616E7F01BD5A92"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "25D04E92C52EF9B6"
+			tasks: [{
+				id: "15EB9202E89DA7B6"
+				item: { count: 1, id: "create:item_hatch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "147C9E0F5DBABEDF"
+			tasks: [{
+				id: "3C75A97873E1EB51"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

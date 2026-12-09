@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_more_girder"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "createmoregirder:brass_beam"
+	}
+	id: "76B0EE6B836953F1"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6610E2B9FB737F14"
+			tasks: [{
+				id: "6283BAD2D1EAA1D5"
+				item: { count: 1, id: "createmoregirder:brass_beam" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "5C3B227A5C83B293"
+			tasks: [{
+				id: "1F2563CDFD7B0032"
+				item: { count: 1, id: "createmoregirder:iron_truss" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "723F35E8A0CDB74E"
+			tasks: [{
+				id: "067280A05D68A110"
+				item: { count: 1, id: "createmoregirder:brass_bracket" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

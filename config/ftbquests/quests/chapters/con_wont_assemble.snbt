@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "con_wont_assemble"
+	group: "07D4BF4904F08BAD"
+	icon: {
+		id: "minecraft:barrier"
+	}
+	id: "3FD1D19C38528A7A"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:wrench"
+			}
+			id: "60C7CF32D9F4EE33"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "11137CD305A7F8C3"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:super_glue"
+			}
+			id: "00ED93E3A30EB168"
+			shape: "diamond"
+			tasks: [{
+				id: "05DF3B925A5E2FDD"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:mechanical_piston"
+			}
+			id: "232FA423A2A1B6F5"
+			shape: "diamond"
+			tasks: [{
+				id: "1BCB8E5B224281C3"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:gearshift"
+			}
+			id: "5FA4E72A21FA6860"
+			shape: "diamond"
+			tasks: [{
+				id: "364CEF20C4F9E368"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+	]
+}

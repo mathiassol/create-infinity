@@ -1,0 +1,88 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_bits_n_bobs"
+	group: "0914547B5CEF32E4"
+	icon: {
+		id: "bits_n_bobs:chain_pulley"
+	}
+	id: "5727790B5B1681F3"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7FB3453F07AE4E7D"
+			tasks: [{
+				id: "61AC5A3CADBF553D"
+				item: { count: 1, id: "bits_n_bobs:chain_pulley" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "33E80ABA286E2D39"
+			shape: "diamond"
+			tasks: [{
+				id: "68F2911A48ECEA78"
+				type: "checkmark"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "109D03E1A17E03AC"
+			tasks: [{
+				id: "25E0775EA0260365"
+				item: { count: 1, id: "bits_n_bobs:flywheel_bearing" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "50D4FFA2D0EBD8A6"
+			tasks: [{
+				id: "7BFE3C2898E0B327"
+				item: { count: 1, id: "bits_n_bobs:girder_strut" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			id: "0EE1E333A37D14C8"
+			tasks: [{
+				id: "00E803139B9FCB04"
+				item: { count: 1, id: "bits_n_bobs:large_nixie_tube" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			id: "12835737D041BDD9"
+			tasks: [{
+				id: "3005FEBF466A9ABE"
+				item: { count: 1, id: "bits_n_bobs:headlamp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "17010574BCEFF541"
+			tasks: [{
+				id: "15935322FBA655F7"
+				item: { count: 1, id: "bits_n_bobs:industrial_truss" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

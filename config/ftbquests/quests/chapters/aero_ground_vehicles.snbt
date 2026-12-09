@@ -1,0 +1,85 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aero_ground_vehicles"
+	group: "49E530EE147721C7"
+	icon: {
+		id: "offroad:wheel_mount"
+	}
+	id: "3A0AE5BF99006C63"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "690708E52228003C"
+			tasks: [{
+				id: "1B36D5F2D92797A7"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "4BCA4B50C9F81A2A"
+			tasks: [{
+				id: "62EAA4E399BAB5EB"
+				item: { count: 1, id: "offroad:tire" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "56F4222A4BB3FF4F"
+			tasks: [{
+				id: "5344986CB56D90E6"
+				item: { count: 1, id: "offroad:small_tire" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6BBDEDC95720C143"
+			tasks: [{
+				id: "5F954B13A001050C"
+				item: { count: 1, id: "offroad:large_tire" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "2D6D954558E2B743"
+			tasks: [{
+				id: "4ED43ECA2FB28BE0"
+				item: { count: 1, id: "offroad:monstrous_tire" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "70A5B7F5BC3CE822"
+			tasks: [{
+				id: "63B54B5FB5F7718D"
+				item: { count: 1, id: "offroad:borehead_bearing" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "2EA82F37E185135F"
+			tasks: [{
+				id: "3DDA4914FF0E1038"
+				item: { count: 1, id: "offroad:rockcutting_wheel" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+	]
+}

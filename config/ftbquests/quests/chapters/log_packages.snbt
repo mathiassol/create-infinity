@@ -1,0 +1,109 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_packages"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:packager"
+	}
+	id: "05083F06DE307469"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:cardboard"
+			}
+			id: "72BD1CD1C71A3815"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6817F1A1C279D322"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E21C24BD6B1DB07"
+			tasks: [{
+				id: "76E8E690702AB0EC"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			id: "74403E15C0D15DAD"
+			tasks: [{
+				id: "0AE4BB7C213A7FBB"
+				item: { count: 1, id: "create:package_filter" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "390DFEB39618C900"
+			tasks: [{
+				id: "2A964A5DCE92A2E0"
+				item: { count: 1, id: "create:chain_conveyor" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			id: "5957F55267E9E825"
+			tasks: [{
+				id: "0E347D506593ACA5"
+				item: { count: 1, id: "create:package_frogport" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			id: "21B3F6D8ACDF49BE"
+			tasks: [{
+				id: "5E64E7BE7CCC2EA1"
+				item: { count: 1, id: "create:stock_link" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			id: "0A4B3C742675A3A3"
+			tasks: [{
+				id: "048D6CD5818389D0"
+				item: { count: 1, id: "create:stock_ticker" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			id: "75D4693C1CD852EA"
+			tasks: [{
+				id: "348859BC7B4BEFB8"
+				item: { count: 1, id: "create:redstone_requester" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+		{
+			id: "52BFBF9FD4135E78"
+			tasks: [{
+				id: "1CA36F65F2ECC78B"
+				item: { count: 1, id: "create:factory_gauge" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.0d
+		}
+	]
+}

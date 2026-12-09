@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "addon_vibrant_vaults"
+	group: "4B7A1209E9843CA8"
+	icon: {
+		id: "create_vibrant_vaults:vertical_item_vault"
+	}
+	id: "0FC07F12411F2B46"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "50714CF47FFEC0B5"
+			tasks: [{
+				id: "2AD8CF29E9C682BA"
+				item: { count: 1, id: "create_vibrant_vaults:vertical_item_vault" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "56F3E280E6093734"
+			tasks: [{
+				id: "75830A59589144BE"
+				item: { count: 1, id: "create_vibrant_vaults:shipping_container" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "585E0076B1DD95B8"
+			tasks: [{
+				id: "48A7617CC1C66BFF"
+				item: { count: 1, id: "create_vibrant_vaults:basic_shipping_container" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

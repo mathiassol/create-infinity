@@ -1,0 +1,13 @@
+{
+	chapter_groups: [
+		{ icon: { id: "create:cogwheel" }, id: "4C4D05D6062CA5CA" }
+		{ icon: { id: "create:mechanical_press" }, id: "61631636C2DF57D7" }
+		{ icon: { id: "create:belt_connector" }, id: "24F881DF0738290B" }
+		{ icon: { id: "create:mechanical_bearing" }, id: "07D4BF4904F08BAD" }
+		{ icon: { id: "aeronautics:wooden_propeller" }, id: "49E530EE147721C7" }
+		{ icon: { id: "createpropulsion:thruster" }, id: "0F50466A5940501F" }
+		{ icon: { id: "createaddition:electric_motor" }, id: "0914547B5CEF32E4" }
+		{ icon: { id: "createdeco:brass_catwalk" }, id: "4B7A1209E9843CA8" }
+		{ icon: { id: "minecraft:barrier" }, id: "5DC9735D2CCB2A5F" }
+	]
+}

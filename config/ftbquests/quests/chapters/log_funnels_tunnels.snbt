@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "log_funnels_tunnels"
+	group: "24F881DF0738290B"
+	icon: {
+		id: "create:brass_funnel"
+	}
+	id: "073BE1432F9E5DBA"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0A00803CD1FBF9AF"
+			tasks: [{
+				id: "08EF8B7427F10B0B"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			id: "081C9D523F1C58E4"
+			tasks: [{
+				id: "46B34CF524C9F916"
+				item: { count: 1, id: "create:brass_funnel" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			id: "2EF9D1B1C148C8C2"
+			tasks: [{
+				id: "02DD13A8C3D6AB82"
+				item: { count: 1, id: "create:andesite_tunnel" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			id: "775E385CABED001A"
+			tasks: [{
+				id: "56B354134228B9B3"
+				item: { count: 1, id: "create:brass_tunnel" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 2.5d
+		}
+	]
+}
