@@ -391,21 +391,6 @@
       "server": "optional"
     },
     {
-      "path": "mods/cloud_tweaks+1.21-0.4.1-neoforge.jar",
-      "title": "Cloud Tweaks",
-      "slug": "cloud_tweaks",
-      "projectId": "3VF0kOsp",
-      "versionId": "oLdRl6XY",
-      "version": "0.4.1+1.21",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/3VF0kOsp/versions/oLdRl6XY/cloud_tweaks%2B1.21-0.4.1-neoforge.jar",
-      "size": 727838,
-      "sha1": "65005a2a34824de988afed6b9b207a412b2ccfd7",
-      "sha512": "958055cfd26cd477af2e63f8c0e528a01c0e016099ea80b78131fde91acd107ecb42f4fb0452f0efb0c25c89a5b022a2c9453eea8032008304f91ade6528d141",
-      "client": "required",
-      "server": "unsupported"
-    },
-    {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
       "title": "Clumps",
       "slug": "clumps",
@@ -676,12 +661,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.24.jar",
-      "title": "createastronautics-0.4.24",
+      "path": "mods/createastronautics-0.4.25.jar",
+      "title": "createastronautics-0.4.25",
       "source": "repo",
-      "size": 1749369,
-      "sha1": "6ef7949b77239f56e6988f91ca8f56a7553eecfe",
-      "sha512": "30607c70eb5b63637d1bd84baf3963546d2fcce62260f8b42141bb4d755500fca5a3eca1e9eafb5b4364a8df5a1823cd251d4d588f74ccc1a88306588be1169f",
+      "size": 1749353,
+      "sha1": "581dc33e5b6cbd72f34663b9533f8d53dabfbb28",
+      "sha512": "d3228074688c7cbef51e0ee631f33cafc3856ac0b05e87c8c283a2d25f29984be36e20769742b3bcedf1f1b2b00b8f64dde6a51010eba93ffe99c6f3444f58ea",
       "client": "required",
       "server": "required"
     },
