@@ -661,12 +661,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.27.jar",
-      "title": "createastronautics-0.4.27",
+      "path": "mods/createastronautics-0.4.32.jar",
+      "title": "createastronautics-0.4.32",
       "source": "repo",
-      "size": 1759029,
-      "sha1": "958a4be00420671636e2644e61cd04081cbada85",
-      "sha512": "08ab229509817845d792621b58f612f2228c67ad001f384bd74484af94122aeeca774321132d5c820ab20d83b704f032bf7466311962967404712e6d7accdd63",
+      "size": 1765340,
+      "sha1": "14364bf9bc4bc17ce410101a9e6cc7afa1e2436b",
+      "sha512": "622c112e3c4f838ed91f17e165142cf7148c34b2d7b816e6916b2038a39f267ffd65be833b5cdf30852c6477ac204a7b25ed89107950ca9ace3bdf07cbaf3404",
       "client": "required",
       "server": "required"
     },
@@ -956,17 +956,17 @@
       "server": "unsupported"
     },
     {
-      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "path": "mods/DistantHorizons-3.4.1-1.21.1.jar",
       "title": "Distant Horizons",
       "slug": "distanthorizons",
       "projectId": "uCdwusMi",
-      "versionId": "NDESCE0g",
-      "version": "3.4.0-1.21.1",
+      "versionId": "BoqqUsRP",
+      "version": "3.4.1-1.21.1",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "size": 31246038,
-      "sha1": "2975f421a148cc2bee70db15ca97ed2bbde07126",
-      "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+      "size": 30175105,
+      "sha1": "6646ca07ee59ceb2545d3301e396a100401f4537",
+      "sha512": "42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935",
       "client": "optional",
       "server": "optional"
     },
