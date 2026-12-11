@@ -361,6 +361,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/climbable_ropes-2.2.3.jar",
+      "title": "Climbable Ropes for Create Aeronautics",
+      "slug": "create-aeronautics-climbable-rope",
+      "projectId": "jImqv1M5",
+      "versionId": "MQNJGin9",
+      "version": "2.2.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar",
+      "size": 104389,
+      "sha1": "33c67a1602e84f23fc9e54786738b2110df93d27",
+      "sha512": "00c5b40f7fe2f8fe6ddfdb20b93f9ba4c21adc14e3be3f0ba10982c0613862874b2ac00ac4eb421aa2a11e51b99e57db9552ac23f79976954b09efaf30f8a02a",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "title": "Cloth Config API",
       "slug": "cloth-config",
@@ -661,12 +676,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.22.jar",
-      "title": "createastronautics-0.4.22",
+      "path": "mods/createastronautics-0.4.24.jar",
+      "title": "createastronautics-0.4.24",
       "source": "repo",
-      "size": 1743185,
-      "sha1": "eb67e4bb896c51fe19b64a35a3cd6f4903133240",
-      "sha512": "f760d0f8fd23dedae0c268ada27c84259ad4408cb2d96dbc4930ede5daea0bcdf52d35eb7a6b3288de80129e9076e2dfa1fb88c520512727d45e8c380fbcac3d",
+      "size": 1749369,
+      "sha1": "6ef7949b77239f56e6988f91ca8f56a7553eecfe",
+      "sha512": "30607c70eb5b63637d1bd84baf3963546d2fcce62260f8b42141bb4d755500fca5a3eca1e9eafb5b4364a8df5a1823cd251d4d588f74ccc1a88306588be1169f",
       "client": "required",
       "server": "required"
     },
@@ -969,6 +984,16 @@
       "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/droingos_harpoons_continued_1.0.jar",
+      "title": "droingos_harpoons_continued_1.0",
+      "source": "repo",
+      "size": 1163158,
+      "sha1": "fcd9edefcc0e034442b3b162b91b79f6ae1453c3",
+      "sha512": "b20287d7fee23edbbe1fe48bb4418ddbd52f36f9a4186c4e0793a503fe44a36c805bdddaa4218d336e3a25a9e9509d9739a224a032d2b00e1a13b0e3d9839205",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/ec_ad-neoforge-1.21.1-1.0.8.jar",
