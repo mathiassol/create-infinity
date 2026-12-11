@@ -661,12 +661,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.25.jar",
-      "title": "createastronautics-0.4.25",
+      "path": "mods/createastronautics-0.4.27.jar",
+      "title": "createastronautics-0.4.27",
       "source": "repo",
-      "size": 1749353,
-      "sha1": "581dc33e5b6cbd72f34663b9533f8d53dabfbb28",
-      "sha512": "d3228074688c7cbef51e0ee631f33cafc3856ac0b05e87c8c283a2d25f29984be36e20769742b3bcedf1f1b2b00b8f64dde6a51010eba93ffe99c6f3444f58ea",
+      "size": 1759029,
+      "sha1": "958a4be00420671636e2644e61cd04081cbada85",
+      "sha512": "08ab229509817845d792621b58f612f2228c67ad001f384bd74484af94122aeeca774321132d5c820ab20d83b704f032bf7466311962967404712e6d7accdd63",
       "client": "required",
       "server": "required"
     },
