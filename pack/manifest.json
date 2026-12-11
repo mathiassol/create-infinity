@@ -256,6 +256,21 @@
       "server": "required"
     },
     {
+      "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "title": "Brewin' And Chewin'",
+      "slug": "brewin-and-chewin",
+      "projectId": "hIu9KJTT",
+      "versionId": "MbcR48Ou",
+      "version": "4.5.0+1.21.1-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+      "size": 1575450,
+      "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+      "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
       "title": "Concurrent Chunk Management Engine (NeoForge)",
       "slug": "c2me-neoforge",
@@ -941,6 +956,21 @@
       "server": "required"
     },
     {
+      "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+      "title": "Diegesis",
+      "slug": "diegesis-api",
+      "projectId": "pyljrXOa",
+      "versionId": "5jH0ErP4",
+      "version": "1.0.0-beta.24+1.21.1-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/5jH0ErP4/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+      "size": 1924004,
+      "sha1": "80caec5009329b42cb938e66efe20660e872ed02",
+      "sha512": "8a3744a44209c53d10e18fa2136c3bc9516b5ae5fdbbd773816a52cf48ec928e333553e2e3c7939afdf32124bec2e8a426e84b6a9eb817266dfede5e1bf51159",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/diorama-0.13.0+neoforge-1.21.1.jar",
       "title": "Diorama",
       "slug": "diorama-map",
@@ -1411,6 +1441,21 @@
       "server": "required"
     },
     {
+      "path": "mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
+      "title": "Hands-On Delight",
+      "slug": "handson-delight",
+      "projectId": "akw8BJFr",
+      "versionId": "z5FSufgp",
+      "version": "1.9.1+1.21.1-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/z5FSufgp/handson_delight-neoforge-1.21.1-1.9.1.jar",
+      "size": 2191999,
+      "sha1": "fb1930076b0fa4de617a7780ed3e8d7849cf6618",
+      "sha512": "4ca92fb5ca6bdb151c63eac9122b15ada6f4ed2d64cb4fd770f6f916c5d44b229efcbf56d865377487ae083518b99395ec0b8b7da14b7d522fd8bc768470c047",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "title": "ImmediatelyFast",
       "slug": "immediatelyfast",
@@ -1841,17 +1886,17 @@
       "server": "required"
     },
     {
-      "path": "mods/ragdoll_corpse-1.21.1-0.4.0.jar",
+      "path": "mods/ragdoll_corpse-1.21.1-0.3.0.jar",
       "title": "Sable: Ragdoll Corpse",
       "slug": "sable-ragdoll-corpse",
       "projectId": "uetGbPKW",
-      "versionId": "7o7DeIN5",
-      "version": "0.4.0",
+      "versionId": "DwA6a1pT",
+      "version": "0.3.0",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/uetGbPKW/versions/7o7DeIN5/ragdoll_corpse-1.21.1-0.4.0.jar",
-      "size": 886046,
-      "sha1": "0bcdfc1a2b78df7767ae6371042651bb780ad901",
-      "sha512": "611493182032dbdad646ca61df53dfd8dfe0b5a536fe713de48cc71ce4c4c8d07ed24e27634371bed2f309e3df09336ae36f310caa29526e6e814f8c19a2d904",
+      "url": "https://cdn.modrinth.com/data/uetGbPKW/versions/DwA6a1pT/ragdoll_corpse-1.21.1-0.3.0.jar",
+      "size": 885971,
+      "sha1": "de18acfec47517ec51c3d6692e5d5167661da7d4",
+      "sha512": "1a65ea95bbaa171611f57a4ef448064a9f0d8c6a13f2d6ef56c1001ef0df469ff42eb471e3d6d6fe3e23141f57f09fae64cc18175db60e8e32bb792531ff82b4",
       "client": "required",
       "server": "required"
     },
@@ -1901,32 +1946,32 @@
       "server": "required"
     },
     {
-      "path": "mods/sable_player_ragdoll_patch-1.21.1-1.9.2.jar",
+      "path": "mods/sable_player_ragdoll_patch-1.21.1-1.9.1.jar",
       "title": "Sable: Ragdoll - Patch",
       "slug": "sableragdoll-patch",
       "projectId": "4q2Q9rk1",
-      "versionId": "xooVwSQi",
-      "version": "1.9.2",
+      "versionId": "BHDjulA9",
+      "version": "1.9.1",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/4q2Q9rk1/versions/xooVwSQi/sable_player_ragdoll_patch-1.21.1-1.9.2.jar",
-      "size": 143316,
-      "sha1": "a4e40cc644dcf5ffa39063993b65a51183f9663b",
-      "sha512": "1815dd6d514e1f93f1d78b1a885e4c9246fffdae842d5bdb3132355480bc208261459c4f2cd526dc775afec6bdfb6cd2d6068ff7c27106ce138a6879045919ad",
+      "url": "https://cdn.modrinth.com/data/4q2Q9rk1/versions/BHDjulA9/sable_player_ragdoll_patch-1.21.1-1.9.1.jar",
+      "size": 144087,
+      "sha1": "27d49608a81a96c58c600090547b7caefe7fc1be",
+      "sha512": "601ba9decddfcf187a721b832d6483406d5f865ea1522edea50ee7b4eb7d55962620f974ca0c586a347c4fa63f91f0989b147ad78aee3cc5ce4ce7589f98aad2",
       "client": "required",
       "server": "required"
     },
     {
-      "path": "mods/sable_player_ragdoll-1.21.1-0.8.1.jar",
+      "path": "mods/sable_player_ragdoll-1.21.1-0.7.5.jar",
       "title": "Sable: Ragdolls",
       "slug": "sable-ragdolls",
       "projectId": "I3mWDgfy",
-      "versionId": "7VQ9pGev",
-      "version": "0.8.1",
+      "versionId": "CyKh8XSr",
+      "version": "0.7.5",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/I3mWDgfy/versions/7VQ9pGev/sable_player_ragdoll-1.21.1-0.8.1.jar",
-      "size": 1529122,
-      "sha1": "bfb37d0d38b7a1fab249dd4c7b044f80c8aee802",
-      "sha512": "3cb14194cd5fac318cd0933a059442463a6a620926bdccb04d44d81e7c9fb0578f7a95f494f37f9b70ee32fac1e2f18e81203a2acc52f4d264897f1a691f8b85",
+      "url": "https://cdn.modrinth.com/data/I3mWDgfy/versions/CyKh8XSr/sable_player_ragdoll-1.21.1-0.7.5.jar",
+      "size": 1466748,
+      "sha1": "114a953a830673ebfe2af154f5a1ce535fc4d90c",
+      "sha512": "c986f58bc4a4b0d47081e586a9d9c281096abf9c77bcde45f6ae1488e8120e71b79e019d2145ff0a392c5c168f5a8fb2b38907b1f5c6ab9d892622c55dac0ef9",
       "client": "required",
       "server": "required"
     },
@@ -2136,6 +2181,16 @@
       "server": "required"
     },
     {
+      "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "title": "touch_n_motion_neoforge_1.21.1_1.0.5",
+      "source": "repo",
+      "size": 1115913,
+      "sha1": "888c6175492105f4df7be86ad5bc0fb65332064e",
+      "sha512": "2cb1c096b86539550158c2a1b45b57b46fd806428f7388254543e93d10b4ff8f41149cc3204121d69e5911789d91366325f573ec8b5321c5b032fb9dce0488bb",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/tracks_plus-1.0.6b7.jar",
       "title": "Create: Tracks+",
       "slug": "create-tracks-plus",
@@ -2271,12 +2326,12 @@
       "server": "required"
     },
     {
-      "path": "mods/weatherglass-0.6.2-26.3-fabric.jar",
-      "title": "weatherglass-0.6.2-26.3-fabric",
+      "path": "mods/weatherglass-0.6.2-1.21.1-neoforge.jar",
+      "title": "weatherglass-0.6.2-1.21.1-neoforge",
       "source": "repo",
-      "size": 640601,
-      "sha1": "ca93191d21ea50ab921bfbe79f748f94eba3ada1",
-      "sha512": "35b75e36aad1bd59ed166d0be05d6e60f8723887c7d994257610e592822f45c55a993e55252638f6acedc1d8a030f449297a0a99b7bf5af701d370a796cde93e",
+      "size": 616874,
+      "sha1": "3d62931b46a993bfdb58f99e3de1f11530dc5bc4",
+      "sha512": "5c95620c73512355103743625636d5f912aecd95619f4453fd501f6d2141b1067b6d46905e4c77707aadabc1ad39d229761973d44ff280ff36cde16eeb9e8c01",
       "client": "required",
       "server": "required"
     },
