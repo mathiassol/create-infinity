@@ -46,6 +46,21 @@
       "server": "required"
     },
     {
+      "path": "mods/ambush-1.1.9.jar",
+      "title": "Create Aeronautics: AMBUSH",
+      "slug": "ambush",
+      "projectId": "9sJ2Gcnx",
+      "versionId": "7J7DosEm",
+      "version": "1.1.9",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/9sJ2Gcnx/versions/7J7DosEm/ambush-1.1.9.jar",
+      "size": 3599123,
+      "sha1": "54d2ffb74ac7c1c766f4ba6b8a9db20bc7710189",
+      "sha512": "721626bc6c18bec30244ea9a71c0d0fbf284127cfa7416179450f1c6fd7675c4435a36874711c015334130ff6522eefabfa1d0684e04808fe45fab347ab1e460",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "title": "AppleSkin",
       "slug": "appleskin",
@@ -676,12 +691,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.34.jar",
-      "title": "createastronautics-0.4.34",
+      "path": "mods/createastronautics-0.4.37.jar",
+      "title": "createastronautics-0.4.37",
       "source": "repo",
-      "size": 1763833,
-      "sha1": "4c5535fb1f3af1812210144240b702669fa2ed05",
-      "sha512": "d21c27e32c804ef5cfde64f62ee2a0be74e7ba6b3f9b4ddf20bbebb651b7933fab619cb82144fcd541041e9db3aaea2adfb688ca61585e05cd7bd91a0b98ad71",
+      "size": 1747259,
+      "sha1": "ac7802130860ef6b3b8972b7afce46d1080214f6",
+      "sha512": "69b2bf7e48ad82a8c0e3d83b4b2d2ab2bccae6600aa555290c41e8100dc630f82fc75fc1b3c7ab1398e3742438ba0d1bdcc5f64c1e18ae1e933c32a736605419",
       "client": "required",
       "server": "required"
     },
@@ -1702,6 +1717,21 @@
       "size": 5282590,
       "sha1": "d79a687e210fa889a62d5b282ad4e48604d9732d",
       "sha512": "3b6db7f26e46be64281c974ae9fc0cec652d52ae5215d56712ce4f919cb8df7a2ba972c65b9daaf0c8aa67f38764c8465fc20150aa3b763aa3152a90476ba02e",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/manned_cannons-2.0.jar",
+      "title": "Create: Manned Cannons, An Ambush Addon",
+      "slug": "create-manned-cannons-an-ambush-addon",
+      "projectId": "tBZpk3uU",
+      "versionId": "n4dqC2Ld",
+      "version": "2.0",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/tBZpk3uU/versions/n4dqC2Ld/manned_cannons-2.0.jar",
+      "size": 388201,
+      "sha1": "353d632ab0b1ee70b336dfde14ce8355e3f62a53",
+      "sha512": "80807ed8b21a7dc5a1d13cbe718a4e8f60c6b311f3dde0c1d475aaa877a231e84e600f46a08f7ba531f88661b225a5aa8e81836e4b32a8c6605c53983e182230",
       "client": "required",
       "server": "required"
     },
