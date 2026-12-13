@@ -286,21 +286,6 @@
       "server": "required"
     },
     {
-      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
-      "title": "Concurrent Chunk Management Engine (NeoForge)",
-      "slug": "c2me-neoforge",
-      "projectId": "COlSi5iR",
-      "versionId": "VACgDPOc",
-      "version": "0.4.0-alpha.0.124+1.21.1",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
-      "size": 3717706,
-      "sha1": "469497c209e77742a85020845a361851f14d99e2",
-      "sha512": "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778087aa8ec0edcfd802c21ee773f6483397bde858ff30a2b62887b208b",
-      "client": "optional",
-      "server": "required"
-    },
-    {
       "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "title": "Carry On",
       "slug": "carry-on",
@@ -359,21 +344,6 @@
       "sha512": "97ec4a08ffe54917591e7e05ba5ed9359e591719e4f3246745de36923a8080e68332aff28be437997c40a215b7aebc3537df892c99db4de6a5348ac7b4995144",
       "client": "required",
       "server": "unsupported"
-    },
-    {
-      "path": "mods/Chunky-NeoForge-1.4.23.jar",
-      "title": "Chunky",
-      "slug": "chunky",
-      "projectId": "fALzjamp",
-      "versionId": "LuFhm4eU",
-      "version": "1.4.23",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
-      "size": 340572,
-      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
-      "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
-      "client": "optional",
-      "server": "optional"
     },
     {
       "path": "mods/cinematic_respawn-1.21.1-neoforge-1.5.0.jar",
@@ -1761,6 +1731,21 @@
       "server": "required"
     },
     {
+      "path": "mods/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+      "title": "MezzConfigGUI",
+      "slug": "mezzconfiggui",
+      "projectId": "BOHUKqOz",
+      "versionId": "w3KJAJXs",
+      "version": "mc1.21.1-0.7.1",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+      "size": 852635,
+      "sha1": "4e830d13e6d605629e63a01f8ae1d8880796cba1",
+      "sha512": "f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc",
+      "client": "optional",
+      "server": "optional"
+    },
+    {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "title": "MezzConfig",
       "slug": "mezzconfig",
@@ -1866,6 +1851,21 @@
       "server": "unsupported"
     },
     {
+      "path": "mods/Pehkui-3.8.3+1.21-neoforge.jar",
+      "title": "Pehkui",
+      "slug": "pehkui",
+      "projectId": "t5W7Jfwy",
+      "versionId": "nKHizsl6",
+      "version": "3.8.3+1.21-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/t5W7Jfwy/versions/nKHizsl6/Pehkui-3.8.3%2B1.21-neoforge.jar",
+      "size": 507568,
+      "sha1": "4ae35b04b0fca7b170417a12d6da6a693281574b",
+      "sha512": "a4213c16ffc98113031b9f326266ae8098af8ccb409c119e84adffec0f4f47d15ba6ddc59e6fc10504d1482284f6c6c28c6a139bf28d2ccc08cfcb6d6ee749be",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/Platform-neoforge-1.21.1-1.4.2.jar",
       "title": "Platform",
       "slug": "platform",
@@ -1879,6 +1879,21 @@
       "sha512": "24f9640cc830ffc9b921f89187aaa2ee41aeb9949b36a9ab11b94313c9f4eebb94e5aa7ee3089237f677d3c72aa860bb2bf332c900030c8f7dd5bbcc25ece73a",
       "client": "optional",
       "server": "optional"
+    },
+    {
+      "path": "mods/pocket-0.40.8.jar",
+      "title": "Create: Pocket Sized",
+      "slug": "create-pocket-sized",
+      "projectId": "KbwNRCY7",
+      "versionId": "599Dm6Mg",
+      "version": "0.40.8",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/KbwNRCY7/versions/599Dm6Mg/pocket-0.40.8.jar",
+      "size": 2969854,
+      "sha1": "5537c11925ecb1ce43b466441a4f74d81a3d5aba",
+      "sha512": "7a369eba4a83d7bfe9afad1d5e5157db77d14ebbe9beb5bb5f888696b9c90020ea101042aad57aec8a9f9a63c6559fc693302f58978ce718e393605c0f6017e7",
+      "client": "required",
+      "server": "required"
     },
     {
       "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
@@ -1922,6 +1937,21 @@
       "size": 133486,
       "sha1": "f9602c7f9a8268507a835bfa47db1512d356dae7",
       "sha512": "f262adfdc441cf718d01549de2f52b81d71492825c4e24e42d5cf87fb02787e8f81a28071995124271caf42eb61840b47beaff6a86e709f74be221572748f7b1",
+      "client": "required",
+      "server": "required"
+    },
+    {
+      "path": "mods/pym-0.8.5.jar",
+      "title": "Pym",
+      "slug": "pym",
+      "projectId": "UcroN4fZ",
+      "versionId": "72NTARKO",
+      "version": "0.8.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/UcroN4fZ/versions/72NTARKO/pym-0.8.5.jar",
+      "size": 1430915,
+      "sha1": "4c1275779a9e0f814fbaff8e96873702b8c7d926",
+      "sha512": "5fb31239600a41adef76f261f808cee992d1673945fac93bdf6da9d7d030c18c4924aa2930c29f75caf64280b8448dec25173af2be3bff7d6ba5f75b11241d78",
       "client": "required",
       "server": "required"
     },
@@ -2074,6 +2104,21 @@
       "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
       "client": "required",
       "server": "unsupported"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "title": "spark",
+      "slug": "spark",
+      "projectId": "l6YH9Als",
+      "versionId": "v5qtqRQi",
+      "version": "1.10.124-neoforge",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+      "size": 3642581,
+      "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+      "sha512": "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4",
+      "client": "optional",
+      "server": "optional"
     },
     {
       "path": "mods/sparsestructures-neoforge-1.21.1-3.0.jar",
