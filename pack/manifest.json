@@ -586,6 +586,16 @@
       "server": "required"
     },
     {
+      "path": "mods/create_expeditions-0.9.2.1.jar",
+      "title": "create_expeditions-0.9.2.1",
+      "source": "repo",
+      "size": 1808105,
+      "sha1": "c112c3445bf6201f6dbe1493930ce6df0aeb9d9b",
+      "sha512": "c313d3d3fcb4399888a541e617f95e27c36397edede2ec49bbe5b423bd89014f180a7438d54f4cbe15cb7bce915aa62014ee454dbfddd6135bbc808e88a606dc",
+      "client": "required",
+      "server": "required"
+    },
+    {
       "path": "mods/create_mekanism_compat-0.1.21.jar",
       "title": "Create Aeronautics: Mekanism Compatibility",
       "slug": "create-aeronautics-mekanism-compatibility",
@@ -691,12 +701,12 @@
       "server": "required"
     },
     {
-      "path": "mods/createastronautics-0.4.37.jar",
-      "title": "createastronautics-0.4.37",
+      "path": "mods/createastronautics-0.4.40.jar",
+      "title": "createastronautics-0.4.40",
       "source": "repo",
-      "size": 1747259,
-      "sha1": "ac7802130860ef6b3b8972b7afce46d1080214f6",
-      "sha512": "69b2bf7e48ad82a8c0e3d83b4b2d2ab2bccae6600aa555290c41e8100dc630f82fc75fc1b3c7ab1398e3742438ba0d1bdcc5f64c1e18ae1e933c32a736605419",
+      "size": 1761357,
+      "sha1": "0fc02b97d1016e2f135eb7afe53906ddb9d0f82a",
+      "sha512": "7b58d1f0fbac5b25d42085b61d1cbcca276d2e85d545c80af2fa1ca98083d6debae82a113c8fa1bcc96cbe7f5e6a8bfcbb1190fb34d43212c1d3a536d411fe9b",
       "client": "required",
       "server": "required"
     },
