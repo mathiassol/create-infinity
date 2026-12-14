@@ -21,18 +21,20 @@ class Rcon {
     if (this.ready) return this.ready;
     this.ready = new Promise((resolve, reject) => {
       const sock = net.connect(this.port, this.host);
-      sock.setTimeout(15000);
+      sock.setTimeout(10 * 60e3); // idle connections are closed after 10 min and reopened on demand
       this.sock = sock;
+      this.buf = Buffer.alloc(0);
       const fail = (e) => {
+        reject(e);
+        if (this.sock !== sock) return; // a stale socket must not touch the current connection
         this.sock = null; this.ready = null;
         for (const p of this.pending.values()) p.reject(e);
         this.pending.clear();
-        reject(e);
       };
       sock.on('error', fail);
-      sock.on('timeout', () => sock.destroy(new Error('rcon timeout')));
+      sock.on('timeout', () => sock.destroy(new Error('rcon idle timeout')));
       sock.on('close', () => fail(new Error('rcon closed')));
-      sock.on('data', (d) => this._onData(d));
+      sock.on('data', (d) => { if (this.sock === sock) this._onData(d); });
       sock.on('connect', () => {
         this.pending.set(1, {
           parts: [], resolve: () => resolve(), reject,

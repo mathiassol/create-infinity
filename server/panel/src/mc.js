@@ -241,11 +241,11 @@ class Server {
     }
   }
 
-  async command(cmd, quiet = false) {
+  async command(cmd, quiet = false, timeoutMs = 20000) {
     if (!this.pid || (this.state !== 'running' && this.state !== 'stopping')) throw new Error('server is not running');
     if (!this.rcon) this.rcon = new Rcon('127.0.0.1', RCON_PORT, secrets().rconPassword);
     try {
-      const out = await this.rcon.command(cmd);
+      const out = await this.rcon.command(cmd, timeoutMs);
       if (!quiet) { this.push('> ' + cmd, 'cmd'); if (out) this.push(clean(out), 'out'); }
       return out;
     } catch (e) {
@@ -315,8 +315,16 @@ class Server {
   async withSaveOff(fn) {
     if (this.state !== 'running') return fn();
     await this.command('save-off', true);
-    try { await this.command('save-all flush', true); await sleep(1500); return await fn(); }
-    finally { try { await this.command('save-on', true); } catch { /* stopped meanwhile */ } }
+    try { await this.command('save-all flush', true, 300000); await sleep(1500); return await fn(); }
+    finally {
+      // never leave autosave off: retry on a fresh connection
+      for (let i = 0; i < 5; i++) {
+        try { await this.command('save-on', true); break; } catch {
+          if (this.state !== 'running') break;
+          await sleep(2000);
+        }
+      }
+    }
   }
 
   status() {
