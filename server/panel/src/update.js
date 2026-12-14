@@ -255,7 +255,7 @@ class Updater {
       const d = diff(os.worldgen.files, ns.worldgen.files);
       if (d.length) {
         const heavyChange = d.some((x) => /\/(worldgen\/(noise_settings|density_function|noise|multi_noise|world_preset)|dimension(_type)?)\//.test(x))
-          || d.some((x) => x.includes('data/minecraft/'));
+          || d.some((x) => /data\/minecraft\/(?!tags\/)/.test(x)); // vanilla overrides; tags only add to vanilla
         add(heavyChange ? 'critical' : 'warning', m.title, `update changes ${d.length} world-gen files (+ added, ~ changed, - removed). New chunks may generate differently.`, d);
       }
       const dm = diff(os.worldgen.mixins, ns.worldgen.mixins);
