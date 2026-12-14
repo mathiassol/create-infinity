@@ -1,0 +1,74 @@
+{
+  "_readme": "Server-only settings for the Create Infinity survival server. The server panel reads THIS file from the pack commit it updates to. See server/README.md.",
+  "memory": "10G",
+  "bootTestMemory": "6G",
+  "properties": {
+    "motd": "Create Infinity",
+    "difficulty": "normal",
+    "max-players": 4,
+    "white-list": true,
+    "enforce-whitelist": true,
+    "view-distance": 10,
+    "simulation-distance": 8,
+    "allow-flight": true,
+    "spawn-protection": 0,
+    "pvp": true,
+    "network-compression-threshold": 256,
+    "max-tick-time": -1,
+    "sync-chunk-writes": false
+  },
+  "include": [
+    "config/tectonic.json",
+    "config/ftbquests/quests"
+  ],
+  "kubejs": [
+    "server_scripts",
+    "startup_scripts",
+    "data"
+  ],
+  "exclude": [],
+  "extraMods": [
+    {
+      "path": "mods/Chunky-NeoForge-1.4.23.jar",
+      "title": "Chunky",
+      "slug": "chunky",
+      "projectId": "fALzjamp",
+      "versionId": "LuFhm4eU",
+      "version": "1.4.23",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+      "size": 340572,
+      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+      "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
+      "reason": "Pre-generates the world so exploring does not lag the server"
+    },
+    {
+      "path": "mods/neruina-3.3.5+1.21.1-neoforge.jar",
+      "title": "Neruina - Ticking Entity Fixer",
+      "slug": "neruina",
+      "projectId": "1s5x833P",
+      "versionId": "zGwTcpmb",
+      "version": "3.3.5",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/1s5x833P/versions/zGwTcpmb/neruina-3.3.5%2B1.21.1-neoforge.jar",
+      "size": 852856,
+      "sha1": "f8556c45619b21b95741f340b0eaea48f26b4a6b",
+      "sha512": "b1a36e579419e194afb92f46f2831994b44a08ccba21cd6293dc314f3616edd3fe5c2721ed6195ad6a22b6046b106be03f0f64da82173615ccc7b9925ad8d38c",
+      "reason": "Stops a single broken (ticking) entity or block from crashing the whole server"
+    },
+    {
+      "path": "mods/configurable-3.5.3+1.21.1-neoforge.jar",
+      "title": "Configurable",
+      "slug": "configurable",
+      "projectId": "lGffrQ3O",
+      "versionId": "lycKbfGw",
+      "version": "3.5.3",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/lGffrQ3O/versions/lycKbfGw/configurable-3.5.3%2B1.21.1-neoforge.jar",
+      "size": 159048,
+      "sha1": "694e68c671dacf418c8ed7ab543f62c80fdd0f95",
+      "sha512": "21f9799eb7692c56ef450bfb89b22c94e6817c3f0446c1001d63a2fd099fa14a741d09d430e696a894f15bf624fc6af9215dfcd477c8561bc27f03742499b756",
+      "reason": "Library required by Neruina"
+    }
+  ]
+}

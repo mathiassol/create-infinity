@@ -17,6 +17,7 @@
 !/pack/
 !/scripts/
 !/kubejs/
+!/server/
 
 # Configs are NOT shared - mods create their own, and everyone keeps their own settings.
 # Only these pack-defining ones are synced (also list them in "overrides" in pack/pack.json):

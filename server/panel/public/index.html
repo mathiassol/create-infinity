@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create Infinity Server</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23b7791f'/><path d='M4 8h8M8 4v8' stroke='white' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" class="card login-card">
+    <h1>Create Infinity</h1>
+    <p class="muted">Server panel</p>
+    <input id="password" type="password" placeholder="Password" autocomplete="current-password" autofocus>
+    <button class="primary" type="submit">Sign in</button>
+    <p id="login-error" class="error"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="brand">
+      <span class="logo"></span>
+      <div>
+        <div class="title">Create Infinity</div>
+        <button id="address" class="link mono" title="Copy address"></button>
+      </div>
+    </div>
+    <span id="state-pill" class="pill">…</span>
+    <nav id="tabs">
+      <button data-tab="overview" class="active">Overview</button>
+      <button data-tab="console">Console</button>
+      <button data-tab="players">Players</button>
+      <button data-tab="backups">Backups</button>
+      <button data-tab="updates">Updates <span id="update-dot" class="dot" hidden></span></button>
+    </nav>
+    <button id="logout" class="ghost small">Sign out</button>
+  </header>
+
+  <main>
+    <!-- OVERVIEW -->
+    <section id="tab-overview" class="tab">
+      <div id="update-banner" class="banner" hidden>
+        <div><strong>Create Infinity has been updated.</strong> <span id="update-banner-text" class="muted"></span></div>
+        <button class="primary" data-goto="updates">Review update</button>
+      </div>
+      <div id="crash-banner" class="banner bad" hidden>
+        <div><strong>The server crashed.</strong> <span id="crash-text" class="muted"></span></div>
+        <button class="ghost" id="crash-show">Show crash report</button>
+      </div>
+      <div class="grid stats">
+        <div class="card stat"><div class="label">Status</div><div id="s-state" class="value">–</div><div id="s-uptime" class="sub"></div></div>
+        <div class="card stat"><div class="label">Players</div><div id="s-players" class="value">–</div><div id="s-player-names" class="sub"></div></div>
+        <div class="card stat"><div class="label">Performance</div><div id="s-tps" class="value">–</div><div id="s-mspt" class="sub"></div></div>
+        <div class="card stat"><div class="label">Memory</div><div id="s-mem" class="value">–</div><div class="bar"><i id="s-mem-bar"></i></div></div>
+        <div class="card stat"><div class="label">CPU</div><div id="s-cpu" class="value">–</div><div class="sub">cores in use</div></div>
+        <div class="card stat"><div class="label">Disk</div><div id="s-disk" class="value">–</div><div id="s-disk-sub" class="sub"></div></div>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h2>Server</h2>
+          <div class="row gap">
+            <button id="btn-start" class="primary">Start</button>
+            <button id="btn-restart">Restart</button>
+            <button id="btn-stop">Stop</button>
+            <button id="btn-kill" class="danger ghost" title="Force stop without saving">Kill</button>
+          </div>
+          <dl class="kv" id="props"></dl>
+        </div>
+        <div class="card">
+          <h2>Pack version</h2>
+          <dl class="kv" id="version"></dl>
+          <div class="row gap"><button id="btn-goto-updates" data-goto="updates">Updates…</button></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Settings</h2>
+        <div class="row gap wrap">
+          <label class="check"><input type="checkbox" id="set-autorestart"> Restart automatically after a crash</label>
+          <label class="check"><input type="checkbox" id="set-daily"> Daily backup at 05:00</label>
+          <label class="inline">Server memory <input id="set-memory" class="short" placeholder="10G"></label>
+          <button id="btn-save-settings" class="small">Save</button>
+        </div>
+        <p class="muted small">Memory changes apply on the next restart. Leave empty to use the pack default.</p>
+      </div>
+    </section>
+
+    <!-- CONSOLE -->
+    <section id="tab-console" class="tab" hidden>
+      <div class="card flush">
+        <div id="console" class="console mono"></div>
+        <form id="console-form" class="console-input">
+          <span class="mono muted">/</span>
+          <input id="console-cmd" class="mono" placeholder="Type a command (e.g. say hi, time set day, chunky start)" autocomplete="off">
+          <button class="primary small">Send</button>
+        </form>
+      </div>
+      <div class="row gap wrap quick">
+        <span class="muted small">Quick:</span>
+        <button class="small" data-cmd="save-all">Save world</button>
+        <button class="small" data-cmd="list">List players</button>
+        <button class="small" data-cmd="neoforge tps">TPS</button>
+        <button class="small" data-cmd="chunky radius 2000">Pre-gen: radius 2000</button>
+        <button class="small" data-cmd="chunky start">Pre-gen: start</button>
+        <button class="small" data-cmd="chunky pause">Pre-gen: pause</button>
+        <button class="small" data-cmd="chunky progress">Pre-gen: progress</button>
+      </div>
+    </section>
+
+    <!-- PLAYERS -->
+    <section id="tab-players" class="tab" hidden>
+      <div class="grid two">
+        <div class="card">
+          <h2>Online</h2>
+          <ul id="online" class="list"></ul>
+        </div>
+        <div class="card">
+          <h2>Whitelist</h2>
+          <form id="wl-form" class="row gap">
+            <input id="wl-name" placeholder="Minecraft name" autocomplete="off">
+            <button class="primary">Add</button>
+          </form>
+          <ul id="whitelist" class="list"></ul>
+          <p class="muted small">Only whitelisted players can join. The server must be running to change the list.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACKUPS -->
+    <section id="tab-backups" class="tab" hidden>
+      <div class="card">
+        <div class="row between">
+          <h2>World backups</h2>
+          <button id="btn-backup" class="primary">Back up now</button>
+        </div>
+        <p class="muted small">Daily at 05:00 (keeps 7), before every update (keeps 5), manual (keeps 10). Restoring keeps a copy of the current world first.</p>
+        <table class="table" id="backups"></table>
+      </div>
+    </section>
+
+    <!-- UPDATES -->
+    <section id="tab-updates" class="tab" hidden>
+      <div class="card">
+        <div class="row between wrap gap">
+          <div>
+            <h2>Updates</h2>
+            <dl class="kv" id="upd-versions"></dl>
+          </div>
+          <div class="row gap">
+            <button id="btn-check" class="primary">Check &amp; test update</button>
+            <button id="btn-rollback" class="ghost">Roll back</button>
+          </div>
+        </div>
+        <p class="muted small">Checking downloads the newest pack, keeps only server mods, scans every jar (compatibility and world generation) and boots it on a throwaway world. Nothing changes on the real server until you approve.</p>
+      </div>
+      <div id="job" class="card" hidden></div>
+      <div id="report" hidden></div>
+      <div class="card">
+        <h2>History</h2>
+        <table class="table" id="history"></table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="modal">
+  <form method="dialog" class="modal">
+    <h2 id="modal-title"></h2>
+    <div id="modal-body"></div>
+    <div class="row gap end">
+      <button value="cancel" class="ghost">Cancel</button>
+      <button value="ok" id="modal-ok" class="primary">OK</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

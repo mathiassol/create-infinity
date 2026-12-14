@@ -42,7 +42,7 @@ function Update-FromZip($Info, [bool]$ForceCopy) {
         $copied = 0
         foreach ($f in Get-ChildItem -LiteralPath $top -Recurse -File -Force) {
             $rel = $f.FullName.Substring($top.Length + 1) -replace '\\', '/'
-            if ($rel -like '.git*' -or $rel -like '.github/*') { continue }
+            if ($rel -like '.git*' -or $rel -like '.github/*' -or $rel -like 'server/*') { continue }  # server/ = dedicated server tooling, not for players
             $hash = Get-FileSha $f.FullName 'SHA1'
             $newFiles[$rel] = $hash
             $dest = Get-FullPath $rel
